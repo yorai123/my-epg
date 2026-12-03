@@ -232,8 +232,14 @@ GAP_FILL = {
 # Real data is never overwritten: only the uncovered parts are filled. Needs one continuous run of >= 24h in the source, else nothing is changed.
 LOOP_FILL = {"21505"}
 
+THIN_DAYS = 3.0          # a channel with less than this many days ahead is topped up from earlier builds (git history)
+HEBREW_ONLY = {"ch1128"}  # Sport 1 IL: carried-over programmes must have a Hebrew title (earlier builds contain German Sport1 data)
+
 def _setch(el, cid):
     el = copy.deepcopy(el); el.set("channel", cid); return el
+
+def _carry_ok(cid, el):
+    return cid not in HEBREW_ONLY or bool(re.search(r"[\u0590-\u05ff]", text_of(el, "title")))
 
 def loop_fill(items, lo, hi, min_piece=dt.timedelta(minutes=5)):
     """items: sorted [(start, stop, el)]. Returns (items + filled pieces, number of pieces added)"""
@@ -303,9 +309,40 @@ def fmt_time(t):
 def norm_key(name):
     s = re.sub(r"\[.*?\]|\(.*?\)", " ", name.lower().replace("+", " plus "))
     s = re.sub(r"^\s*(il|uk|us|ca|cz)\s*:", "", s)
-    words = [w for w in re.sub(r"[^a-z0-9\u0590-\u05ff]+", " ", s).split() if w not in DROP]
+    words = [("sport" if w == "sports" else w) for w in re.sub(r"[^a-z0-9\u0590-\u05ff]+", " ", s).split()]   # "TNT Sports 1" == "TNT Sport 1"
+    words = [w for w in words if w not in DROP]
     return "".join(sorted(words))
 
+# ---- Country guard: norm_key drops "IL:" / "[IL]" / ".il", so "Sport 1 HD [IL]" collided with the GERMAN "Sport 1 HD" and
+# the candidate that reaches furthest (the German one) was used -> Sport 1 showed German teleshopping. Now the country must agree.
+CC = {"il", "uk", "us", "ca", "cz", "hk", "de", "pl", "ru", "ua", "ro", "tr"}
+def country_of_ours(name):
+    m = re.match(r"^\s*([A-Za-z]{2})\s*:", name or "")
+    return m.group(1).lower() if m and m.group(1).lower() in CC else None
+
+def country_of_extra(ecid, enames):
+    for n in enames:
+        m = re.search(r"\[([A-Za-z]{2})\]\s*$", n or "")
+        if m and m.group(1).lower() in CC: return m.group(1).lower()
+        m = re.match(r"^\s*([A-Za-z]{2})\s*[-:]\s", n or "")
+        if m and m.group(1).lower() in CC: return m.group(1).lower()
+    m = re.search(r"\.([a-z]{2})$", ecid or "")
+    if m and m.group(1) in CC: return m.group(1)
+    if any(re.search(r"[\u0590-\u05ff]", n or "") for n in enames): return "il"
+    return None
+
+def country_filter(cid_name, cands, ech):
+    """same-country candidates win; untagged ones only if there is no same-country one; other countries are dropped"""
+    mine = country_of_ours(cid_name)
+    if not mine: return cands
+    same, untagged = [], []
+    for e in cands:
+        c = country_of_extra(e, ech[e][0] if e in ech else [])
+        if c == mine: same.append(e)
+        elif c is None: untagged.append(e)
+    return same or untagged
+
+DEBUG_MATCH = {"ch1128", "ch1129", "ch1130", "ch1131", "ch2628", "ch233", "ch236", "ch334", "ch2002", "ch1498", "ch335"}   # Sport 1-4/6, TNT, Sky Tennis: matching is listed in report.txt
 ALIAS = {}
 def _build_alias():
     for k, vs in ALIAS_RAW.items():
@@ -484,6 +521,7 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
                 cands = []
                 for kk in [k] + ALIAS.get(k, []):
                     cands += [e for e in by_key.get(kk, []) if e not in cands]
+                cands = country_filter(names[cid], cands, ech)
                 if cands: plan[cid] = cands
             for cid, (_, rx, hint) in EXTRA_ONLY.items():   # Tennis Channel 1: match by name in the chosen source
                 if hint in ex:
@@ -491,6 +529,8 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
                     ext_note.append(f"EXTRA_ONLY {cid} <- {ex}: " + (", ".join(hits) if hits else "NO MATCH (look in extra_channels.txt)"))
                     if hits: plan[cid] = hits
             wanted = {e for c in plan.values() for e in c}
+            for dcid in DEBUG_MATCH:
+                if dcid in plan: ext_note.append(f"MATCH {dcid} {names[dcid][:24]} <- {ex.rsplit('/', 1)[-1]}: {plan[dcid]}")
             gf_wanted = {x for c in GAP_FILL.values() for x in c["extra"] if x in ech}
             wanted |= gf_wanted
             _, eprog, _ = read_source(epath, lambda c, n: False, lambda c: c in wanted, lo, hi)   # pass 2: only matched channels
@@ -512,6 +552,9 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
                 if cid in EXTRA_ONLY: backup[cid] = merged[cid]
                 merged[cid] = []; cleared.add(cid)      # drop the primary feed for these channels
             ecid = max(cands, key=lambda e: max(x[1] for x in eprog[e]))   # the candidate that reaches furthest
+            if cid in DEBUG_MATCH:
+                nod = sum(1 for x in eprog[ecid] if text_of(x[2], "title").strip().lower() == "no data")
+                ext_note.append(f"  USED {cid} <- {ecid}: {len(eprog[ecid])} progs ({nod} 'no data'), reaches {max(x[1] for x in eprog[ecid]):%m-%d %H:%M}, primary ends {max((m[1] for m in merged[cid]), default=None)}")
             last = max((m[1] for m in merged[cid]), default=None)
             add = []
             for s, e, el in eprog[ecid]:
@@ -531,7 +574,9 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
             before = len(merged[cid])
             merged[cid] = merge_programmes(fill_gaps(merged[cid], old_items))
             ext_note.append(f"gap-fill {cid}: {len(merged[cid]) - before} programmes added from the primary source")
-    if any(n.startswith("extra source FAILED") for n in ext_note):
+    thin = {c for c in ids if not merged[c] or merged[c][-1][1] < now + dt.timedelta(days=THIN_DAYS)}
+    if any(n.startswith("extra source FAILED") for n in ext_note) or thin:
+        ext_note.append(f"CARRY-OVER trigger: {len(thin)} channels have < {THIN_DAYS} days ahead")
         try:
             prev, psrc = load_previous(ids, lo, hi, out)
             total = 0
@@ -539,19 +584,19 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
                 old_items = prev.get(cid)
                 if not old_items: continue
                 before = len(merged[cid])
-                merged[cid] = merge_programmes(fill_gaps(merged[cid], sorted([(a, b, _setch(el, cid)) for a, b, el in old_items], key=lambda x: x[0])))
+                merged[cid] = merge_programmes(fill_gaps(merged[cid], sorted([(a, b, _setch(el, cid)) for a, b, el in old_items if _carry_ok(cid, el)], key=lambda x: x[0])))
                 if len(merged[cid]) > before:
                     total += len(merged[cid]) - before
                     ext_note.append(f"CARRY-OVER {cid}: {len(merged[cid]) - before} programmes from the previous epg.xml.gz")
             ext_note.append(f"CARRY-OVER done: {total} programmes added from {psrc}" if psrc else "CARRY-OVER: no previous epg.xml.gz could be read")
             # the previous file may itself be a broken build (empty channels): walk back through the git history until the empty
             # channels (and the channels that depend on the failed extra sources) are filled, at most 12 downloads, stop after 3 without gain
-            need = {c for c in ids if not merged[c]} | set(EXTRA_ONLY)
+            need = {c for c in ids if not merged[c]} | set(EXTRA_ONLY) | {c for c in ids if merged[c] and merged[c][-1][1] < now + dt.timedelta(days=THIN_DAYS)}
             if need:
                 try:
                     hist, tries, idle = history_sources(), 0, 0
                     for sha, url in hist:
-                        if tries >= 12 or idle >= 3: break
+                        if tries >= 24 or idle >= 8: break
                         tries += 1
                         try:
                             hprogs = read_source(to_file(url), lambda c, n: False, lambda c: c in need, lo, hi)[1]
@@ -562,7 +607,7 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
                             old_items = hprogs.get(cid)
                             if not old_items: continue
                             before = len(merged[cid])
-                            merged[cid] = merge_programmes(fill_gaps(merged[cid], sorted([(a, b, _setch(el, cid)) for a, b, el in old_items], key=lambda x: x[0])))
+                            merged[cid] = merge_programmes(fill_gaps(merged[cid], sorted([(a, b, _setch(el, cid)) for a, b, el in old_items if _carry_ok(cid, el)], key=lambda x: x[0])))
                             gain += max(0, len(merged[cid]) - before)
                         idle = 0 if gain else idle + 1
                         if gain: ext_note.append(f"HISTORY {sha}: {gain} programmes added")
