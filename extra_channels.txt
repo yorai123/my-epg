@@ -157,6 +157,7 @@
 14361 | DYN Sport 21 [DE]
 14362 | DYN Sport 22 [DE]
 14363 | DYN Sport 23 [DE]
+14364 | DYN Sport 24 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -321,6 +322,7 @@
 17881 | Nickelodeon [LV]
 17882 | Nick Jr. [LV]
 17883 | Best4Sport TV [LV]
+17884 | Go3 Sport 4 [LV]
 17885 | Latvijas Slagerkanals [LV]
 17886 | Muzikas Video Kanals [LV]
 17887 | 8TV [LV]
@@ -440,6 +442,7 @@
 19198 | Go3 Sport 3 [LT]
 19199 | Info TV HD [LT]
 192 | NIKI Junior
+19200 | Go3 Sport 4 [LT]
 19201 | Epic Drama [LT]
 19202 | Go3 Sport Open [EE]
 19203 | Go3 Sport 1 [EE]
@@ -456,6 +459,7 @@
 19216 | ETV [EE]
 19217 | ETV2 [EE]
 19218 | ETV+ [EE]
+19219 | Go3 Sport 4 [EE]
 19220 | Marijampoles TV [LT]
 19221 | JPTV [LT]
 19223 | 1+2 [Baltic]
@@ -463,7 +467,6 @@
 19225 | Setanta Sports 2 HD [Baltic]
 19226 | Super Baltic [Baltic]
 19227 | Super+ [Baltic]
-19228 | Duo One [EE]
 19229 | Kanal 7 [Baltic]
 19230 | Kino 7 [Baltic]
 19231 | Pukas TV HD [LT]
@@ -1084,6 +1087,7 @@
 22340 | Discovery
 22341 | TLC [RO]
 22343 | History [RO]
+22346 | Nickelodeon [RO]
 22347 | Zu TV
 22354 | Favorit TV
 22356 | Viasat History [RO]
@@ -1903,6 +1907,7 @@
 8049 | LIBERTY МЮЗИКЛ 4K
 805 | ORF SPORT+ HD
 806 | RTL 2 HD
+8061 | LIBERTY Азия 4K HDR
 8062 | LIBERTY Драма 4K HDR
 8063 | LIBERTY Комедии 4K HDR
 8064 | LIBERTY Скандинавия 4K HDR
