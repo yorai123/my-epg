@@ -147,6 +147,16 @@
 14351 | DYN Sport 11 [DE]
 14352 | DYN Sport 12 [DE]
 14353 | DYN Sport 13 [DE]
+14354 | DYN Sport 14 [DE]
+14355 | DYN Sport 15 [DE]
+14356 | DYN Sport 16 [DE]
+14357 | DYN Sport 17 [DE]
+14358 | DYN Sport 18 [DE]
+14359 | DYN Sport 19 [DE]
+14360 | DYN Sport 20 [DE]
+14361 | DYN Sport 21 [DE]
+14362 | DYN Sport 22 [DE]
+14363 | DYN Sport 23 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -1035,6 +1045,7 @@
 21643 | Star channel [IL]
 21644 | Yoyo [IL]
 21645 | ZOOM TOON [IL]
+21646 | Animal Planet [IL]
 21648 | Holiday channel [IL]
 217 | Живая Природа
 218 | Страшное HD
@@ -1892,7 +1903,6 @@
 8049 | LIBERTY МЮЗИКЛ 4K
 805 | ORF SPORT+ HD
 806 | RTL 2 HD
-8061 | LIBERTY Азия 4K HDR
 8062 | LIBERTY Драма 4K HDR
 8063 | LIBERTY Комедии 4K HDR
 8064 | LIBERTY Скандинавия 4K HDR
