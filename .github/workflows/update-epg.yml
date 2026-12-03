@@ -14,6 +14,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python filter_epg.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # lets the script read the git history without the API rate limit
       - run: |
           git config user.name "epg-bot"
           git config user.email "epg-bot@users.noreply.github.com"
