@@ -1,24 +1,28 @@
 name: Update EPG
 on:
   schedule:
-    - cron: "30 */6 * * *"   # every 6 hours
+    # every 3 hours (at minute 17, not on the hour: GitHub skips many runs scheduled exactly on the hour)
+    - cron: "17 */3 * * *"
   workflow_dispatch:        # lets you run it by hand
 permissions:
   contents: write
+concurrency:
+  group: update-epg
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: python filter_epg.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # lets the script read the git history without the API rate limit
       - run: |
           git config user.name "epg-bot"
           git config user.email "epg-bot@users.noreply.github.com"
           git add epg.xml.gz report.txt extra_channels.txt
           git commit -m "update epg" || echo "no changes"
+          git pull --rebase || true
           git push
