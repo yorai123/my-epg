@@ -158,6 +158,7 @@
 14362 | DYN Sport 22 [DE]
 14363 | DYN Sport 23 [DE]
 14364 | DYN Sport 24 [DE]
+14365 | DYN Sport 25 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -448,6 +449,7 @@
 19203 | Go3 Sport 1 [EE]
 19204 | Go3 Sport 2 [EE]
 19205 | Go3 Sport 3 [EE]
+19206 | Nickelodeon [EE]
 19207 | Nick Jr. [EE]
 19208 | BTV HD [LT]
 19209 | TV3 [EE]
@@ -965,8 +967,6 @@
 21502 | HOP [IL]
 21505 | Music Channel [IL]
 21506 | ONE HD [IL]
-21507 | Sport 5 Stars HD [IL]
-21508 | Sport 5+ HD [IL]
 21509 | YES Israeli [IL]
 21510 | YES TV DRAMA HD [IL]
 21513 | YES TV ACTION HD [IL]
@@ -978,7 +978,6 @@
 21527 | Discovery HD [IL]
 21528 | ZOOM [IL]
 21529 | HOT Zone HD [IL]
-21531 | Sport 5 Live HD [IL]
 21532 | Turkish Dramas Plus [IL]
 21533 | Turkish Dramas Plus HD [IL]
 21534 | Luli [IL]
@@ -1005,14 +1004,12 @@
 21569 | Sport 5 HD [IL]
 21570 | The Mediterranean HD [IL]
 21572 | The Mediterranean+ HD [IL]
-21574 | Channel 24 HD [IL]
 21576 | Nat Geo Wild HD [IL]
 21578 | National Geographic HD [IL]
 21579 | National Geographic [IL]
 21582 | History [IL]
 21583 | Travel Channel [IL]
 21584 | YES Docu HD [IL]
-21586 | Home Plus [IL]
 21587 | Food Network HD [IL]
 21589 | Foody HD [IL]
 21590 | Health channel [IL]
@@ -1029,23 +1026,17 @@
 21602 | HOT Zone [IL]
 21603 | Sport 5 4K [IL]
 21604 | Israeli Fashion [IL]
-21605 | Sport 6 HD [IL]
 21606 | The Food Channel [IL]
-21607 | Sport 5 MAX [IL]
 21609 | IETV [IL]
 21611 | Kan Educational HD [IL]
 21613 | Now 14 HD [IL]
-21620 | Sport 5 GOLD [IL]
 21621 | Sport EDGE HD [IL]
 21622 | ONE DOCO HD [IL]
-21623 | EUROSPORT [IL]
-21624 | EUROSPORT 2 [IL]
 21626 | FOMO [IL]
 21627 | YES Israeli HD [IL]
 21633 | And Amos [IL]
 21639 | YES Movies ACTION HD RUS [IL]
 21640 | YES Movies DRAMA HD RUS [IL]
-21643 | Star channel [IL]
 21644 | Yoyo [IL]
 21645 | ZOOM TOON [IL]
 21646 | Animal Planet [IL]
@@ -1873,6 +1864,7 @@
 8018 | LIBERTY МУЛЬТ UKR 4K
 8019 | LIBERTY КИНО UKR 4K
 802 | RTL HD
+8020 | LIBERTY РУС ФИЛЬМ 4K
 8021 | LIBERTY КИНО МИКС 4K
 8022 | LIBERTY МУЛЬТ 4K
 8023 | LIBERTY ИНДИЯ 4K
