@@ -28,6 +28,7 @@
 10326 | 13Th Street HD
 104 | viju+ Premiere
 105 | RT HD
+106 | viju+ Sport
 10600 | History [DE]
 107 | Наш Кинороман
 1071 | Nick / Comedy Central+1 [DE]
@@ -137,9 +138,10 @@
 14341 | DYN Sport 1 [DE]
 14342 | DYN Sport 2 [DE]
 14343 | DYN Sport 3 [DE]
+14344 | DYN Sport 4 [DE]
+14345 | DYN Sport 5 [DE]
 14346 | DYN Sport 6 [DE]
 14347 | DYN Sport 7 [DE]
-14348 | DYN Sport 8 [DE]
 14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
 14351 | DYN Sport 11 [DE]
@@ -533,10 +535,13 @@
 204 | Матч! Арена HD
 20447 | QAZAQSTAN [KZ]
 20448 | КТК [KZ]
+20449 | Первый канал Евразия [KZ]
 20450 | Седьмой канал [KZ]
 20451 | Astana TV [KZ]
 20452 | Balapan [KZ]
 20456 | 31 канал [KZ]
+20457 | НТК [KZ]
+20460 | 5 канал [KZ]
 20461 | SARYARQA [KZ]
 20462 | Abai TV [KZ]
 20463 | QazSport [KZ]
@@ -1350,6 +1355,7 @@
 27286 | Setanta Sports 2 HD [KZ]
 27287 | Setanta Qazaqstan [KZ]
 273 | КИНОМИКС
+27303 | Q Sport League HD [KZ]
 27305 | QazSport HD [KZ]
 274 | КИНОСЕМЬЯ
 275 | Еврокино
@@ -1503,6 +1509,7 @@
 5005 | Первый канал
 5010 | КРЫМ 24
 5027 | Матч ТВ
+5047 | Союз
 5081 | Че! (+7)
 5089 | Комедия
 5097 | НТВ
@@ -1534,6 +1541,7 @@
 5241 | Мяч HD
 5242 | Extreme Sports
 5243 | Хоккей ТВ HD
+5244 | viju+ Sport HD
 5245 | 2x2
 5246 | Старт Триумф HD
 5247 | Шансон ТВ
@@ -1557,6 +1565,7 @@
 5300 | Пятница!
 5315 | O!
 5323 | Телекафе
+5332 | Сарафан
 5341 | Nickelodeon
 5342 | Jim Jam
 5345 | Trt HABER
