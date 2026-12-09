@@ -142,6 +142,7 @@
 14345 | DYN Sport 5 [DE]
 14346 | DYN Sport 6 [DE]
 14347 | DYN Sport 7 [DE]
+14348 | DYN Sport 8 [DE]
 14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
 14351 | DYN Sport 11 [DE]
@@ -149,9 +150,11 @@
 14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
 14355 | DYN Sport 15 [DE]
-14356 | DYN Sport 16 [DE]
+14357 | DYN Sport 17 [DE]
 14358 | DYN Sport 18 [DE]
+14359 | DYN Sport 19 [DE]
 14360 | DYN Sport 20 [DE]
+14361 | DYN Sport 21 [DE]
 14365 | DYN Sport 25 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
