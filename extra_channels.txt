@@ -150,11 +150,14 @@
 14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
 14355 | DYN Sport 15 [DE]
+14356 | DYN Sport 16 [DE]
 14357 | DYN Sport 17 [DE]
 14358 | DYN Sport 18 [DE]
 14359 | DYN Sport 19 [DE]
 14360 | DYN Sport 20 [DE]
 14361 | DYN Sport 21 [DE]
+14362 | DYN Sport 22 [DE]
+14363 | DYN Sport 23 [DE]
 14365 | DYN Sport 25 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
@@ -290,7 +293,6 @@
 1766 | Canal+ Sport 3 HD [PL]
 1767 | Canal+ Sport 4 HD [PL]
 17700 | UTV HD  [UK]
-17730 | CNBC [UK]
 17734 | Жара HD
 1775 | Пятый канал (+7)
 17801 | RTL  [DE]
@@ -754,51 +756,12 @@
 209 | КИНОПРЕМЬЕРА HD
 2090 | History HD [DE]
 20900 | Clarity4K Netflix
-20901 | Clarity4K World Music
 20902 | Clarity4K Сделано в СССР
 20903 | Clarity4K Приключения
-20904 | Clarity4K Ужасы
 20905 | Clarity4K Фантастика
-20906 | Clarity4K Angel XXX
-20907 | Clarity4k Драмы
-20908 | Clarity4k Русский Сериал
-20909 | Clarity4k Вестерн
-20910 | Clarity4K НФР Реслинг
-20911 | Clarity4k Concert
-20912 | Clarity4K Ukrainian music
-20913 | Clarity4K Asia
-20914 | Clarity4K Мультляндия
-20915 | Clarity4K Семейный
-20916 | Clarity4K Korean music
-20917 | Clarity4K Travel blog
-20918 | Clarity4K Gamefilm
-20919 | Clarity4K Мультимир
-20920 | Clarity4K Relax камин
-20921 | Clarity4K Театр
-20922 | Clarity4K Звериный мир
-20923 | Clarity4K Космомир
-20924 | Clarity4K Ужасы VHS
-20925 | Clarity4K Avto blog
 20926 | Clarity4k КиноФраншизы
-20927 | Clarity4K Комедия
-20928 | Clarity4k Боевик
-20929 | Clarity4K Bollywood music
-20930 | Clarity4K Russian music
 20931 | Clarity4K Фэнтези
-20932 | Clarity4k Anime
 20933 | Clarity4K Kинодети Cсср
-20934 | Clarity4K КиноНовинки
-20935 | Clarity4K Walt Disney
-20936 | Clarity4k Сумеречный Эфир
-20937 | Clarity4K Heavy metal
-20938 | Clarity4K HBO series
-20939 | Clarity4K Запал
-20940 | Clarity4K Киношарм
-20941 | Clarity4K France music
-20942 | Clarity4K Latin music
-20943 | Clarity4K BluesString
-20944 | Clarity4K UrbanBlack
-20945 | Clarity4K RemasterWave
 20946 | Clarity4k Боевик VHS
 20947 | Clarity4K Комедия СССР 1
 20948 | Clarity4K Комедия СССР 2
@@ -883,59 +846,6 @@
 21029 | VeleS Гоблин
 211 | Fashion TV
 21104 | Clarity4K Galaxy Films
-21106 | Clarity4K Ужасы VHS (siries)
-21107 | Play-x Тайны Чапман HD
-21108 | Play-x Про людей и войну HD
-21109 | Play-x География уральских пельменей HD
-21110 | Play-x Военная приемка HD
-21111 | Play-x Импровизаторы HD
-21112 | Play-x 6 кадров HD
-21113 | Play-x music Enigmatic HD
-21114 | Play-x Между нами HD
-21115 | Play-x Beast Games HD
-21116 | Play-x Последний герой HD
-21117 | Play-x Русская дорога HD
-21118 | Play-x Уральские пельмени HD
-21119 | Play-x (90-е) HD
-21120 | Play-x Кинозал 1 HD
-21121 | Play-x Женский стендап HD
-21122 | Play-x Кинозал 23 HD
-21123 | Play-x Пограничный HD
-21124 | Play-x Кинозал 2 HD
-21125 | Play-x Кинозал 3 HD
-21126 | Play-x Кинозал 4 HD
-21127 | Play-x Кинозал 5 HD
-21128 | Play-x Кинозал 6 HD
-21129 | Play-x Кинозал 7 HD
-21130 | Play-x Кинозал 8 HD
-21131 | Play-x Кинозал 9 HD
-21132 | Play-x Кинозал 12 HD
-21133 | Play-x Кинозал 13 HD
-21134 | Play-x Кинозал 14 HD
-21135 | Play-x Кинозал 15 HD
-21136 | Play-x Кинозал 11 HD
-21137 | Play-x Кинозал 10 HD
-21138 | Play-x Кинозал 16 HD
-21139 | Play-x Кинозал 17 HD
-21140 | Play-x Кинозал 18 HD
-21141 | Play-x Кинозал 19 HD
-21142 | Play-x Кинозал 20 HD
-21143 | Play-x Кинозал 21 HD
-21144 | Play-x Кинозал 22 HD
-21145 | Play-x Муз Блатной Хит HD
-21147 | Play-x Муз Music 80s HD
-21148 | Play-x Муз Rock Pop Ballads HD
-21153 | Play-x Игра (тнт) HD
-21161 | Clarity4K HDR Cinema MIX 1
-21162 | Clarity4K HDR Cinema MIX 2
-21163 | Clarity4K HDR Cinema MIX 3
-21164 | Clarity4K HDR Cinema MIX 4
-21165 | Clarity4K HDR Cinema MIX 5
-21166 | Clarity4K HDR Cinema MIX 6
-21167 | Clarity4K HDR Cinema MIX 7
-21168 | Clarity4K HDR Cinema MIX 8
-21169 | Clarity4K HDR Cinema MIX 9
-21170 | Clarity4K HDR Cinema MIX 10
 21201 | BOX SportCast HD
 21202 | BOX Metall HD
 21203 | BOX Travel Premiere HD
@@ -1319,7 +1229,6 @@
 24317 | BBC News HD [UK]
 24318 | BBC Parliament [UK]
 24321 | CNN HD [UK]
-24323 | TRT WORLD [UK]
 24411 | Sky Sports Racing HD [UK]
 2445 | Sky Sport 3 (ONLY ON MATCHDAY)
 24451 | NHL Network USA [US]
@@ -1684,7 +1593,6 @@
 6791 | 360° HD
 6792 | 360°
 6811 | 24 Техно
-6822 | Minika Cocuk
 6853 | Успех
 6855 | Суббота! HD
 6856 | Суббота!
