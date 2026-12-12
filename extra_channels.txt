@@ -293,6 +293,7 @@
 1766 | Canal+ Sport 3 HD [PL]
 1767 | Canal+ Sport 4 HD [PL]
 17700 | UTV HD  [UK]
+17730 | CNBC [UK]
 17734 | Жара HD
 1775 | Пятый канал (+7)
 17801 | RTL  [DE]
@@ -1229,6 +1230,7 @@
 24317 | BBC News HD [UK]
 24318 | BBC Parliament [UK]
 24321 | CNN HD [UK]
+24323 | TRT WORLD [UK]
 24411 | Sky Sports Racing HD [UK]
 2445 | Sky Sport 3 (ONLY ON MATCHDAY)
 24451 | NHL Network USA [US]
@@ -1593,6 +1595,7 @@
 6791 | 360° HD
 6792 | 360°
 6811 | 24 Техно
+6822 | Minika Cocuk
 6853 | Успех
 6855 | Суббота! HD
 6856 | Суббота!
