@@ -1,4 +1,4 @@
-built: 2026-12-12 14:45 UTC | primary programmes seen: 489410
+built: 2026-12-13 05:57 UTC | primary programmes seen: 483217
 EXTRA_ONLY hist_hd <- https://iptv-epg.org/files/epg-il.xml: היסטוריהHD.il
 EXTRA_ONLY 2700 <- https://iptv-epg.org/files/epg-il.xml: ערוץ98.il
 EXTRA_ONLY style_il <- https://iptv-epg.org/files/epg-il.xml: ערוץהסטייל.il
@@ -7,46 +7,46 @@ EXTRA_ONLY ch3896 <- https://iptv-epg.org/files/epg-il.xml: MTVHITS.il
 EXTRA_ONLY entertainment-il <- https://iptv-epg.org/files/epg-il.xml: HOTEntertainment.il
 EXTRA_ONLY game-show-il-hd <- https://iptv-epg.org/files/epg-il.xml: ערוץהשעשועונים.il
 EXTRA_ONLY the-design-channel-il-hd <- https://iptv-epg.org/files/epg-il.xml: ערוץהעיצוב.il
-MATCH ch1130 IL: Sport 3 HD <- epg-il.xml: ['ספורט3HD.il']
 MATCH ch1129 IL: Sport 2 HD <- epg-il.xml: ['ספורט2HD.il']
 MATCH ch1131 IL: Sport 4 HD <- epg-il.xml: ['ספורט4HD.il']
 MATCH ch1128 IL: Sport 1 HD <- epg-il.xml: ['ספורט1HD.il', 'ספורט1SD.il']
-  USED ch1129 <- ספורט2HD.il: 26 progs (0 'no data'), reaches 12-14 17:40, primary ends 2026-12-13 13:50:00+00:00
-  USED ch1130 <- ספורט3HD.il: 17 progs (0 'no data'), reaches 12-14 11:55, primary ends 2026-12-13 13:50:00+00:00
-  USED ch1131 <- ספורט4HD.il: 21 progs (0 'no data'), reaches 12-14 21:25, primary ends 2026-12-13 13:45:00+00:00
-  USED ch1128 <- ספורט1SD.il: 68 progs (68 'no data'), reaches 12-15 07:00, primary ends 2026-12-13 13:50:00+00:00
-extra source ok: https://iptv-epg.org/files/epg-il.xml | channels in it: 154 | my channels extended: 77
+MATCH ch1130 IL: Sport 3 HD <- epg-il.xml: ['ספורט3HD.il']
+  USED ch1128 <- ספורט1SD.il: 69 progs (69 'no data'), reaches 12-15 23:00, primary ends 2026-12-14 05:10:00+00:00
+  USED ch1129 <- ספורט2HD.il: 22 progs (0 'no data'), reaches 12-14 17:40, primary ends 2026-12-14 05:00:00+00:00
+  USED ch1131 <- ספורט4HD.il: 15 progs (0 'no data'), reaches 12-14 21:25, primary ends 2026-12-14 05:45:00+00:00
+  USED ch1130 <- ספורט3HD.il: 10 progs (0 'no data'), reaches 12-14 11:55, primary ends 2026-12-14 05:50:00+00:00
+extra source ok: https://iptv-epg.org/files/epg-il.xml | channels in it: 154 | my channels extended: 76
 EXTRA_ONLY ch1623 <- https://iptv-epg.org/files/epg-us.xml: TennisChannel.us
 EXTRA_ONLY ch3922 <- https://iptv-epg.org/files/epg-us.xml: MTVClassic.us
 extra source ok: https://iptv-epg.org/files/epg-us.xml | channels in it: 12595 | my channels extended: 8
 extra source ok: https://iptv-epg.org/files/epg-ca.xml | channels in it: 741 | my channels extended: 5
 EXTRA_ONLY 21505 <- http://iptv-content.rv77.pw/epg.xml.gz: 21505
-MATCH ch1130 IL: Sport 3 HD <- epg.xml.gz: ['21565']
-MATCH ch335 UK: Sky Sports Main Even <- epg.xml.gz: ['24224']
+MATCH ch2628 IL: Sport 6 HD <- epg.xml.gz: ['21605']
 MATCH ch1129 IL: Sport 2 HD <- epg.xml.gz: ['21521']
+MATCH ch1498 UK: Sky Sports Tennis HD <- epg.xml.gz: ['22558']
+MATCH ch335 UK: Sky Sports Main Even <- epg.xml.gz: ['24224']
 MATCH ch1131 IL: Sport 4 HD <- epg.xml.gz: ['21566']
 MATCH ch1128 IL: Sport 1 HD <- epg.xml.gz: ['21522']
-MATCH ch2628 IL: Sport 6 HD <- epg.xml.gz: ['21605']
-MATCH ch1498 UK: Sky Sports Tennis HD <- epg.xml.gz: ['22558']
-MATCH ch2002 UK: TNT Sport 4 HD <- epg.xml.gz: ['24251', '24242']
-MATCH ch233 UK: TNT Sport 3 HD <- epg.xml.gz: ['24248', '24249']
-MATCH ch236 UK: TNT Sport 1 HD <- epg.xml.gz: ['24243', '24244']
 MATCH ch334 UK: TNT Sport 2 HD <- epg.xml.gz: ['24245', '24246']
-  USED ch1129 <- 21521: 26 progs (0 'no data'), reaches 12-14 17:40, primary ends 2026-12-14 17:40:00+00:00
-  USED ch1130 <- 21565: 17 progs (0 'no data'), reaches 12-14 11:55, primary ends 2026-12-14 11:55:00+00:00
-  USED ch2002 <- 24251: 64 progs (0 'no data'), reaches 12-15 01:00, primary ends 2026-12-13 14:30:00+00:00
-  USED ch236 <- 24243: 51 progs (0 'no data'), reaches 12-15 01:45, primary ends 2026-12-13 15:45:00+00:00
-  USED ch1131 <- 21566: 21 progs (0 'no data'), reaches 12-14 21:25, primary ends 2026-12-14 21:25:00+00:00
-  USED ch335 <- 24224: 56 progs (0 'no data'), reaches 12-15 22:00, primary ends 2026-12-13 16:00:00+00:00
-  USED ch2628 <- 21605: 16 progs (0 'no data'), reaches 12-14 22:20, primary ends 2026-12-13 14:00:00+00:00
-  USED ch1128 <- 21522: 40 progs (0 'no data'), reaches 12-14 19:10, primary ends 2026-12-13 13:50:00+00:00
-  USED ch1498 <- 22558: 16 progs (0 'no data'), reaches 12-13 05:00, primary ends 2026-12-13 14:30:00+00:00
-  USED ch233 <- 24248: 62 progs (0 'no data'), reaches 12-15 00:00, primary ends 2026-12-13 14:00:00+00:00
-  USED ch334 <- 24245: 59 progs (0 'no data'), reaches 12-15 01:30, primary ends 2026-12-13 16:45:00+00:00
-extra source ok: http://iptv-content.rv77.pw/epg.xml.gz | channels in it: 1866 | my channels extended: 34
-gap-fill entertainment-il: 0 programmes added from the primary source
-gap-fill hist_hd: 0 programmes added from the primary source
+MATCH ch1130 IL: Sport 3 HD <- epg.xml.gz: ['21565']
+MATCH ch233 UK: TNT Sport 3 HD <- epg.xml.gz: ['24248', '24249']
+MATCH ch2002 UK: TNT Sport 4 HD <- epg.xml.gz: ['24251', '24242']
+MATCH ch236 UK: TNT Sport 1 HD <- epg.xml.gz: ['24243', '24244']
+  USED ch1498 <- 22558: 23 progs (0 'no data'), reaches 12-14 05:00, primary ends 2026-12-14 05:00:00+00:00
+  USED ch2628 <- 21605: 10 progs (0 'no data'), reaches 12-14 22:20, primary ends 2026-12-14 05:45:00+00:00
+  USED ch2002 <- 24251: 73 progs (0 'no data'), reaches 12-16 01:00, primary ends 2026-12-14 05:00:00+00:00
+  USED ch335 <- 24224: 55 progs (0 'no data'), reaches 12-16 22:00, primary ends 2026-12-14 05:00:00+00:00
+  USED ch334 <- 24245: 85 progs (0 'no data'), reaches 12-16 00:15, primary ends 2026-12-14 06:00:00+00:00
+  USED ch1128 <- 21522: 28 progs (0 'no data'), reaches 12-14 19:10, primary ends 2026-12-14 05:10:00+00:00
+  USED ch1129 <- 21521: 22 progs (0 'no data'), reaches 12-14 17:40, primary ends 2026-12-14 17:40:00+00:00
+  USED ch233 <- 24248: 84 progs (0 'no data'), reaches 12-16 00:00, primary ends 2026-12-14 05:30:00+00:00
+  USED ch1131 <- 21566: 15 progs (0 'no data'), reaches 12-14 21:25, primary ends 2026-12-14 21:25:00+00:00
+  USED ch236 <- 24243: 57 progs (0 'no data'), reaches 12-16 00:15, primary ends 2026-12-14 05:30:00+00:00
+  USED ch1130 <- 21565: 10 progs (0 'no data'), reaches 12-14 11:55, primary ends 2026-12-14 11:55:00+00:00
+extra source ok: http://iptv-content.rv77.pw/epg.xml.gz | channels in it: 1865 | my channels extended: 49
 gap-fill ch3896: 0 programmes added from the primary source
+gap-fill hist_hd: 0 programmes added from the primary source
+gap-fill entertainment-il: 0 programmes added from the primary source
 gap-fill 2700: 0 programmes added from the primary source
 gap-fill style_il: 0 programmes added from the primary source
 gap-fill vacation_il: 0 programmes added from the primary source
@@ -55,366 +55,329 @@ gap-fill the-design-channel-il-hd: 0 programmes added from the primary source
 gap-fill ch3922: 1 programmes added from the primary source
 gap-fill ch1623: 0 programmes added from the primary source
 gap-fill 21505: 0 programmes added from the primary source
-CARRY-OVER trigger: 111 channels have < 3.0 days ahead
-CARRY-OVER 21505: 66 programmes from the previous epg.xml.gz
-CARRY-OVER ch030: 10 programmes from the previous epg.xml.gz
-CARRY-OVER ch1119: 5 programmes from the previous epg.xml.gz
-CARRY-OVER ch1122: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch1126: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch1132: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1134: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1135: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1138: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch1142: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1145: 26 programmes from the previous epg.xml.gz
-CARRY-OVER ch1151: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1152: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1155: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1156: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch1158: 2 programmes from the previous epg.xml.gz
+CARRY-OVER trigger: 130 channels have < 3.0 days ahead
+CARRY-OVER 21505: 55 programmes from the previous epg.xml.gz
+CARRY-OVER ch1119: 3 programmes from the previous epg.xml.gz
+CARRY-OVER ch1145: 15 programmes from the previous epg.xml.gz
 CARRY-OVER ch1159: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch1164: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1167: 4 programmes from the previous epg.xml.gz
-CARRY-OVER ch1170: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1171: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1178: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1181: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1182: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1183: 60 programmes from the previous epg.xml.gz
-CARRY-OVER ch1184: 6 programmes from the previous epg.xml.gz
-CARRY-OVER ch1186: 28 programmes from the previous epg.xml.gz
-CARRY-OVER ch1193: 19 programmes from the previous epg.xml.gz
-CARRY-OVER ch1194: 21 programmes from the previous epg.xml.gz
-CARRY-OVER ch1498: 25 programmes from the previous epg.xml.gz
-CARRY-OVER ch1623: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch1877: 15 programmes from the previous epg.xml.gz
-CARRY-OVER ch1905: 5 programmes from the previous epg.xml.gz
-CARRY-OVER ch1907: 12 programmes from the previous epg.xml.gz
-CARRY-OVER ch2003: 169 programmes from the previous epg.xml.gz
-CARRY-OVER ch2028: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch2086: 10 programmes from the previous epg.xml.gz
-CARRY-OVER ch2087: 38 programmes from the previous epg.xml.gz
-CARRY-OVER ch2494: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch2495: 19 programmes from the previous epg.xml.gz
-CARRY-OVER ch2496: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch2498: 9 programmes from the previous epg.xml.gz
-CARRY-OVER ch2499: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch2533: 41 programmes from the previous epg.xml.gz
-CARRY-OVER ch2534: 18 programmes from the previous epg.xml.gz
-CARRY-OVER ch2535: 7 programmes from the previous epg.xml.gz
-CARRY-OVER ch2536: 20 programmes from the previous epg.xml.gz
-CARRY-OVER ch2537: 19 programmes from the previous epg.xml.gz
-CARRY-OVER ch2538: 19 programmes from the previous epg.xml.gz
-CARRY-OVER ch2539: 48 programmes from the previous epg.xml.gz
-CARRY-OVER ch2540: 58 programmes from the previous epg.xml.gz
-CARRY-OVER ch2541: 61 programmes from the previous epg.xml.gz
-CARRY-OVER ch2542: 54 programmes from the previous epg.xml.gz
-CARRY-OVER ch2543: 39 programmes from the previous epg.xml.gz
-CARRY-OVER ch2544: 39 programmes from the previous epg.xml.gz
-CARRY-OVER ch2545: 78 programmes from the previous epg.xml.gz
-CARRY-OVER ch2611: 2 programmes from the previous epg.xml.gz
-CARRY-OVER ch2613: 23 programmes from the previous epg.xml.gz
-CARRY-OVER ch2617: 20 programmes from the previous epg.xml.gz
-CARRY-OVER ch2623: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch2626: 81 programmes from the previous epg.xml.gz
-CARRY-OVER ch2637: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch2640: 23 programmes from the previous epg.xml.gz
-CARRY-OVER ch2641: 39 programmes from the previous epg.xml.gz
-CARRY-OVER ch2643: 8 programmes from the previous epg.xml.gz
-CARRY-OVER ch2644: 36 programmes from the previous epg.xml.gz
-CARRY-OVER ch2646: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch2738: 5 programmes from the previous epg.xml.gz
-CARRY-OVER ch2750: 8 programmes from the previous epg.xml.gz
-CARRY-OVER ch2751: 13 programmes from the previous epg.xml.gz
-CARRY-OVER ch2753: 8 programmes from the previous epg.xml.gz
-CARRY-OVER ch2934: 64 programmes from the previous epg.xml.gz
-CARRY-OVER ch2935: 68 programmes from the previous epg.xml.gz
-CARRY-OVER ch3036: 19 programmes from the previous epg.xml.gz
-CARRY-OVER ch3133: 42 programmes from the previous epg.xml.gz
-CARRY-OVER ch3134: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch3174: 61 programmes from the previous epg.xml.gz
-CARRY-OVER ch3175: 39 programmes from the previous epg.xml.gz
-CARRY-OVER ch3224: 19 programmes from the previous epg.xml.gz
-CARRY-OVER ch3908: 42 programmes from the previous epg.xml.gz
-CARRY-OVER ch3922: 1 programmes from the previous epg.xml.gz
-CARRY-OVER ch4011: 20 programmes from the previous epg.xml.gz
-CARRY-OVER ch430: 2 programmes from the previous epg.xml.gz
-CARRY-OVER done: 1727 programmes added from epg.xml.gz
-HISTORY 3d68966: 3 programmes added
-HISTORY 421cd31: 2 programmes added
+CARRY-OVER ch1170: 2 programmes from the previous epg.xml.gz
+CARRY-OVER ch1176: 1 programmes from the previous epg.xml.gz
+CARRY-OVER ch1183: 32 programmes from the previous epg.xml.gz
+CARRY-OVER ch1186: 17 programmes from the previous epg.xml.gz
+CARRY-OVER ch1193: 9 programmes from the previous epg.xml.gz
+CARRY-OVER ch1194: 11 programmes from the previous epg.xml.gz
+CARRY-OVER ch1498: 14 programmes from the previous epg.xml.gz
+CARRY-OVER ch1877: 7 programmes from the previous epg.xml.gz
+CARRY-OVER ch2003: 86 programmes from the previous epg.xml.gz
+CARRY-OVER ch2086: 5 programmes from the previous epg.xml.gz
+CARRY-OVER ch2087: 20 programmes from the previous epg.xml.gz
+CARRY-OVER ch2495: 11 programmes from the previous epg.xml.gz
+CARRY-OVER ch2498: 2 programmes from the previous epg.xml.gz
+CARRY-OVER ch2533: 21 programmes from the previous epg.xml.gz
+CARRY-OVER ch2534: 9 programmes from the previous epg.xml.gz
+CARRY-OVER ch2535: 1 programmes from the previous epg.xml.gz
+CARRY-OVER ch2536: 9 programmes from the previous epg.xml.gz
+CARRY-OVER ch2537: 9 programmes from the previous epg.xml.gz
+CARRY-OVER ch2538: 9 programmes from the previous epg.xml.gz
+CARRY-OVER ch2539: 25 programmes from the previous epg.xml.gz
+CARRY-OVER ch2540: 31 programmes from the previous epg.xml.gz
+CARRY-OVER ch2541: 31 programmes from the previous epg.xml.gz
+CARRY-OVER ch2542: 28 programmes from the previous epg.xml.gz
+CARRY-OVER ch2543: 19 programmes from the previous epg.xml.gz
+CARRY-OVER ch2544: 20 programmes from the previous epg.xml.gz
+CARRY-OVER ch2545: 40 programmes from the previous epg.xml.gz
+CARRY-OVER ch2613: 11 programmes from the previous epg.xml.gz
+CARRY-OVER ch2617: 11 programmes from the previous epg.xml.gz
+CARRY-OVER ch2626: 41 programmes from the previous epg.xml.gz
+CARRY-OVER ch2640: 12 programmes from the previous epg.xml.gz
+CARRY-OVER ch2641: 20 programmes from the previous epg.xml.gz
+CARRY-OVER ch2643: 1 programmes from the previous epg.xml.gz
+CARRY-OVER ch2644: 18 programmes from the previous epg.xml.gz
+CARRY-OVER ch2750: 4 programmes from the previous epg.xml.gz
+CARRY-OVER ch2751: 8 programmes from the previous epg.xml.gz
+CARRY-OVER ch2934: 33 programmes from the previous epg.xml.gz
+CARRY-OVER ch2935: 33 programmes from the previous epg.xml.gz
+CARRY-OVER ch3036: 10 programmes from the previous epg.xml.gz
+CARRY-OVER ch3133: 21 programmes from the previous epg.xml.gz
+CARRY-OVER ch3174: 31 programmes from the previous epg.xml.gz
+CARRY-OVER ch3175: 21 programmes from the previous epg.xml.gz
+CARRY-OVER ch3224: 9 programmes from the previous epg.xml.gz
+CARRY-OVER ch3908: 25 programmes from the previous epg.xml.gz
+CARRY-OVER ch4011: 11 programmes from the previous epg.xml.gz
+CARRY-OVER ch492: 1 programmes from the previous epg.xml.gz
+CARRY-OVER done: 865 programmes added from epg.xml.gz
+HISTORY 5a3c9d3: 12 programmes added
 GAP-FILL ch1144 <- epg-il.xml HOT8.il: 0 programmes added
-GAP-FILL ch1144 <- epg.xml.gz 20489: 0 programmes added
+GAP-FILL ch1144 <- epg.xml.gz 20489: 4 programmes added
 GAP-FILL ch1144 <- epg.xml.gz 20490: 0 programmes added
 GAP-FILL ch1161 <- ch2633: 0 programmes added
 GAP-FILL ch1161 <- epg-il.xml HOTCinema1.il: 0 programmes added
 GAP-FILL ch1161 <- epg.xml.gz 20482: 0 programmes added
-LOOP-FILL 21505: 6 programmes added from the daily loop
+LOOP-FILL 21505: 13 programmes added from the daily loop
 channel    name                             progs  coverage
-2700       IL: Channel 98                     248  12-12 11:30 -> 12-17 22:00
-21505      Music Channel [IL]                 117  12-12 05:30 -> 12-19 14:45
-ch030      MTV Europe                          55  12-12 11:10 -> 12-13 21:00
-ch149      Sky Sport 1 HD                       9  12-11 03:00 -> 12-15 05:00
-ch150      Sky Sport 2 HD                       2  12-10 22:00 -> 12-15 05:00
-ch233      UK: TNT Sport 3 HD                  62  12-12 11:45 -> 12-15 00:00
-ch236      UK: TNT Sport 1 HD                  49  12-12 11:30 -> 12-15 01:45
-ch237      Deluxe Music HD                     44  12-12 10:00 -> 12-16 02:00
-ch334      UK: TNT Sport 2 HD                  59  12-12 11:00 -> 12-15 01:30
-ch335      UK: Sky Sports Main Event HD        41  12-12 11:30 -> 12-15 22:00
-ch427      IL: Channel 9 HD                    65  12-12 10:20 -> 12-15 00:15
-ch428      IL: Channel 11 HD                  146  12-12 10:45 -> 12-17 22:25
-ch429      IL: Channel 12 HD                  134  12-12 11:45 -> 12-17 22:45
-ch430      IL: Channel 13 HD                   42  12-12 11:38 -> 12-17 13:00
-ch492      Bridge TV Classic                    8  12-12 06:30 -> 12-13 21:00
-ch1025     UK: Zee TV HD                       70  12-12 11:00 -> 12-16 01:45
-ch1118     IL: Baby TV                       1181  12-12 11:30 -> 12-17 22:07
-ch1119     IL: Channel 14 HD                  126  12-11 14:10 -> 12-17 21:45
-ch1120     IL: Discovery Channel HD           161  12-12 11:35 -> 12-17 15:50
-ch1121     IL: Disney Channel HD              221  12-12 11:38 -> 12-15 22:06
-ch1122     IL: E!                             225  12-12 11:02 -> 12-17 22:10
-ch1124     IL: Food Channel HD                206  12-12 11:29 -> 12-17 22:17
-ch1126     IL: Nat Geo HD                     187  12-12 11:27 -> 12-17 22:45
-ch1128     IL: Sport 1 HD                      44  12-12 10:50 -> 12-14 19:10
-ch1129     IL: Sport 2 HD                      37  12-12 11:25 -> 12-14 17:40
-ch1130     IL: Sport 3 HD                      24  12-12 02:10 -> 12-14 11:55
-ch1131     IL: Sport 4 HD                      28  12-12 02:10 -> 12-14 21:25
-ch1132     IL: Sport 5 HD                      28  12-12 11:35 -> 12-17 12:00
-ch1133     IL: HOT Cinema Israeli HD           23  12-12 10:36 -> 12-13 13:51
-ch1134     IL: Sport 5 Plus                    22  12-12 10:35 -> 12-17 15:50
-ch1135     IL: Sport 5 Gold                   118  12-12 11:35 -> 12-17 23:05
-ch1136     IL: Travel Channel HD              163  12-12 11:14 -> 12-17 22:53
-ch1137     IL: YES Docu HD                    116  12-12 11:11 -> 12-17 22:21
-ch1138     IL: Nat Geo Wild HD                199  12-12 11:05 -> 12-17 22:28
-ch1139     IL: HOT Zone HD                    116  12-12 11:18 -> 12-15 21:28
-ch1140     IL: HOT Cinema 3 HD                 49  12-12 10:23 -> 12-15 20:00
-ch1141     IL: Good Life TV HD                200  12-12 11:06 -> 12-17 22:51
-ch1142     IL: Channel 24                     134  12-12 11:40 -> 12-15 22:09
-ch1143     IL: History HD                     166  12-12 11:08 -> 12-17 22:03
-ch1144     IL: HOT 8 HD                        95  12-12 10:00 -> 12-15 21:36
-ch1145     IL: ONE 2 HD                        55  12-12 11:44 -> 12-14 22:16
-ch1146     IL: Viva Vintage                    81  12-12 11:32 -> 12-15 00:40
-ch1147     IL: HOT 3 HD                       113  12-12 11:36 -> 12-15 21:30
-ch1148     IL: YES Movies Action HD            75  12-12 10:53 -> 12-17 22:02
-ch1149     IL: YES Movies Comedy HD            75  12-12 10:49 -> 12-17 22:41
-ch1150     IL: YES Movies Drama HD             71  12-12 10:26 -> 12-17 23:34
-ch1151     IL: YES Movies Kids HD               9  12-12 11:28 -> 12-17 22:00
-ch1152     IL: Yam Tihoni Plus                160  12-12 11:03 -> 12-17 22:17
-ch1153     IL: HOT Cinema Family HD            38  12-12 10:45 -> 12-15 02:59
-ch1154     IL: Hop                            553  12-12 11:34 -> 12-18 01:00
-ch1155     IL: Sport 5 Livе                    17  12-12 10:40 -> 12-13 21:59
-ch1156     IL: Sport 5 Stars                   27  12-12 08:20 -> 12-17 18:55
-ch1158     IL: YES TV Action HD               163  12-12 10:51 -> 12-17 22:34
-ch1159     IL: YES TV Comedy HD               236  12-12 11:23 -> 12-17 22:11
-ch1160     IL: YES TV Drama HD                156  12-12 10:43 -> 12-17 22:15
-ch1161     IL: HOT Cinema 1 HD                 42  12-12 11:39 -> 12-15 20:00
-ch1162     IL: Disney Jr.                     264  12-12 11:23 -> 12-15 22:10
-ch1163     IL: HOT Bidur HD                    39  12-12 11:23 -> 12-13 14:16
-ch1164     IL: Yam Tihoni 2                    37  12-12 11:00 -> 12-13 21:59
-ch1167     IL: Star Channel                   138  12-12 11:29 -> 12-15 22:05
-ch1170     IL: Luli                           674  12-12 11:43 -> 12-15 21:56
-ch1171     IL: Kan Chinuchit 23               357  12-12 11:22 -> 12-17 22:06
-ch1172     IL: HOT Cinema 2 HD                 47  12-12 10:20 -> 12-15 20:00
-ch1173     IL: HOT Real HD                    115  12-12 11:18 -> 12-15 00:28
-ch1174     IL: HOT Comedy Central HD          158  12-12 11:27 -> 12-15 21:48
-ch1175     IL: HOT HBO HD                      92  12-12 11:28 -> 12-15 21:50
-ch1176     IL: Health Channel HD               92  12-12 11:43 -> 12-15 00:11
-ch1178     IL: Humor Channel                  275  12-12 11:39 -> 12-17 22:07
-ch1181     IL: Makan 33 HD                     34  12-12 11:00 -> 12-13 21:59
-ch1182     IL: Reality HD                     164  12-12 10:36 -> 12-17 22:43
-ch1183     IL: Free Tv Сomedy 2 HD            112  12-12 11:04 -> 12-14 21:00
-ch1184     IL: Junior                         126  12-12 11:28 -> 12-15 21:35
-ch1185     IL: Nick HD                        334  12-12 11:37 -> 12-17 22:06
-ch1186     IL: ONE 1 HD                        54  12-12 09:55 -> 12-14 22:00
-ch1188     IL: Viva Premium HD                150  12-12 11:23 -> 12-17 22:30
-ch1189     IL: Viva                            32  12-12 11:03 -> 12-18 05:00
-ch1190     IL: Viva+                           80  12-12 11:25 -> 12-15 00:11
-ch1191     IL: Yam Tihoni HD                  142  12-12 11:02 -> 12-17 22:39
-ch1192     IL: HOT Cinema 4 HD                 47  12-12 09:52 -> 12-15 21:40
-ch1193     IL: Free Movies Comedy HD           36  12-12 11:35 -> 12-14 21:00
-ch1194     IL: Cellcom Movies Kids HD          41  12-12 10:21 -> 12-14 22:23
-ch1195     IL: ONE Doco                        78  12-12 11:44 -> 12-15 00:06
-ch1436     CA: TSN 5 HD                        80  12-12 06:00 -> 12-19 00:30
-ch1498     UK: Sky Sports Tennis HD            46  12-12 10:00 -> 12-14 21:00
-ch1549     CA: TSN 4 HD                        86  12-12 06:00 -> 12-19 00:30
-ch1623     US: Tennis Channel HD               65  12-12 03:30 -> 12-18 18:00
-ch1624     US: Tennis Channel 2 HD             67  12-12 11:00 -> 12-18 19:00
-ch1625     US: ESPN HD                         87  12-12 10:00 -> 12-18 19:30
-ch1626     US: ESPN 2 HD                      107  12-12 10:00 -> 12-18 19:00
-ch1877     Sky Sport Tennis HD DE              23  12-12 10:00 -> 12-14 22:45
-ch1905     HK: Now Sports 4 HD                 23  12-12 11:45 -> 12-13 22:00
-ch1907     HK: Now Sports 6 HD                 37  12-12 10:00 -> 12-13 21:30
-ch1915     IL: YES Plus Cinema HD              14  12-12 11:22 -> 12-13 13:45
-ch2002     UK: TNT Sport 4 HD                  50  12-12 10:15 -> 12-15 01:00
-ch2003     IL: Hop Pele HD                    315  12-12 11:42 -> 12-14 21:04
-ch2028     IL: Turkish Drama Plus             177  12-12 11:37 -> 12-17 22:16
-ch2029     IL: Turkish Drama 2                163  12-12 11:28 -> 12-17 22:32
-ch2030     IL: YES Israeli Cinema HD           91  12-12 11:11 -> 12-17 22:09
-ch2031     IL: Wiz                            417  12-12 11:34 -> 12-17 21:00
-ch2032     IL: Big                              1  12-11 20:00 -> 12-13 14:00
-ch2086     IL: Free Tv Karaoke HD              21  12-12 10:00 -> 12-14 22:00
-ch2087     IL: Free Tv Teva HD                 70  12-12 11:15 -> 12-14 21:19
-ch2138     IL: Hop Israeli Childhood           14  12-12 08:15 -> 12-13 14:00
-ch2211     IL: Sport 5 4K                      34  12-12 01:50 -> 12-17 23:00
-ch2494     IL: Channel 16 HD                   35  12-11 14:00 -> 12-13 21:59
-ch2495     IL: Cellcom Movies Action HD        35  12-12 11:36 -> 12-14 22:51
-ch2496     IL: Eurosport 1 HD                  77  12-12 10:56 -> 12-17 23:00
-ch2497     IL: Eurosport 2 HD                  81  12-12 11:45 -> 12-17 22:00
-ch2498     IL: Ego Total                       82  12-12 11:03 -> 12-15 00:19
-ch2499     IL: Cellcom Israel                  24  12-12 10:33 -> 12-13 21:59
-ch2500     IL: TeenNick                       334  12-12 11:20 -> 12-17 22:16
-ch2533     IL: Free Series Global HD           74  12-12 11:18 -> 12-14 21:40
-ch2534     IL: Free Movies Drama HD            33  12-12 10:51 -> 12-14 21:00
-ch2535     IL: Free Movies Horror HD           14  12-12 03:22 -> 12-14 21:05
-ch2536     IL: Free Movies Romantic HD         36  12-12 11:32 -> 12-14 21:00
-ch2537     IL: Free Movies Action HD           36  12-12 11:09 -> 12-14 21:00
-ch2538     IL: Free Israeli Movies HD          36  12-12 11:09 -> 12-14 21:06
-ch2539     IL: Free Tv Drama HD                91  12-12 11:21 -> 12-14 21:35
-ch2540     IL: Free Tv Comedy HD              107  12-12 11:35 -> 12-14 21:00
-ch2541     IL: Free Tv Lifestyle HD           114  12-12 11:36 -> 12-14 21:23
-ch2542     IL: Free Tv Cooking HD             102  12-12 11:36 -> 12-14 21:01
-ch2543     IL: Free Tv Doco HD                 72  12-12 11:28 -> 12-14 21:24
-ch2544     IL: Erez Nehederet HD               72  12-12 11:12 -> 12-14 21:00
-ch2545     IL: Savri HD                       142  12-12 11:30 -> 12-14 21:05
-ch2611     IL: Turkish Drama 3                177  12-12 11:32 -> 12-17 22:18
-ch2613     IL: HOT Senior HD                   44  12-12 10:43 -> 12-14 21:25
-ch2614     IL: HOT Buzz HD                     81  12-12 11:40 -> 12-13 14:00
-ch2616     IL: Bollywood                       58  12-12 11:05 -> 12-17 23:30
-ch2617     IL: Free Movies Family HD           38  12-12 11:09 -> 12-14 22:02
-ch2618     IL: MTV HD                          39  12-12 09:00 -> 12-18 00:00
-ch2623     IL: Sport 5 MAX                     22  12-12 10:45 -> 12-15 19:25
-ch2624     IL: Animal Planet HD               154  12-12 11:10 -> 12-17 22:00
-ch2625     IL: YoYo                           339  12-12 11:33 -> 12-15 00:09
-ch2626     IL: Logi                           147  12-12 11:25 -> 12-14 21:20
-ch2627     IL: Fomo                           134  12-12 11:26 -> 12-15 00:22
-ch2628     IL: Sport 6 HD                      20  12-12 10:00 -> 12-14 22:20
-ch2629     IL: Edge Sport HD                   96  12-12 11:11 -> 12-15 00:22
-ch2630     IL: Foody HD                       120  12-12 11:31 -> 12-15 00:35
-ch2631     IL: Home Plus                      120  12-12 11:14 -> 12-15 22:06
-ch2632     IL: TLC HD                         188  12-12 11:37 -> 12-17 22:30
-ch2633     IL: HOT Cinema 1 HD (ru)            42  12-12 11:39 -> 12-15 20:00
-ch2634     IL: HOT Cinema 2 HD (ru)            47  12-12 10:20 -> 12-15 20:00
-ch2635     IL: HOT Cinema 3 HD (ru)            49  12-12 10:23 -> 12-15 20:00
-ch2636     IL: HOT Cinema 4 HD (ru)            47  12-12 09:52 -> 12-15 21:40
-ch2637     IL: Nick Jr HD                     167  12-12 11:35 -> 12-15 00:07
-ch2638     IL: HOT Zone HD (ru)               116  12-12 11:18 -> 12-15 21:28
-ch2639     IL: Cellcom TV Shows HD             41  12-12 10:57 -> 12-13 14:41
-ch2640     IL: Cellcom Doco HD                 46  12-12 10:40 -> 12-14 21:40
-ch2641     IL: Spanish Drama Channel 1 HD      73  12-12 11:08 -> 12-14 21:01
-ch2642     IL: Fashion                         73  12-12 11:25 -> 12-13 21:00
-ch2643     IL: Zoom                           309  12-12 11:33 -> 12-17 22:03
-ch2644     IL: Zoom Toon HD                   377  12-12 11:26 -> 12-17 22:05
-ch2645     IL: Jim Jam                        398  12-12 11:25 -> 12-17 22:03
-ch2646     IL: Yalduti                         25  12-12 11:36 -> 12-13 21:59
-ch2738     CA: Now Rock HD                     19  12-12 11:15 -> 12-14 21:00
-ch2750     UK: Now 70s                         23  12-12 08:00 -> 12-15 04:00
-ch2751     UK: Now 80s                         33  12-12 08:00 -> 12-15 05:00
-ch2752     MTV Idol HD                         26  12-12 10:49 -> 12-13 14:26
-ch2753     HK: Now Sports 1 HD                 40  12-12 10:00 -> 12-13 21:00
-ch2758     MTV Pulse HD                        21  12-12 11:30 -> 12-13 14:13
-ch2766     MTV Base HD                         22  12-12 11:07 -> 12-13 13:56
-ch2824     IL: i24 News                        67  12-12 11:00 -> 12-15 02:00
-ch2884     CA: TSN 2 HD                       206  12-12 11:30 -> 12-19 00:30
-ch2886     CA: TSN 1 HD                        71  12-12 06:00 -> 12-19 00:30
-ch2934     IL: Aruch Sdarot Hahodiot          107  12-12 10:24 -> 12-14 21:11
-ch2935     IL: Aruch Sdarot Hahodiot 2        119  12-12 09:51 -> 12-14 21:05
-ch3030     IL: YES Plus Diamonds HD            15  12-12 09:34 -> 12-13 14:48
-ch3036     IL: Free Tv Feel Good               36  12-12 11:36 -> 12-14 21:14
-ch3133     IL: Spanish Drama Channel 2 HD      77  12-12 11:19 -> 12-14 21:26
-ch3134     IL: Kalkala 10 HD                   21  12-11 13:30 -> 12-13 21:59
-ch3172     CA: TSN 3 HD                        74  12-12 06:00 -> 12-19 01:00
-ch3174     IL: YES World Action HD             95  12-12 11:31 -> 12-14 22:30
-ch3175     IL: YES World Action 2 HD           75  12-12 11:28 -> 12-14 21:13
-ch3224     IL: Free Movies 10 Stars HD         34  12-12 11:34 -> 12-14 21:00
-ch3381     US: MTV 2 HD                       200  12-12 11:30 -> 12-18 18:00
+2700       IL: Channel 98                     221  12-12 23:32 -> 12-17 22:00
+21505      Music Channel [IL]                 119  12-13 02:30 -> 12-20 05:57
+ch030      MTV Europe                          42  12-13 02:35 -> 12-14 05:00
+ch149      Sky Sport 1 HD                       8  12-12 22:00 -> 12-16 00:30
+ch150      Sky Sport 2 HD                       2  12-10 22:00 -> 12-16 05:00
+ch233      UK: TNT Sport 3 HD                  84  12-13 02:15 -> 12-16 00:00
+ch236      UK: TNT Sport 1 HD                  53  12-13 02:00 -> 12-16 00:15
+ch237      Deluxe Music HD                     50  12-13 02:00 -> 12-17 02:00
+ch334      UK: TNT Sport 2 HD                  72  12-13 02:30 -> 12-16 00:15
+ch335      UK: Sky Sports Main Event HD        45  12-12 23:00 -> 12-16 22:00
+ch427      IL: Channel 9 HD                    80  12-13 02:35 -> 12-16 00:15
+ch428      IL: Channel 11 HD                  127  12-13 02:29 -> 12-17 22:25
+ch429      IL: Channel 12 HD                  120  12-13 02:20 -> 12-17 22:45
+ch430      IL: Channel 13 HD                   40  12-13 02:53 -> 12-17 13:00
+ch492      Bridge TV Classic                   12  12-12 20:00 -> 12-16 05:00
+ch1025     UK: Zee TV HD                       85  12-13 02:30 -> 12-17 01:40
+ch1118     IL: Baby TV                       1023  12-13 02:30 -> 12-17 22:07
+ch1119     IL: Channel 14 HD                  112  12-13 02:40 -> 12-17 21:45
+ch1120     IL: Discovery Channel HD           143  12-13 02:35 -> 12-17 15:50
+ch1121     IL: Disney Channel HD              187  12-13 02:38 -> 12-16 00:01
+ch1122     IL: E!                             200  12-13 02:45 -> 12-17 22:10
+ch1124     IL: Food Channel HD                184  12-13 00:00 -> 12-17 22:17
+ch1126     IL: Nat Geo HD                     164  12-13 02:33 -> 12-17 22:45
+ch1128     IL: Sport 1 HD                      39  12-13 01:25 -> 12-14 19:10
+ch1129     IL: Sport 2 HD                      40  12-13 02:00 -> 12-14 17:40
+ch1130     IL: Sport 3 HD                      22  12-13 02:10 -> 12-14 11:55
+ch1131     IL: Sport 4 HD                      31  12-13 02:10 -> 12-14 21:25
+ch1132     IL: Sport 5 HD                      28  12-13 01:30 -> 12-17 12:00
+ch1133     IL: HOT Cinema Israeli HD           21  12-13 02:13 -> 12-14 05:21
+ch1134     IL: Sport 5 Plus                    23  12-13 02:00 -> 12-17 15:50
+ch1135     IL: Sport 5 Gold                   105  12-13 01:50 -> 12-17 23:05
+ch1136     IL: Travel Channel HD              147  12-13 00:00 -> 12-17 22:53
+ch1137     IL: YES Docu HD                    103  12-13 02:27 -> 12-17 22:21
+ch1138     IL: Nat Geo Wild HD                170  12-13 02:39 -> 12-17 22:28
+ch1139     IL: HOT Zone HD                     99  12-13 01:35 -> 12-16 00:19
+ch1140     IL: HOT Cinema 3 HD                 42  12-13 02:50 -> 12-16 01:34
+ch1141     IL: Good Life TV HD                176  12-13 02:57 -> 12-17 22:51
+ch1142     IL: Channel 24                     142  12-13 02:19 -> 12-16 22:08
+ch1143     IL: History HD                     144  12-13 02:24 -> 12-17 22:03
+ch1144     IL: HOT 8 HD                        86  12-13 02:03 -> 12-16 00:51
+ch1145     IL: ONE 2 HD                        42  12-13 02:55 -> 12-14 22:16
+ch1146     IL: Viva Vintage                    94  12-13 02:52 -> 12-16 00:42
+ch1147     IL: HOT 3 HD                        94  12-13 02:14 -> 12-15 21:30
+ch1148     IL: YES Movies Action HD            68  12-13 01:23 -> 12-17 22:02
+ch1149     IL: YES Movies Comedy HD            67  12-13 02:22 -> 12-17 22:41
+ch1150     IL: YES Movies Drama HD             63  12-13 02:54 -> 12-17 23:34
+ch1151     IL: YES Movies Kids HD               1  12-13 01:00 -> 12-17 22:00
+ch1152     IL: Yam Tihoni Plus                139  12-13 02:49 -> 12-17 22:17
+ch1153     IL: HOT Cinema Family HD            49  12-12 17:52 -> 12-16 02:21
+ch1154     IL: Hop                            500  12-12 21:55 -> 12-18 01:00
+ch1155     IL: Sport 5 Livе                    14  12-13 02:00 -> 12-14 06:35
+ch1156     IL: Sport 5 Stars                   24  12-13 02:40 -> 12-17 18:55
+ch1158     IL: YES TV Action HD               143  12-13 02:25 -> 12-17 22:34
+ch1159     IL: YES TV Comedy HD               210  12-13 00:29 -> 12-17 22:11
+ch1160     IL: YES TV Drama HD                137  12-13 02:26 -> 12-17 22:15
+ch1161     IL: HOT Cinema 1 HD                 37  12-13 02:38 -> 12-16 00:01
+ch1162     IL: Disney Jr.                     216  12-13 02:55 -> 12-15 22:10
+ch1163     IL: HOT Bidur HD                    38  12-13 01:57 -> 12-14 06:00
+ch1164     IL: Yam Tihoni 2                    35  12-13 02:46 -> 12-14 05:00
+ch1167     IL: Star Channel                   151  12-13 02:36 -> 12-16 22:06
+ch1170     IL: Luli                           566  12-13 02:31 -> 12-16 00:00
+ch1171     IL: Kan Chinuchit 23               321  12-13 02:34 -> 12-17 22:06
+ch1172     IL: HOT Cinema 2 HD                 41  12-13 02:41 -> 12-16 01:34
+ch1173     IL: HOT Real HD                    126  12-13 01:58 -> 12-16 00:07
+ch1174     IL: HOT Comedy Central HD          137  12-13 02:18 -> 12-15 21:48
+ch1175     IL: HOT HBO HD                      78  12-13 02:20 -> 12-16 00:04
+ch1176     IL: Health Channel HD              104  12-13 01:00 -> 12-16 00:30
+ch1178     IL: Humor Channel                  253  12-13 02:23 -> 12-17 22:07
+ch1181     IL: Makan 33 HD                     33  12-13 02:42 -> 12-14 05:00
+ch1182     IL: Reality HD                     144  12-13 02:29 -> 12-17 22:43
+ch1183     IL: Free Tv Сomedy 2 HD             83  12-13 02:14 -> 12-14 21:00
+ch1184     IL: Junior                         118  12-13 02:54 -> 12-16 21:42
+ch1185     IL: Nick HD                        296  12-13 02:57 -> 12-17 22:06
+ch1186     IL: ONE 1 HD                        40  12-13 02:40 -> 12-14 22:00
+ch1188     IL: Viva Premium HD                128  12-13 02:47 -> 12-17 22:30
+ch1189     IL: Viva                            32  12-13 02:42 -> 12-18 05:00
+ch1190     IL: Viva+                           94  12-13 01:06 -> 12-16 00:03
+ch1191     IL: Yam Tihoni HD                  126  12-13 02:32 -> 12-17 22:39
+ch1192     IL: HOT Cinema 4 HD                 40  12-13 02:28 -> 12-16 02:06
+ch1193     IL: Free Movies Comedy HD           27  12-13 01:49 -> 12-14 21:00
+ch1194     IL: Cellcom Movies Kids HD          30  12-13 01:55 -> 12-14 22:23
+ch1195     IL: ONE Doco                        93  12-13 02:00 -> 12-16 00:04
+ch1436     CA: TSN 5 HD                        72  12-13 01:30 -> 12-19 00:30
+ch1498     UK: Sky Sports Tennis HD            34  12-13 02:00 -> 12-14 21:00
+ch1549     CA: TSN 4 HD                        76  12-13 01:30 -> 12-19 00:30
+ch1623     US: Tennis Channel HD               58  12-13 02:30 -> 12-18 18:00
+ch1624     US: Tennis Channel 2 HD             63  12-13 00:30 -> 12-18 19:00
+ch1625     US: ESPN HD                         77  12-13 00:45 -> 12-18 19:30
+ch1626     US: ESPN 2 HD                       97  12-13 02:00 -> 12-18 19:00
+ch1877     Sky Sport Tennis HD DE              19  12-13 02:30 -> 12-14 22:45
+ch1905     HK: Now Sports 4 HD                 20  12-13 01:00 -> 12-14 05:30
+ch1907     HK: Now Sports 6 HD                 27  12-13 02:30 -> 12-14 05:30
+ch1915     IL: YES Plus Cinema HD              15  12-13 01:10 -> 12-14 05:15
+ch2002     UK: TNT Sport 4 HD                  68  12-13 02:30 -> 12-16 01:00
+ch2003     IL: Hop Pele HD                    232  12-13 02:43 -> 12-14 21:04
+ch2028     IL: Turkish Drama Plus             155  12-13 02:53 -> 12-17 22:16
+ch2029     IL: Turkish Drama 2                144  12-13 02:45 -> 12-17 22:32
+ch2030     IL: YES Israeli Cinema HD           82  12-13 02:06 -> 12-17 22:09
+ch2031     IL: Wiz                            375  12-12 21:00 -> 12-17 21:00
+ch2032     IL: Big                              1  12-11 20:00 -> 12-13 16:00
+ch2086     IL: Free Tv Karaoke HD              15  12-13 01:00 -> 12-14 22:00
+ch2087     IL: Free Tv Teva HD                 53  12-13 02:07 -> 12-14 21:19
+ch2138     IL: Hop Israeli Childhood            9  12-13 05:30 -> 12-13 22:00
+ch2211     IL: Sport 5 4K                      29  12-13 01:50 -> 12-17 23:00
+ch2494     IL: Channel 16 HD                   36  12-13 02:15 -> 12-14 05:00
+ch2495     IL: Cellcom Movies Action HD        27  12-13 02:11 -> 12-14 22:51
+ch2496     IL: Eurosport 1 HD                  72  12-13 02:30 -> 12-17 23:00
+ch2497     IL: Eurosport 2 HD                  75  12-13 02:30 -> 12-17 22:00
+ch2498     IL: Ego Total                       90  12-13 02:00 -> 12-16 00:15
+ch2499     IL: Cellcom Israel                  21  12-13 02:19 -> 12-14 05:29
+ch2500     IL: TeenNick                       294  12-13 02:49 -> 12-17 22:16
+ch2533     IL: Free Series Global HD           56  12-13 02:44 -> 12-14 21:40
+ch2534     IL: Free Movies Drama HD            25  12-13 00:35 -> 12-14 21:00
+ch2535     IL: Free Movies Horror HD            9  12-13 01:36 -> 12-14 21:05
+ch2536     IL: Free Movies Romantic HD         27  12-13 02:14 -> 12-14 21:00
+ch2537     IL: Free Movies Action HD           27  12-13 01:28 -> 12-14 21:00
+ch2538     IL: Free Israeli Movies HD          26  12-13 02:14 -> 12-14 21:06
+ch2539     IL: Free Tv Drama HD                66  12-13 02:40 -> 12-14 21:35
+ch2540     IL: Free Tv Comedy HD               80  12-13 02:15 -> 12-14 21:00
+ch2541     IL: Free Tv Lifestyle HD            84  12-13 02:42 -> 12-14 21:23
+ch2542     IL: Free Tv Cooking HD              75  12-13 02:04 -> 12-14 21:01
+ch2543     IL: Free Tv Doco HD                 53  12-13 02:40 -> 12-14 21:24
+ch2544     IL: Erez Nehederet HD               54  12-13 02:25 -> 12-14 21:00
+ch2545     IL: Savri HD                       105  12-13 02:52 -> 12-14 21:05
+ch2611     IL: Turkish Drama 3                155  12-13 02:44 -> 12-17 22:18
+ch2613     IL: HOT Senior HD                   32  12-13 02:26 -> 12-14 21:25
+ch2614     IL: HOT Buzz HD                     85  12-13 02:40 -> 12-14 05:05
+ch2616     IL: Bollywood                       53  12-13 01:00 -> 12-17 23:30
+ch2617     IL: Free Movies Family HD           28  12-13 02:28 -> 12-14 22:02
+ch2618     IL: MTV HD                          34  12-13 00:00 -> 12-18 00:00
+ch2623     IL: Sport 5 MAX                     23  12-13 00:00 -> 12-15 19:25
+ch2624     IL: Animal Planet HD               134  12-13 02:45 -> 12-17 22:00
+ch2625     IL: YoYo                           268  12-13 02:46 -> 12-15 02:43
+ch2626     IL: Logi                           110  12-13 02:40 -> 12-14 21:20
+ch2627     IL: Fomo                           152  12-13 02:18 -> 12-16 00:00
+ch2628     IL: Sport 6 HD                      17  12-13 02:10 -> 12-14 22:20
+ch2629     IL: Edge Sport HD                  109  12-13 02:28 -> 12-16 00:45
+ch2630     IL: Foody HD                       135  12-13 02:29 -> 12-16 00:33
+ch2631     IL: Home Plus                      133  12-13 02:44 -> 12-16 22:18
+ch2632     IL: TLC HD                         168  12-13 02:15 -> 12-17 22:30
+ch2633     IL: HOT Cinema 1 HD (ru)            37  12-13 02:38 -> 12-16 00:01
+ch2634     IL: HOT Cinema 2 HD (ru)            41  12-13 02:41 -> 12-16 01:34
+ch2635     IL: HOT Cinema 3 HD (ru)            42  12-13 02:50 -> 12-16 01:34
+ch2636     IL: HOT Cinema 4 HD (ru)            40  12-13 02:28 -> 12-16 02:06
+ch2637     IL: Nick Jr HD                     192  12-13 02:44 -> 12-16 00:07
+ch2638     IL: HOT Zone HD (ru)                99  12-13 01:35 -> 12-16 00:19
+ch2639     IL: Cellcom TV Shows HD             39  12-13 02:37 -> 12-14 05:38
+ch2640     IL: Cellcom Doco HD                 33  12-13 02:35 -> 12-14 21:40
+ch2641     IL: Spanish Drama Channel 1 HD      53  12-13 02:44 -> 12-14 21:01
+ch2642     IL: Fashion                         98  12-13 00:05 -> 12-16 00:00
+ch2643     IL: Zoom                           270  12-13 02:54 -> 12-17 22:03
+ch2644     IL: Zoom Toon HD                   318  12-13 02:40 -> 12-17 22:05
+ch2645     IL: Jim Jam                        371  12-13 02:53 -> 12-18 01:57
+ch2646     IL: Yalduti                         26  12-12 19:15 -> 12-14 05:04
+ch2738     CA: Now Rock HD                     13  12-12 20:00 -> 12-14 21:00
+ch2750     UK: Now 70s                         22  12-13 00:00 -> 12-15 04:00
+ch2751     UK: Now 80s                         25  12-13 00:00 -> 12-15 05:00
+ch2752     MTV Idol HD                         24  12-13 01:44 -> 12-14 05:03
+ch2753     HK: Now Sports 1 HD                 30  12-13 02:45 -> 12-14 05:00
+ch2758     MTV Pulse HD                        20  12-13 02:52 -> 12-14 05:17
+ch2766     MTV Base HD                         23  12-13 02:04 -> 12-14 04:42
+ch2824     IL: i24 News                        80  12-12 23:00 -> 12-16 02:00
+ch2884     CA: TSN 2 HD                       189  12-13 02:30 -> 12-19 00:30
+ch2886     CA: TSN 1 HD                        61  12-13 02:00 -> 12-19 00:30
+ch2934     IL: Aruch Sdarot Hahodiot           91  12-13 02:50 -> 12-14 21:11
+ch2935     IL: Aruch Sdarot Hahodiot 2         96  12-13 02:38 -> 12-14 21:05
+ch3030     IL: YES Plus Diamonds HD            15  12-13 01:52 -> 12-14 05:20
+ch3036     IL: Free Tv Feel Good               26  12-13 02:56 -> 12-14 21:14
+ch3133     IL: Spanish Drama Channel 2 HD      57  12-13 02:16 -> 12-14 21:26
+ch3134     IL: Kalkala 10 HD                   25  12-13 02:00 -> 12-14 05:00
+ch3172     CA: TSN 3 HD                        67  12-13 02:00 -> 12-19 01:00
+ch3174     IL: YES World Action HD             65  12-13 02:26 -> 12-14 22:30
+ch3175     IL: YES World Action 2 HD           55  12-13 02:25 -> 12-14 21:13
+ch3224     IL: Free Movies 10 Stars HD         27  12-13 01:11 -> 12-14 21:00
+ch3381     US: MTV 2 HD                       170  12-13 02:30 -> 12-18 18:00
 ch3395                                          0  NO PROGRAMMES
 ch3396                                          0  NO PROGRAMMES
 ch3420                                          0  NO PROGRAMMES
-ch3432     US: MTV HD                         251  12-12 11:30 -> 12-18 18:00
-ch3594     MTV Shows HD                         2  12-11 23:50 -> 12-13 14:05
-ch3895     MTV Club HD                         22  12-12 11:42 -> 12-13 14:04
+ch3432     US: MTV HD                         224  12-13 02:30 -> 12-18 18:00
+ch3594     MTV Shows HD                         1  12-12 15:17 -> 12-14 05:16
+ch3895     MTV Club HD                         22  12-13 02:28 -> 12-14 05:01
 ch3896     MTV Hits HD                          1  12-11 22:00 -> 12-17 22:00
-ch3908     IL: Dramot Youmiyout HD             74  12-12 11:15 -> 12-14 21:20
-ch3915     MTV Dance HD                         9  12-12 11:19 -> 12-13 13:57
-ch3916     MTV 80s HD                           8  12-12 10:46 -> 12-13 13:57
-ch3917     MTV 90s HD                          28  12-12 10:55 -> 12-13 14:13
-ch3918     MTV 00s HD                          10  12-12 10:59 -> 12-13 15:37
-ch3919     MTV OMG HD                          10  12-12 10:08 -> 12-13 13:44
-ch3920     MTV Rocks HD                        10  12-12 08:07 -> 12-13 16:16
-ch3921     MTV Brand New HD                    15  12-12 11:03 -> 12-13 14:24
-ch3922     MTV Classic HD                      37  12-12 06:00 -> 12-18 18:00
-ch3923     MTV Music 24 HD                     10  12-12 08:17 -> 12-13 14:28
-ch3924     MTV Gold HD                         12  12-12 10:09 -> 12-13 16:56
-ch4011     CZ: Retro Music TV                  37  12-12 10:00 -> 12-14 21:00
-ch4033     IL: YES Plus Love HD                16  12-12 10:42 -> 12-13 14:33
-ch4034     IL: YES Plus Dark HD                18  12-12 10:08 -> 12-13 14:56
-ch4035     IL: Beautyz HD                      10  12-12 11:15 -> 12-12 22:03
-ch4036     IL: Bama Israelit HD                16  12-12 10:00 -> 12-13 14:14
-ch4051     IL: Arutz Hagiborim HD               1  12-11 20:00 -> 12-13 14:00
-ch4054     IL: Arutz Pesha Amiti HD             1  12-11 20:00 -> 12-13 14:00
-hist_hd    IL: היסטוריה HD                    181  12-12 11:08 -> 12-17 22:03
-style_il   IL: The Style Channel              335  12-12 11:25 -> 12-17 22:09
-vacation_il IL: The Vacation Channel           285  12-12 11:38 -> 12-17 22:08
-game-show-il-hd IL: Game Show Channel              207  12-12 11:37 -> 12-17 22:46
-entertainment-il IL: HOT Entertainment              110  12-12 10:39 -> 12-15 21:40
-the-design-channel-il-hd IL: Design Channel                 274  12-12 11:11 -> 12-17 22:05
+ch3908     IL: Dramot Youmiyout HD             55  12-12 22:17 -> 12-14 21:20
+ch3915     MTV Dance HD                        10  12-13 00:21 -> 12-14 06:00
+ch3916     MTV 80s HD                           9  12-13 01:12 -> 12-14 06:24
+ch3917     MTV 90s HD                          27  12-13 02:38 -> 12-14 04:54
+ch3918     MTV 00s HD                           9  12-13 02:03 -> 12-14 07:35
+ch3919     MTV OMG HD                          10  12-12 23:49 -> 12-14 05:50
+ch3920     MTV Rocks HD                         9  12-13 01:09 -> 12-14 04:42
+ch3921     MTV Brand New HD                    15  12-13 01:39 -> 12-14 05:58
+ch3922     MTV Classic HD                      32  12-13 00:57 -> 12-18 18:00
+ch3923     MTV Music 24 HD                     10  12-13 02:28 -> 12-14 05:33
+ch3924     MTV Gold HD                         11  12-13 02:49 -> 12-14 05:43
+ch4011     CZ: Retro Music TV                  28  12-13 00:30 -> 12-14 21:00
+ch4033     IL: YES Plus Love HD                15  12-13 01:57 -> 12-14 05:27
+ch4034     IL: YES Plus Dark HD                18  12-13 01:43 -> 12-14 05:07
+ch4035     IL: Beautyz HD                       0  NO PROGRAMMES
+ch4036     IL: Bama Israelit HD                16  12-13 02:00 -> 12-14 05:00
+ch4051     IL: Arutz Hagiborim HD               1  12-11 20:00 -> 12-13 16:00
+ch4054     IL: Arutz Pesha Amiti HD             1  12-11 20:00 -> 12-13 16:00
+hist_hd    IL: היסטוריה HD                    158  12-13 02:51 -> 12-17 22:03
+style_il   IL: The Style Channel              297  12-13 02:38 -> 12-17 22:09
+vacation_il IL: The Vacation Channel           250  12-13 02:50 -> 12-17 22:08
+game-show-il-hd IL: Game Show Channel              183  12-13 02:45 -> 12-17 22:46
+entertainment-il IL: HOT Entertainment              107  12-13 01:57 -> 12-16 00:18
+the-design-channel-il-hd IL: Design Channel                 243  12-13 02:04 -> 12-17 22:05
 SHORT (< 6.5 days ahead): 205 of 206 channels
-  short ch3396                                  ends 12-12 14:45
-  short ch3420                                  ends 12-12 14:45
-  short ch3395                                  ends 12-12 14:45
-  short ch4035   IL: Beautyz HD                 ends 12-12 22:03 | similar in extras: ['beyaz', 'bet']
-  short ch3919   MTV OMG HD                     ends 12-13 13:44 | similar in extras: ['mtvyo', 'tvo']
-  short ch1915   IL: YES Plus Cinema HD         ends 12-13 13:45 | similar in extras: ['bcucinemaplus', 'cinemaclassic']
-  short ch1133   IL: HOT Cinema Israeli HD      ends 12-13 13:51 | similar in extras: ['4cinemahot', '3cinemahot']
-  short ch2766   MTV Base HD                    ends 12-13 13:56 | similar in extras: ['cbskmtv', 'blazetv']
-  short ch3916   MTV 80s HD                     ends 12-13 13:57 | similar in extras: ['80smtv', 'mtv']
-  short ch3915   MTV Dance HD                   ends 12-13 13:57 | similar in extras: ['sundancetv', 'acetv']
-  short ch2138   IL: Hop Israeli Childhood      ends 12-13 14:00 | similar in extras: ['fashionisraeli']
-  short ch4051   IL: Arutz Hagiborim HD         ends 12-13 14:00
-  short ch2032   IL: Big                        ends 12-13 14:00 | similar in extras: ['binge', 'rig']
-  short ch4054   IL: Arutz Pesha Amiti HD       ends 12-13 14:00
-  short ch2614   IL: HOT Buzz HD                ends 12-13 14:00 | similar in extras: ['buzzrtv', 'buzzr']
-  short ch3895   MTV Club HD                    ends 12-13 14:04 | similar in extras: ['clubmtv', 'clubbertv']
-  short ch3594   MTV Shows HD                   ends 12-13 14:05 | similar in extras: ['show', 'mtvwest']
-  short ch2758   MTV Pulse HD                   ends 12-13 14:13 | similar in extras: ['thepulse', 'metvplus']
-  short ch3917   MTV 90s HD                     ends 12-13 14:13 | similar in extras: ['80smtv', 'mtv']
-  short ch4036   IL: Bama Israelit HD           ends 12-13 14:14 | similar in extras: ['israeliyes', 'cbsreality']
-  short ch1163   IL: HOT Bidur HD               ends 12-13 14:16
-  short ch3921   MTV Brand New HD               ends 12-13 14:24 | similar in extras: ['frontnews', 'atnddnews']
-  short ch2752   MTV Idol HD                    ends 12-13 14:26 | similar in extras: ['kidoodletv', 'iontv']
-  short ch3923   MTV Music 24 HD                ends 12-13 14:28 | similar in extras: ['cmtmusic', 'music']
-  short ch4033   IL: YES Plus Love HD           ends 12-13 14:33 | similar in extras: ['veplus', 'ilovelucy']
-  short ch2639   IL: Cellcom TV Shows HD        ends 12-13 14:41
-  short ch3030   IL: YES Plus Diamonds HD       ends 12-13 14:48 | similar in extras: ['ionplus', 'dramamoviesrusyes']
-  short ch4034   IL: YES Plus Dark HD           ends 12-13 14:56 | similar in extras: ['darkplutoshadows', 'starplus']
-  short ch3918   MTV 00s HD                     ends 12-13 15:37 | similar in extras: ['80smtv', 'mtv']
-  short ch3920   MTV Rocks HD                   ends 12-13 16:16 | similar in extras: ['matlock', 'xiterock']
-  short ch3924   MTV Gold HD                    ends 12-13 16:56 | similar in extras: ['goltv', 'godtv']
-  short ch2753   HK: Now Sports 1 HD            ends 12-13 21:00 | similar in extras: ['1sport', '1skysport']
-  short ch492    Bridge TV Classic              ends 12-13 21:00 | similar in extras: ['bridgeclassic', 'betclassics']
-  short ch030    MTV Europe                     ends 12-13 21:00 | similar in extras: ['eurosport', 'eurosport2']
-  short ch2642   IL: Fashion                    ends 12-13 21:00 | similar in extras: ['fashion', 'vasion']
-  short ch1907   HK: Now Sports 6 HD            ends 12-13 21:30 | similar in extras: ['6sport', '6skysport']
-  short ch2494   IL: Channel 16 HD              ends 12-13 21:59 | similar in extras: ['816', '716']
-  short ch1164   IL: Yam Tihoni 2               ends 12-13 21:59
-  short ch1181   IL: Makan 33 HD                ends 12-13 21:59 | similar in extras: ['33mikan']
-  short ch3134   IL: Kalkala 10 HD              ends 12-13 21:59
-  short ch2499   IL: Cellcom Israel             ends 12-13 21:59
-  short ch2646   IL: Yalduti                    ends 12-13 21:59 | similar in extras: ['adultswim']
-  short ch1155   IL: Sport 5 Livе               ends 12-13 21:59 | similar in extras: ['5livesport', '5sport']
-  short ch1905   HK: Now Sports 4 HD            ends 12-13 22:00 | similar in extras: ['4knbcsport', '4k5sport']
+  short ch3395                                  ends 12-13 05:57
+  short ch3420                                  ends 12-13 05:57
+  short ch4035   IL: Beautyz HD                 ends 12-13 05:57 | similar in extras: ['beyaz', 'bet']
+  short ch3396                                  ends 12-13 05:57
+  short ch4051   IL: Arutz Hagiborim HD         ends 12-13 16:00
+  short ch2032   IL: Big                        ends 12-13 16:00 | similar in extras: ['binge', 'rig']
+  short ch4054   IL: Arutz Pesha Amiti HD       ends 12-13 16:00
+  short ch2138   IL: Hop Israeli Childhood      ends 12-13 22:00 | similar in extras: ['fashionisraeli']
+  short ch3920   MTV Rocks HD                   ends 12-14 04:42 | similar in extras: ['matlock', 'xiterock']
+  short ch2766   MTV Base HD                    ends 12-14 04:42 | similar in extras: ['cbskmtv', 'blazetv']
+  short ch3917   MTV 90s HD                     ends 12-14 04:54 | similar in extras: ['80smtv', 'mtv']
+  short ch1164   IL: Yam Tihoni 2               ends 12-14 05:00
+  short ch030    MTV Europe                     ends 12-14 05:00 | similar in extras: ['eurosport', 'eurosport2']
+  short ch2753   HK: Now Sports 1 HD            ends 12-14 05:00 | similar in extras: ['1sport', '1skysport']
+  short ch1181   IL: Makan 33 HD                ends 12-14 05:00 | similar in extras: ['33mikan']
+  short ch3134   IL: Kalkala 10 HD              ends 12-14 05:00
+  short ch4036   IL: Bama Israelit HD           ends 12-14 05:00 | similar in extras: ['israeliyes', 'cbsreality']
+  short ch2494   IL: Channel 16 HD              ends 12-14 05:00 | similar in extras: ['816', '716']
+  short ch3895   MTV Club HD                    ends 12-14 05:01 | similar in extras: ['clubmtv', 'clubbertv']
+  short ch2752   MTV Idol HD                    ends 12-14 05:03 | similar in extras: ['kidoodletv', 'iontv']
+  short ch2646   IL: Yalduti                    ends 12-14 05:04 | similar in extras: ['adultswim']
+  short ch2614   IL: HOT Buzz HD                ends 12-14 05:05 | similar in extras: ['buzzrtv', 'buzzr']
+  short ch4034   IL: YES Plus Dark HD           ends 12-14 05:07 | similar in extras: ['darkplutoshadows', 'starplus']
+  short ch1915   IL: YES Plus Cinema HD         ends 12-14 05:15 | similar in extras: ['bcucinemaplus', 'cinemaclassic']
+  short ch3594   MTV Shows HD                   ends 12-14 05:16 | similar in extras: ['show', 'mtvwest']
+  short ch2758   MTV Pulse HD                   ends 12-14 05:17 | similar in extras: ['thepulse', 'metvplus']
+  short ch3030   IL: YES Plus Diamonds HD       ends 12-14 05:20 | similar in extras: ['ionplus', 'dramamoviesrusyes']
+  short ch1133   IL: HOT Cinema Israeli HD      ends 12-14 05:21 | similar in extras: ['4cinemahot', '3cinemahot']
+  short ch4033   IL: YES Plus Love HD           ends 12-14 05:27 | similar in extras: ['veplus', 'ilovelucy']
+  short ch2499   IL: Cellcom Israel             ends 12-14 05:29
+  short ch1905   HK: Now Sports 4 HD            ends 12-14 05:30 | similar in extras: ['4knbcsport', '4k5sport']
+  short ch1907   HK: Now Sports 6 HD            ends 12-14 05:30 | similar in extras: ['6sport', '6skysport']
+  short ch3923   MTV Music 24 HD                ends 12-14 05:33 | similar in extras: ['cmtmusic', 'music']
+  short ch2639   IL: Cellcom TV Shows HD        ends 12-14 05:38
+  short ch3924   MTV Gold HD                    ends 12-14 05:43 | similar in extras: ['goltv', 'godtv']
+  short ch3919   MTV OMG HD                     ends 12-14 05:50 | similar in extras: ['mtvyo', 'tvo']
+  short ch3921   MTV Brand New HD               ends 12-14 05:58 | similar in extras: ['frontnews', 'atnddnews']
+  short ch1163   IL: HOT Bidur HD               ends 12-14 06:00
+  short ch3915   MTV Dance HD                   ends 12-14 06:00 | similar in extras: ['sundancetv', 'acetv']
+  short ch3916   MTV 80s HD                     ends 12-14 06:24 | similar in extras: ['80smtv', 'mtv']
+  short ch1155   IL: Sport 5 Livе               ends 12-14 06:35 | similar in extras: ['5livesport', '5sport']
+  short ch3918   MTV 00s HD                     ends 12-14 07:35 | similar in extras: ['80smtv', 'mtv']
   short ch1130   IL: Sport 3 HD                 ends 12-14 11:55 | similar in extras: ['3sport', 'sport1']
   short ch1129   IL: Sport 2 HD                 ends 12-14 17:40 | similar in extras: ['2sport', 'sport1']
   short ch1128   IL: Sport 1 HD                 ends 12-14 19:10 | similar in extras: ['1sport', 'sport1']
-  short ch2534   IL: Free Movies Drama HD       ends 12-14 21:00 | similar in extras: ['dramamoviesyes', 'dramamoviesrusyes']
+  short ch1498   UK: Sky Sports Tennis HD       ends 12-14 21:00 | similar in extras: ['skysporttennis', '9skysport']
+  short ch4011   CZ: Retro Music TV             ends 12-14 21:00 | similar in extras: ['rusticretreats', 'retro']
+  short ch2536   IL: Free Movies Romantic HD    ends 12-14 21:00 | similar in extras: ['yesmoviesdrama', 'yesmoviesaction']
+  short ch2540   IL: Free Tv Comedy HD          ends 12-14 21:00 | similar in extras: ['comedyfx', 'comedyfilmrise']
+  short ch2537   IL: Free Movies Action HD      ends 12-14 21:00 | similar in extras: ['actionmoviesyes', 'atnmovies']
   short ch1193   IL: Free Movies Comedy HD      ends 12-14 21:00 | similar in extras: ['comedymoviesyes', 'betcomedymovies']
   short ch2544   IL: Erez Nehederet HD          ends 12-14 21:00 | similar in extras: ['fernsehenmdr']
-  short ch2540   IL: Free Tv Comedy HD          ends 12-14 21:00 | similar in extras: ['comedyfx', 'comedyfilmrise']
-  short ch4011   CZ: Retro Music TV             ends 12-14 21:00 | similar in extras: ['rusticretreats', 'retro']
-  short ch2738   CA: Now Rock HD                ends 12-14 21:00 | similar in extras: ['womenofrock', 'vevorock']
-  short ch2537   IL: Free Movies Action HD      ends 12-14 21:00 | similar in extras: ['actionmoviesyes', 'atnmovies']
-  short ch2536   IL: Free Movies Romantic HD    ends 12-14 21:00 | similar in extras: ['yesmoviesdrama', 'yesmoviesaction']
-  short ch1183   IL: Free Tv Сomedy 2 HD        ends 12-14 21:00 | similar in extras: ['purecomedy', 'freeform']
-  short ch1498   UK: Sky Sports Tennis HD       ends 12-14 21:00 | similar in extras: ['skysporttennis', '9skysport']
   short ch3224   IL: Free Movies 10 Stars HD    ends 12-14 21:00
+  short ch1183   IL: Free Tv Сomedy 2 HD        ends 12-14 21:00 | similar in extras: ['purecomedy', 'freeform']
+  short ch2534   IL: Free Movies Drama HD       ends 12-14 21:00 | similar in extras: ['dramamoviesyes', 'dramamoviesrusyes']
+  short ch2738   CA: Now Rock HD                ends 12-14 21:00 | similar in extras: ['womenofrock', 'vevorock']
   short ch2641   IL: Spanish Drama Channel 1 HD ends 12-14 21:01 | similar in extras: ['dramaoasis', 'dramasplusturkish']
   short ch2542   IL: Free Tv Cooking HD         ends 12-14 21:01 | similar in extras: ['cooking', 'cookingwest']
   short ch2003   IL: Hop Pele HD                ends 12-14 21:04 | similar in extras: ['hope', 'shoplc']
@@ -426,8 +389,8 @@ SHORT (< 6.5 days ahead): 205 of 206 channels
   short ch3175   IL: YES World Action 2 HD      ends 12-14 21:13 | similar in extras: ['actionyes', 'actionmoviesyes']
   short ch3036   IL: Free Tv Feel Good          ends 12-14 21:14 | similar in extras: ['feelgooddrama']
   short ch2087   IL: Free Tv Teva HD            ends 12-14 21:19 | similar in extras: ['retv', 'feva']
-  short ch2626   IL: Logi                       ends 12-14 21:20 | similar in extras: ['logo']
   short ch3908   IL: Dramot Youmiyout HD        ends 12-14 21:20
+  short ch2626   IL: Logi                       ends 12-14 21:20 | similar in extras: ['logo']
   short ch2541   IL: Free Tv Lifestyle HD       ends 12-14 21:23 | similar in extras: ['freestyledance', 'freeformwest']
   short ch2543   IL: Free Tv Doco HD            ends 12-14 21:24 | similar in extras: ['docoone', 'docrt']
   short ch1131   IL: Sport 4 HD                 ends 12-14 21:25 | similar in extras: ['4sport', '4k5sport']
@@ -445,54 +408,56 @@ SHORT (< 6.5 days ahead): 205 of 206 channels
   short ch3174   IL: YES World Action HD        ends 12-14 22:30 | similar in extras: ['actionyes', 'actionmoviesyes']
   short ch1877   Sky Sport Tennis HD DE         ends 12-14 22:45 | similar in extras: ['skysporttennis', 'newsskysport']
   short ch2495   IL: Cellcom Movies Action HD   ends 12-14 22:51 | similar in extras: ['actionhollywoodmovies', 'actionmoviesyes']
-  short ch233    UK: TNT Sport 3 HD             ends 12-15 00:00 | similar in extras: ['3sporttnt', '4sporttnt']
-  short ch1195   IL: ONE Doco                   ends 12-15 00:06 | similar in extras: ['docoone', 'octane']
-  short ch2637   IL: Nick Jr HD                 ends 12-15 00:07 | similar in extras: ['jrnick', 'jrnicktoo']
-  short ch2625   IL: YoYo                       ends 12-15 00:09 | similar in extras: ['yoyo']
-  short ch1176   IL: Health Channel HD          ends 12-15 00:11 | similar in extras: ['health', 'halatv']
-  short ch1190   IL: Viva+                      ends 12-15 00:11 | similar in extras: ['plusviva', 'plusve']
-  short ch427    IL: Channel 9 HD               ends 12-15 00:15 | similar in extras: ['9']
-  short ch2498   IL: Ego Total                  ends 12-15 00:19 | similar in extras: ['egototal', 'goal']
-  short ch2627   IL: Fomo                       ends 12-15 00:22 | similar in extras: ['fomo', 'food']
-  short ch2629   IL: Edge Sport HD              ends 12-15 00:22 | similar in extras: ['edgesport', 'leagueqsport']
-  short ch1173   IL: HOT Real HD                ends 12-15 00:28 | similar in extras: ['hotreal', 'cfmontreal']
-  short ch2630   IL: Foody HD                   ends 12-15 00:35 | similar in extras: ['foody', 'food']
-  short ch1146   IL: Viva Vintage               ends 12-15 00:40 | similar in extras: ['vintageviva', 'vintagetshirt']
-  short ch2002   UK: TNT Sport 4 HD             ends 12-15 01:00 | similar in extras: ['4sporttnt', '3sporttnt']
-  short ch334    UK: TNT Sport 2 HD             ends 12-15 01:30 | similar in extras: ['2sporttnt', '4sporttnt']
-  short ch236    UK: TNT Sport 1 HD             ends 12-15 01:45 | similar in extras: ['1sporttnt', '4sporttnt']
-  short ch2824   IL: i24 News                   ends 12-15 02:00 | similar in extras: ['i24news', 'vicenews']
-  short ch1153   IL: HOT Cinema Family HD       ends 12-15 02:59 | similar in extras: ['cinemafamilyhot', 'cinemafamilysky']
+  short ch2625   IL: YoYo                       ends 12-15 02:43 | similar in extras: ['yoyo']
   short ch2750   UK: Now 70s                    ends 12-15 04:00 | similar in extras: ['70snow', 'msnow']
   short ch2751   UK: Now 80s                    ends 12-15 05:00 | similar in extras: ['70snow', 'msnow']
-  short ch149    Sky Sport 1 HD                 ends 12-15 05:00 | similar in extras: ['1skysport', 'f1skysport']
-  short ch150    Sky Sport 2 HD                 ends 12-15 05:00 | similar in extras: ['2skysport', '9skysport']
   short ch2623   IL: Sport 5 MAX                ends 12-15 19:25 | similar in extras: ['5maxsport', '5sport']
-  short ch2634   IL: HOT Cinema 2 HD (ru)       ends 12-15 20:00 | similar in extras: ['2cinemahot', '4cinemahot']
-  short ch2635   IL: HOT Cinema 3 HD (ru)       ends 12-15 20:00 | similar in extras: ['3cinemahot', '4cinemahot']
-  short ch2633   IL: HOT Cinema 1 HD (ru)       ends 12-15 20:00 | similar in extras: ['1cinemahot', '4cinemahot']
-  short ch1161   IL: HOT Cinema 1 HD            ends 12-15 20:00 | similar in extras: ['1cinemahot', '4cinemahot']
-  short ch1140   IL: HOT Cinema 3 HD            ends 12-15 20:00 | similar in extras: ['3cinemahot', '4cinemahot']
-  short ch1172   IL: HOT Cinema 2 HD            ends 12-15 20:00 | similar in extras: ['2cinemahot', '4cinemahot']
-  short ch1139   IL: HOT Zone HD                ends 12-15 21:28 | similar in extras: ['hotzone', 'hotones']
-  short ch2638   IL: HOT Zone HD (ru)           ends 12-15 21:28 | similar in extras: ['hotzone', 'hotones']
   short ch1147   IL: HOT 3 HD                   ends 12-15 21:30 | similar in extras: ['3hot', 'shot']
-  short ch1184   IL: Junior                     ends 12-15 21:35 | similar in extras: ['junior', 'tgjunior']
-  short ch1144   IL: HOT 8 HD                   ends 12-15 21:36 | similar in extras: ['8hot', 'shot']
-  short entertainment-il IL: HOT Entertainment          ends 12-15 21:40 | similar in extras: ['entertainmenthot', 'entertainmentnow']
-  short ch1192   IL: HOT Cinema 4 HD            ends 12-15 21:40 | similar in extras: ['4cinemahot', '3cinemahot']
-  short ch2636   IL: HOT Cinema 4 HD (ru)       ends 12-15 21:40 | similar in extras: ['4cinemahot', '3cinemahot']
   short ch1174   IL: HOT Comedy Central HD      ends 12-15 21:48 | similar in extras: ['centralcomedyhot', 'centralcomedy']
-  short ch1175   IL: HOT HBO HD                 ends 12-15 21:50 | similar in extras: ['hbohot', 'hbohits']
-  short ch1170   IL: Luli                       ends 12-15 21:56 | similar in extras: ['luli', 'hotluli']
-  short ch335    UK: Sky Sports Main Event HD   ends 12-15 22:00 | similar in extras: ['eventmainskysport', 'eventmainskysportuhd']
-  short ch1167   IL: Star Channel               ends 12-15 22:05 | similar in extras: ['star', 'starz']
-  short ch1121   IL: Disney Channel HD          ends 12-15 22:06 | similar in extras: ['disney', 'disneyxd']
-  short ch2631   IL: Home Plus                  ends 12-15 22:06 | similar in extras: ['homeplus', 'metvplus']
-  short ch1142   IL: Channel 24                 ends 12-15 22:09 | similar in extras: ['24', '824']
   short ch1162   IL: Disney Jr.                 ends 12-15 22:10 | similar in extras: ['disneyjr', 'disney']
-  short ch1025   UK: Zee TV HD                  ends 12-16 01:45 | similar in extras: ['zee', 'zeste']
-  short ch237    Deluxe Music HD                ends 12-16 02:00 | similar in extras: ['deluxemusic', 'eumusic']
+  short ch2642   IL: Fashion                    ends 12-16 00:00 | similar in extras: ['fashion', 'vasion']
+  short ch1170   IL: Luli                       ends 12-16 00:00 | similar in extras: ['luli', 'hotluli']
+  short ch2627   IL: Fomo                       ends 12-16 00:00 | similar in extras: ['fomo', 'food']
+  short ch233    UK: TNT Sport 3 HD             ends 12-16 00:00 | similar in extras: ['3sporttnt', '4sporttnt']
+  short ch1161   IL: HOT Cinema 1 HD            ends 12-16 00:01 | similar in extras: ['1cinemahot', '4cinemahot']
+  short ch1121   IL: Disney Channel HD          ends 12-16 00:01 | similar in extras: ['disney', 'disneyxd']
+  short ch2633   IL: HOT Cinema 1 HD (ru)       ends 12-16 00:01 | similar in extras: ['1cinemahot', '4cinemahot']
+  short ch1190   IL: Viva+                      ends 12-16 00:03 | similar in extras: ['plusviva', 'plusve']
+  short ch1175   IL: HOT HBO HD                 ends 12-16 00:04 | similar in extras: ['hbohot', 'hbohits']
+  short ch1195   IL: ONE Doco                   ends 12-16 00:04 | similar in extras: ['docoone', 'octane']
+  short ch2637   IL: Nick Jr HD                 ends 12-16 00:07 | similar in extras: ['jrnick', 'jrnicktoo']
+  short ch1173   IL: HOT Real HD                ends 12-16 00:07 | similar in extras: ['hotreal', 'cfmontreal']
+  short ch427    IL: Channel 9 HD               ends 12-16 00:15 | similar in extras: ['9']
+  short ch334    UK: TNT Sport 2 HD             ends 12-16 00:15 | similar in extras: ['2sporttnt', '4sporttnt']
+  short ch2498   IL: Ego Total                  ends 12-16 00:15 | similar in extras: ['egototal', 'goal']
+  short ch236    UK: TNT Sport 1 HD             ends 12-16 00:15 | similar in extras: ['1sporttnt', '4sporttnt']
+  short entertainment-il IL: HOT Entertainment          ends 12-16 00:18 | similar in extras: ['entertainmenthot', 'entertainmentnow']
+  short ch1139   IL: HOT Zone HD                ends 12-16 00:19 | similar in extras: ['hotzone', 'hotones']
+  short ch2638   IL: HOT Zone HD (ru)           ends 12-16 00:19 | similar in extras: ['hotzone', 'hotones']
+  short ch1176   IL: Health Channel HD          ends 12-16 00:30 | similar in extras: ['health', 'halatv']
+  short ch149    Sky Sport 1 HD                 ends 12-16 00:30 | similar in extras: ['1skysport', 'f1skysport']
+  short ch2630   IL: Foody HD                   ends 12-16 00:33 | similar in extras: ['foody', 'food']
+  short ch1146   IL: Viva Vintage               ends 12-16 00:42 | similar in extras: ['vintageviva', 'vintagetshirt']
+  short ch2629   IL: Edge Sport HD              ends 12-16 00:45 | similar in extras: ['edgesport', 'leagueqsport']
+  short ch1144   IL: HOT 8 HD                   ends 12-16 00:51 | similar in extras: ['8hot', 'shot']
+  short ch2002   UK: TNT Sport 4 HD             ends 12-16 01:00 | similar in extras: ['4sporttnt', '3sporttnt']
+  short ch2635   IL: HOT Cinema 3 HD (ru)       ends 12-16 01:34 | similar in extras: ['3cinemahot', '4cinemahot']
+  short ch2634   IL: HOT Cinema 2 HD (ru)       ends 12-16 01:34 | similar in extras: ['2cinemahot', '4cinemahot']
+  short ch1172   IL: HOT Cinema 2 HD            ends 12-16 01:34 | similar in extras: ['2cinemahot', '4cinemahot']
+  short ch1140   IL: HOT Cinema 3 HD            ends 12-16 01:34 | similar in extras: ['3cinemahot', '4cinemahot']
+  short ch2824   IL: i24 News                   ends 12-16 02:00 | similar in extras: ['i24news', 'vicenews']
+  short ch1192   IL: HOT Cinema 4 HD            ends 12-16 02:06 | similar in extras: ['4cinemahot', '3cinemahot']
+  short ch2636   IL: HOT Cinema 4 HD (ru)       ends 12-16 02:06 | similar in extras: ['4cinemahot', '3cinemahot']
+  short ch1153   IL: HOT Cinema Family HD       ends 12-16 02:21 | similar in extras: ['cinemafamilyhot', 'cinemafamilysky']
+  short ch492    Bridge TV Classic              ends 12-16 05:00 | similar in extras: ['bridgeclassic', 'betclassics']
+  short ch150    Sky Sport 2 HD                 ends 12-16 05:00 | similar in extras: ['2skysport', '9skysport']
+  short ch1184   IL: Junior                     ends 12-16 21:42 | similar in extras: ['junior', 'tgjunior']
+  short ch335    UK: Sky Sports Main Event HD   ends 12-16 22:00 | similar in extras: ['eventmainskysport', 'eventmainskysportuhd']
+  short ch1167   IL: Star Channel               ends 12-16 22:06 | similar in extras: ['star', 'starz']
+  short ch1142   IL: Channel 24                 ends 12-16 22:08 | similar in extras: ['24', '824']
+  short ch2631   IL: Home Plus                  ends 12-16 22:18 | similar in extras: ['homeplus', 'metvplus']
+  short ch1025   UK: Zee TV HD                  ends 12-17 01:40 | similar in extras: ['zee', 'zeste']
+  short ch237    Deluxe Music HD                ends 12-17 02:00 | similar in extras: ['deluxemusic', 'eumusic']
   short ch1132   IL: Sport 5 HD                 ends 12-17 12:00 | similar in extras: ['5sport', '5sporthd']
   short ch430    IL: Channel 13 HD              ends 12-17 13:00 | similar in extras: ['13', '813']
   short ch1120   IL: Discovery Channel HD       ends 12-17 15:50 | similar in extras: ['discovery', 'discoveryid']
@@ -500,20 +465,19 @@ SHORT (< 6.5 days ahead): 205 of 206 channels
   short ch1156   IL: Sport 5 Stars              ends 12-17 18:55 | similar in extras: ['5sportstars', 'sportsneteast']
   short ch2031   IL: Wiz                        ends 12-17 21:00 | similar in extras: ['ערוץwiz', 'wizערוץ']
   short ch1119   IL: Channel 14 HD              ends 12-17 21:45 | similar in extras: ['14', '814']
-  short ch2624   IL: Animal Planet HD           ends 12-17 22:00 | similar in extras: ['animalplanet', 'animalplanetwest']
-  short ch2497   IL: Eurosport 2 HD             ends 12-17 22:00 | similar in extras: ['2eurosport', 'eurosport']
-  short ch1151   IL: YES Movies Kids HD         ends 12-17 22:00 | similar in extras: ['kidsmoviesyes', 'dramamoviesyes']
   short ch3896   MTV Hits HD                    ends 12-17 22:00 | similar in extras: ['hitsmtv', 'chimetv']
+  short ch1151   IL: YES Movies Kids HD         ends 12-17 22:00 | similar in extras: ['kidsmoviesyes', 'dramamoviesyes']
+  short ch2497   IL: Eurosport 2 HD             ends 12-17 22:00 | similar in extras: ['2eurosport', 'eurosport']
   short 2700     IL: Channel 98                 ends 12-17 22:00 | similar in extras: ['798', '298']
+  short ch2624   IL: Animal Planet HD           ends 12-17 22:00 | similar in extras: ['animalplanet', 'animalplanetwest']
   short ch1148   IL: YES Movies Action HD       ends 12-17 22:02 | similar in extras: ['actionmoviesyes', 'actionmoviesrusyes']
   short ch1143   IL: History HD                 ends 12-17 22:03 | similar in extras: ['history', 'history2']
-  short ch2643   IL: Zoom                       ends 12-17 22:03 | similar in extras: ['zoom', 'zoomoo']
   short hist_hd  IL: היסטוריה HD                ends 12-17 22:03 | similar in extras: ['היסטוריה', 'היסטוריהhd']
-  short ch2645   IL: Jim Jam                    ends 12-17 22:03 | similar in extras: ['jamjim', 'jamjimrus']
+  short ch2643   IL: Zoom                       ends 12-17 22:03 | similar in extras: ['zoom', 'zoomoo']
   short ch2644   IL: Zoom Toon HD               ends 12-17 22:05 | similar in extras: ['toonzoom', 'zoom']
   short the-design-channel-il-hd IL: Design Channel             ends 12-17 22:05 | similar in extras: ['designnetwork', 'vsin']
-  short ch1185   IL: Nick HD                    ends 12-17 22:06 | similar in extras: ['nickjr', 'jrnick']
   short ch1171   IL: Kan Chinuchit 23           ends 12-17 22:06
+  short ch1185   IL: Nick HD                    ends 12-17 22:06 | similar in extras: ['nickjr', 'jrnick']
   short ch1118   IL: Baby TV                    ends 12-17 22:07 | similar in extras: ['baby', 'babytv']
   short ch1178   IL: Humor Channel              ends 12-17 22:07 | similar in extras: ['humor', 'hum']
   short vacation_il IL: The Vacation Channel       ends 12-17 22:08 | similar in extras: ['vacation', 'action']
@@ -524,8 +488,8 @@ SHORT (< 6.5 days ahead): 205 of 206 channels
   short ch1160   IL: YES TV Drama HD            ends 12-17 22:15 | similar in extras: ['dramayes', 'dramamoviesyes']
   short ch2500   IL: TeenNick                   ends 12-17 22:16 | similar in extras: ['teennick', 'teennickwest']
   short ch2028   IL: Turkish Drama Plus         ends 12-17 22:16 | similar in extras: ['dramasplusturkish', '3dramasturkish']
-  short ch1152   IL: Yam Tihoni Plus            ends 12-17 22:17 | similar in extras: ['plutotvanime', 'plustamil']
   short ch1124   IL: Food Channel HD            ends 12-17 22:17 | similar in extras: ['food', 'foody']
+  short ch1152   IL: Yam Tihoni Plus            ends 12-17 22:17 | similar in extras: ['plutotvanime', 'plustamil']
   short ch2611   IL: Turkish Drama 3            ends 12-17 22:18 | similar in extras: ['3dramasturkish', '2dramasturkish']
   short ch1137   IL: YES Docu HD                ends 12-17 22:21 | similar in extras: ['docuyes', 'popupyes']
   short ch428    IL: Channel 11 HD              ends 12-17 22:25 | similar in extras: ['811', '711']
@@ -549,41 +513,22 @@ SHORT (< 6.5 days ahead): 205 of 206 channels
   short ch1150   IL: YES Movies Drama HD        ends 12-17 23:34 | similar in extras: ['dramamoviesyes', 'dramamoviesrusyes']
   short ch2618   IL: MTV HD                     ends 12-18 00:00 | similar in extras: ['mtv', 'mutv']
   short ch1154   IL: Hop                        ends 12-18 01:00 | similar in extras: ['hop', 'hope']
+  short ch2645   IL: Jim Jam                    ends 12-18 01:57 | similar in extras: ['jamjim', 'jamjimrus']
   short ch1189   IL: Viva                       ends 12-18 05:00 | similar in extras: ['viva', 'diva']
+  short ch3922   MTV Classic HD                 ends 12-18 18:00 | similar in extras: ['classicmtv', 'classicmtvwest']
   short ch3381   US: MTV 2 HD                   ends 12-18 18:00 | similar in extras: ['2mtv', 'mtv']
   short ch3432   US: MTV HD                     ends 12-18 18:00 | similar in extras: ['mtv', 'mutv']
-  short ch3922   MTV Classic HD                 ends 12-18 18:00 | similar in extras: ['classicmtv', 'classicmtvwest']
   short ch1623   US: Tennis Channel HD          ends 12-18 18:00 | similar in extras: ['tennis', '2tennis']
   short ch1626   US: ESPN 2 HD                  ends 12-18 19:00 | similar in extras: ['2espn', 'espn']
   short ch1624   US: Tennis Channel 2 HD        ends 12-18 19:00 | similar in extras: ['2tennis', 'tennis']
   short ch1625   US: ESPN HD                    ends 12-18 19:30 | similar in extras: ['espn', 'espnu']
-  short ch2886   CA: TSN 1 HD                   ends 12-19 00:30 | similar in extras: ['1tsn', 'tsn5']
-  short ch2884   CA: TSN 2 HD                   ends 12-19 00:30 | similar in extras: ['2tsn', 'tsn5']
   short ch1436   CA: TSN 5 HD                   ends 12-19 00:30 | similar in extras: ['5tsn', 'tsn5']
   short ch1549   CA: TSN 4 HD                   ends 12-19 00:30 | similar in extras: ['4tsn', '4ktsn']
+  short ch2886   CA: TSN 1 HD                   ends 12-19 00:30 | similar in extras: ['1tsn', 'tsn5']
+  short ch2884   CA: TSN 2 HD                   ends 12-19 00:30 | similar in extras: ['2tsn', 'tsn5']
   short ch3172   CA: TSN 3 HD                   ends 12-19 01:00 | similar in extras: ['3tsn', 'tsn5']
 PEEK: next 24 hours (Israel time) | title [source]
   ch1143 IL: History HD
-    Sat 16:37 אוצר האי המקולל 13 - פרק 16 [primary]
-    Sat 17:18 אוצר האי המקולל 13 - פרק 17 [primary]
-    Sat 17:59 חייזרים מן העבר 17 - פרק 11 [primary]
-    Sat 18:41 חייזרים מן העבר 17 - פרק 12 [primary]
-    Sat 19:22 חייזרים מן העבר 17 - פרק 13 [primary]
-    Sat 20:03 חייזרים מן העבר 17 - פרק 14 [primary]
-    Sat 20:45 חייזרים מן העבר 17 - פרק 15 [primary]
-    Sat 21:26 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 3 [primary]
-    Sat 22:07 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 4 [primary]
-    Sat 22:49 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 5 [primary]
-    Sat 23:31 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 6 [primary]
-    Sun 00:12 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 7 [primary]
-    Sun 00:54 מלחמת העולם השנייה עם טום הנקס - פרק 16 [primary]
-    Sun 01:36 מלחמת העולם השנייה עם טום הנקס - פרק 17 [primary]
-    Sun 02:18 מלחמת העולם השנייה עם טום הנקס - פרק 18 [primary]
-    Sun 03:00 מלחמת העולם השנייה עם טום הנקס - פרק 19 [primary]
-    Sun 03:42 מלחמת העולם השנייה עם טום הנקס - פרק 20 [primary]
-    Sun 04:24 קליפ טיים [primary]
-    Sun 05:26 חייזרים מן העבר 17 - פרק 15 [primary]
-    Sun 06:07 תגליות מסתוריות עם דני טרחו 2 - פרק 10 [primary]
     Sun 06:48 חוף המוות - פרק 7 [primary]
     Sun 08:11 מלחמת העולם השנייה עם טום הנקס - פרק 20 [primary]
     Sun 08:53 בלתי מוסבר: מסתורי היקום - 8. פרק אחרון [primary]
@@ -596,31 +541,27 @@ PEEK: next 24 hours (Israel time) | title [source]
     Sun 13:43 בלתי מוסבר: מסתורי היקום - 8. פרק אחרון [primary]
     Sun 14:24 אוצר האי המקולל 13 - פרק 17 [primary]
     Sun 15:06 חייזרים מן העבר 17 - פרק 15 [primary]
-    Sun 15:47 תגליות מסתוריות עם דני טרחו 2 - פרק 10 [epg-il.xml ערוץההיסטוריה.il]
-    Sun 16:28 חוף המוות - פרק 7 [epg-il.xml ערוץההיסטוריה.il]
+    Sun 15:47 תגליות מסתוריות עם דני טרחו 2 - פרק 10 [primary]
+    Sun 16:28 חוף המוות - פרק 7 [primary]
+    Sun 17:10 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 7 [primary]
+    Sun 17:51 מלחמת העולם השנייה עם טום הנקס - פרק 20 [primary]
+    Sun 18:33 בלתי מוסבר: מסתורי היקום - 8. פרק אחרון [primary]
+    Sun 19:14 אוצר האי המקולל 13 - פרק 17 [primary]
+    Sun 19:56 חייזרים מן העבר 17 - פרק 15 [primary]
+    Sun 20:37 תגליות מסתוריות עם דני טרחו 2 - פרק 10 [primary]
+    Sun 21:18 חוף המוות - פרק 8 [primary]
+    Sun 22:00 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 8 [primary]
+    Sun 22:41 סיטינג בול: גיבור אינדיאני - פרק 1 [primary]
+    Mon 00:05 לא ייאמן עם דן אקרויד 2 - פרק 1 [primary]
+    Mon 00:45 אוצר האי המקולל 13 - פרק 18 [primary]
+    Mon 01:26 חייזרים מן העבר 17 - פרק 16 [primary]
+    Mon 02:08 תגליות מסתוריות עם דני טרחו 2 - פרק 11 [primary]
+    Mon 02:48 חוף המוות - פרק 8 [primary]
+    Mon 03:30 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק 8 [primary]
+    Mon 04:10 קליפ טיים [primary]
+    Mon 06:14 סיטינג בול: גיבור אינדיאני - פרק 1 [primary]
+    Mon 07:37 לא ייאמן עם דן אקרויד 2 - פרק 1 [epg-il.xml ערוץההיסטוריה.il]
   hist_hd IL: היסטוריה HD
-    Sat 16:35 חוף המוות - פרק 6 [epg-il.xml היסטוריהHD.il]
-    Sat 17:16 תגליות מסתוריות עם דני טרחו 2 - פרק 5 [epg-il.xml היסטוריהHD.il]
-    Sat 17:57 תגליות מסתוריות עם דני טרחו 2 - פרק 6 [epg-il.xml היסטוריהHD.il]
-    Sat 18:38 תגליות מסתוריות עם דני טרחו 2 - פרק 7 [epg-il.xml היסטוריהHD.il]
-    Sat 19:19 תגליות מסתוריות עם דני טרחו 2 - פרק 8 [epg-il.xml היסטוריהHD.il]
-    Sat 20:00 תגליות מסתוריות עם דני טרחו 2 - פרק 9 [epg-il.xml היסטוריהHD.il]
-    Sat 20:41 מלחמת העולם השנייה עם טום הנקס - פרק 15 [epg-il.xml היסטוריהHD.il]
-    Sat 21:23 מלחמת העולם השנייה עם טום הנקס - פרק 16 [epg-il.xml היסטוריהHD.il]
-    Sat 22:05 מלחמת העולם השנייה עם טום הנקס - פרק 17 [epg-il.xml היסטוריהHD.il]
-    Sat 22:47 מלחמת העולם השנייה עם טום הנקס - פרק 18 [epg-il.xml היסטוריהHD.il]
-    Sat 23:29 מלחמת העולם השנייה עם טום הנקס - פרק 19 [epg-il.xml היסטוריהHD.il]
-    Sun 00:05 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק [epg-il.xml היסטוריהHD.il]
-    Sun 00:45 מלחמת העולם השנייה עם טום הנקס - פרק 20 [epg-il.xml היסטוריהHD.il]
-    Sun 01:27 בלתי מוסבר: מסתורי היקום - פרק 8 [epg-il.xml היסטוריהHD.il]
-    Sun 02:07 אוצר האי המקולל 13 - פרק 17 [epg-il.xml היסטוריהHD.il]
-    Sun 02:47 חייזרים מן העבר 17 - פרק 15 [epg-il.xml היסטוריהHD.il]
-    Sun 03:29 תגליות מסתוריות עם דני טרחו 2 - פרק 10 [epg-il.xml היסטוריהHD.il]
-    Sun 04:10 חוף המוות - פרק 7 [epg-il.xml היסטוריהHD.il]
-    Sun 04:51 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק [epg-il.xml היסטוריהHD.il]
-    Sun 05:31 מלחמת העולם השנייה עם טום הנקס - פרק 20 [epg-il.xml היסטוריהHD.il]
-    Sun 06:11 בלתי מוסבר: מסתורי היקום - פרק 7 [epg-il.xml היסטוריהHD.il]
-    Sun 06:52 אוצר האי המקולל 13 - פרק 16 [epg-il.xml היסטוריהHD.il]
     Sun 07:33 חייזרים מן העבר 17 - פרק 14 [epg-il.xml היסטוריהHD.il]
     Sun 08:14 תגליות מסתוריות עם דני טרחו 2 - פרק 9 [epg-il.xml היסטוריהHD.il]
     Sun 08:55 חוף המוות - פרק 6 [epg-il.xml היסטוריהHD.il]
@@ -635,16 +576,35 @@ PEEK: next 24 hours (Israel time) | title [source]
     Sun 15:07 מלחמת העולם השנייה עם טום הנקס - פרק 19 [epg-il.xml היסטוריהHD.il]
     Sun 15:49 בלתי מוסבר: מסתורי היקום - פרק 7 [epg-il.xml היסטוריהHD.il]
     Sun 16:30 אוצר האי המקולל 13 - פרק 16 [epg-il.xml היסטוריהHD.il]
-TRANSLATE ['ch1877', 'ch492']: 33 new, 29 from cache, 0 failed (kept in original language)
+    Sun 17:11 חייזרים מן העבר 17 - פרק 14 [epg-il.xml היסטוריהHD.il]
+    Sun 17:53 תגליות מסתוריות עם דני טרחו 2 - פרק 9 [epg-il.xml היסטוריהHD.il]
+    Sun 18:34 חוף המוות - פרק 7 [epg-il.xml היסטוריהHD.il]
+    Sun 19:15 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק [epg-il.xml היסטוריהHD.il]
+    Sun 19:57 מלחמת העולם השנייה עם טום הנקס - פרק 20 [epg-il.xml היסטוריהHD.il]
+    Sun 20:39 בלתי מוסבר: מסתורי היקום - פרק 8 [epg-il.xml היסטוריהHD.il]
+    Sun 21:19 אוצר האי המקולל 13 - פרק 17 [epg-il.xml היסטוריהHD.il]
+    Sun 22:01 חייזרים מן העבר 17 - פרק 15 [epg-il.xml היסטוריהHD.il]
+    Sun 22:42 תגליות מסתוריות עם דני טרחו 2 - פרק 10 [epg-il.xml היסטוריהHD.il]
+    Sun 23:23 חוף המוות - פרק 7 [epg-il.xml היסטוריהHD.il]
+    Mon 00:03 חוף המוות - פרק 8 [epg-il.xml היסטוריהHD.il]
+    Mon 00:44 היסטוריה מסוכנת עם הנרי ווינקלר 2 - פרק [epg-il.xml היסטוריהHD.il]
+    Mon 01:26 סיטינג בול: גיבור אינדיאני - פרק 1 [epg-il.xml היסטוריהHD.il]
+    Mon 02:49 לא ייאמן עם דן אקרויד 2 - פרק 1 [epg-il.xml היסטוריהHD.il]
+    Mon 03:29 תמונות קצרות [epg-il.xml היסטוריהHD.il]
+    Mon 03:33 קליפ טיים [epg-il.xml היסטוריהHD.il]
+    Mon 05:03 קליפ טיים [epg-il.xml היסטוריהHD.il]
+    Mon 05:32 אוצר האי המקולל 13 - פרק 18 [epg-il.xml היסטוריהHD.il]
+    Mon 06:13 בלתי מוסבר: מסתורי היקום - פרק 8 [epg-il.xml היסטוריהHD.il]
+    Mon 06:54 אוצר האי המקולל 13 - פרק 17 [epg-il.xml היסטוריהHD.il]
+    Mon 07:35 חייזרים מן העבר 17 - פרק 15 [epg-il.xml היסטוריהHD.il]
+TRANSLATE ['ch1877', 'ch492']: 35 new, 27 from cache, 0 failed (kept in original language)
 SEARCH [primary]: not found
 SEARCH [epg-il.xml]: not found
-SEARCH [epg-us.xml]: 6 channels carry it
-  LoveNatureAMZ.us | US - Love Nature (Amazon) | x1 | Sat 12/12 06:22 -> Sat 12/12 06:22 | Animals Like Us
+SEARCH [epg-us.xml]: 4 channels carry it
   ThePetCollective.us | US - The Pet Collective | x1 | Sun 13/12 01:09 -> Sun 13/12 01:09 | Goodies vs. Baddies
-  CBSKWTX.us | US - CBS KWTX Waco Bryan TX | x1 | Sat 12/12 19:00 -> Sat 12/12 19:00 | Beautiful Homes and Great Escapes
   IndependentKCPO.us | US - Independent KCPO Sioux Falls SD | x1 | Sun 13/12 06:30 -> Sun 13/12 06:30 | Great Escapes
   MyWYTVDT2.us | US - My WYTV-DT2 Youngstown OH | x1 | Sun 13/12 16:30 -> Sun 13/12 16:30 | Great Escapes
-  LoveNature.pluto | PLUTO - Love Nature | x1 | Sat 12/12 06:22 -> Sat 12/12 06:22 | Animals Like Us
+  ThePetCollective.pluto | PLUTO - The Pet Collective | x1 | Sun 13/12 01:09 -> Sun 13/12 01:09 | Goodies vs. Baddies
 SEARCH [epg-ca.xml]: not found
 SEARCH [epg.xml.gz]: not found
-total: 6633 kept from primary, 21152 after merging/extending
+total: 6588 kept from primary, 18884 after merging/extending
