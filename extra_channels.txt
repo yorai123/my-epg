@@ -145,19 +145,10 @@
 14348 | DYN Sport 8 [DE]
 14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
-14351 | DYN Sport 11 [DE]
 14352 | DYN Sport 12 [DE]
 14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
-14355 | DYN Sport 15 [DE]
 14356 | DYN Sport 16 [DE]
-14357 | DYN Sport 17 [DE]
-14358 | DYN Sport 18 [DE]
-14359 | DYN Sport 19 [DE]
-14360 | DYN Sport 20 [DE]
-14361 | DYN Sport 21 [DE]
-14362 | DYN Sport 22 [DE]
-14363 | DYN Sport 23 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -527,8 +518,6 @@
 20239 | Наука HD
 20240 | Наука
 20241 | Еда
-20247 | ТНВ Татарстан
-20283 | Тамыр
 203 | National Geographic HD
 20302 | Хузур
 20319 | АТВ Ставрополь
@@ -538,16 +527,13 @@
 2036 | Sky Sport 1
 20386 | Зоо ТВ
 204 | Матч! Арена HD
-20447 | QAZAQSTAN [KZ]
 20448 | КТК [KZ]
 20449 | Первый канал Евразия [KZ]
 20450 | Седьмой канал [KZ]
 20451 | Astana TV [KZ]
 20452 | Balapan [KZ]
-20456 | 31 канал [KZ]
 20457 | НТК [KZ]
 20460 | 5 канал [KZ]
-20461 | SARYARQA [KZ]
 20462 | Abai TV [KZ]
 20463 | QazSport [KZ]
 20470 | Keshet 12 [IL]
@@ -1058,7 +1044,6 @@
 2273 | КИНОМИКС HD
 2274 | КИНОСЕМЬЯ HD
 228 | .sci-fi
-22813 | Первый городской (Омск)
 2286 | КИНОСЕРИЯ HD
 229 | Матч! Страна
 22901 | Nat Geo Wild HD [RO]
@@ -1137,7 +1122,6 @@
 2350 | TV 8 HD
 2351 | SHOW TV HD
 2353 | KANAL D [TR]
-23538 | Башкортостан ТВ HD
 2354 | STAR TV HD [TR]
 23540 | Беларусь 24
 2355 | ATV HD [TR]
@@ -1145,12 +1129,10 @@
 2356 | Trt 1
 23562 | FAN HD
 2360 | RTL Living HD
-23666 | НВК Саха HD
 23667 | Ратник
 23683 | Пес и ко
 23684 | Загородный int HD
 23711 | Siauliu televizija [LT]
-23715 | Lolo TV
 23740 | Мир Вокруг HD
 23769 | Нано ТВ HD
 23780 | Томское время
@@ -1158,7 +1140,6 @@
 23905 | Курай TV
 23923 | Курай HD
 23963 | viju Nature HD
-23983 | Катунь 24
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
 24/7Laughs.paramount+ | PARAMOUNT+ - 24/7 Laughs
 240 | Fast and Fun Box HD
@@ -1249,7 +1230,6 @@
 253 | НТВ HD
 254 | Animal Planet HD
 255 | Матч! HD
-25528 | QAZAQSTAN HD [KZ]
 256 | 1HD
 257 | C Music TV
 258 | Amedia Premium
@@ -1373,7 +1353,6 @@
 362 | СТС Kids HD
 363 | Че!
 364 | ТНТ4
-3644 | Осетия-Ирыстон
 365 | FON MUSIC
 3650 | ТНТ4 (+7)
 365BLK.us | US - 365BLK
@@ -1392,7 +1371,6 @@
 420 | Красная линия
 422 | Здоровое ТВ
 425 | Киноман
-426 | Точка ТВ
 429 | Мосфильм. Золотая коллекция
 430 | Viasat Kino World
 4346 | Ю (+2)
@@ -1498,7 +1476,6 @@
 5491 | Музыка первого
 5493 | National Geographic
 5494 | Nick Jr.
-5500 | ТНВ Планета
 5501 | ОТР
 5502 | ОТР (+2)
 5503 | ОТР (+4)
