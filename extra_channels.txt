@@ -73,7 +73,6 @@
 124 | Nat Geo Wild
 125 | Russian Travel Guide HD
 126 | iConcerts
-1263 | FlixSnip
 1266 | КИНЕКО
 127 | Hollywood HD
 128 | Первый канал HD
@@ -148,7 +147,9 @@
 14352 | DYN Sport 12 [DE]
 14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
+14355 | DYN Sport 15 [DE]
 14356 | DYN Sport 16 [DE]
+14359 | DYN Sport 19 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -439,7 +440,6 @@
 19203 | Go3 Sport 1 [EE]
 19204 | Go3 Sport 2 [EE]
 19205 | Go3 Sport 3 [EE]
-19206 | Nickelodeon [EE]
 19207 | Nick Jr. [EE]
 19208 | BTV HD [LT]
 19209 | TV3 [EE]
@@ -514,10 +514,10 @@
 20128 | Crime Investigation
 20162 | Nat Geo Wild HD
 202 | ТОЧКА.РФ
-20230 | Music Box Russian
 20239 | Наука HD
 20240 | Наука
 20241 | Еда
+20283 | Тамыр
 203 | National Geographic HD
 20302 | Хузур
 20319 | АТВ Ставрополь
@@ -741,16 +741,6 @@
 20898 | MiniMax Мегамир HD
 209 | КИНОПРЕМЬЕРА HD
 2090 | History HD [DE]
-20900 | Clarity4K Netflix
-20902 | Clarity4K Сделано в СССР
-20903 | Clarity4K Приключения
-20905 | Clarity4K Фантастика
-20926 | Clarity4k КиноФраншизы
-20931 | Clarity4K Фэнтези
-20933 | Clarity4K Kинодети Cсср
-20946 | Clarity4k Боевик VHS
-20947 | Clarity4K Комедия СССР 1
-20948 | Clarity4K Комедия СССР 2
 20951 | Oasis Action HD
 20952 | Oasis Alien and Predator HD
 20953 | Oasis Про животных HD
@@ -760,7 +750,6 @@
 20957 | Oasis Celentano Brando Connery HD
 20958 | Oasis Comedy HD
 20959 | Oasis Comedy Horrors HD
-20960 | Trace Urban HD
 20961 | Oasis DC HD
 20962 | Oasis Demon Slayer and Dororo HD
 20963 | Oasis Detective HD
@@ -831,7 +820,6 @@
 21028 | VeleS Наше Кино
 21029 | VeleS Гоблин
 211 | Fashion TV
-21104 | Clarity4K Galaxy Films
 21201 | BOX SportCast HD
 21202 | BOX Metall HD
 21203 | BOX Travel Premiere HD
@@ -1135,7 +1123,6 @@
 23711 | Siauliu televizija [LT]
 23740 | Мир Вокруг HD
 23769 | Нано ТВ HD
-23780 | Томское время
 23891 | Eurosport 1 HD [PL]
 23905 | Курай TV
 23923 | Курай HD
@@ -1231,7 +1218,6 @@
 254 | Animal Planet HD
 255 | Матч! HD
 256 | 1HD
-257 | C Music TV
 258 | Amedia Premium
 259 | History HD
 261 | Travel Channel HD
@@ -1370,11 +1356,10 @@
 419 | Романтичное HD
 420 | Красная линия
 422 | Здоровое ТВ
-425 | Киноман
+426 | Точка ТВ
 429 | Мосфильм. Золотая коллекция
 430 | Viasat Kino World
 4346 | Ю (+2)
-4350 | Смайлик ТВ
 4356 | СТС Love (+4)
 436 | Мир Баскетбола
 4429 | Мосфильм. Золотая коллекция HD
@@ -1414,7 +1399,6 @@
 5116 | Телеканал ТЕАТР
 5129 | Мир 24
 5133 | Спас
-5139 | OCEAN-TV
 5142 | Ю
 5152 | TLC PAN
 5154 | КХЛ
@@ -1592,7 +1576,6 @@
 7011 | МАТЧ! Боец HD
 7012 | Лавстори HD
 7013 | Индия
-7014 | ТВ-21
 7015 | VHS-ka HD
 702 | HBO 3 HD [PL]
 703 | Comedy Central  HD
