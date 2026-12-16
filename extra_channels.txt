@@ -144,12 +144,17 @@
 14348 | DYN Sport 8 [DE]
 14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
+14351 | DYN Sport 11 [DE]
 14352 | DYN Sport 12 [DE]
 14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
 14355 | DYN Sport 15 [DE]
 14356 | DYN Sport 16 [DE]
+14357 | DYN Sport 17 [DE]
+14358 | DYN Sport 18 [DE]
 14359 | DYN Sport 19 [DE]
+14360 | DYN Sport 20 [DE]
+14361 | DYN Sport 21 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -534,6 +539,7 @@
 20452 | Balapan [KZ]
 20457 | НТК [KZ]
 20460 | 5 канал [KZ]
+20461 | SARYARQA [KZ]
 20462 | Abai TV [KZ]
 20463 | QazSport [KZ]
 20470 | Keshet 12 [IL]
@@ -1127,6 +1133,7 @@
 23905 | Курай TV
 23923 | Курай HD
 23963 | viju Nature HD
+23983 | Катунь 24
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
 24/7Laughs.paramount+ | PARAMOUNT+ - 24/7 Laughs
 240 | Fast and Fun Box HD
@@ -1161,7 +1168,6 @@
 24230 | Sky Sports + HD [UK]
 24231 | Sky Sports Action HD [UK]
 24234 | Sky Sports Cricket HD [UK]
-24236 | Sky Sports F1 HD [UK]
 24239 | Sky Sports Golf HD [UK]
 24240 | Sky Sports Mix HD [UK]
 24242 | TNT Sports 4 [UK]
@@ -1361,7 +1367,6 @@
 430 | Viasat Kino World
 4346 | Ю (+2)
 4356 | СТС Love (+4)
-436 | Мир Баскетбола
 4429 | Мосфильм. Золотая коллекция HD
 47+WSYMDT4.us | US - 47+ WSYM-DT4 Grand Rapids Lansing MI
 478 | ТВ Спорт
@@ -1480,7 +1485,7 @@
 5726 | Ducktv
 5770 | START Air HD
 5771 | START World HD
-5799 | Беларусь 2
+5799 | Беларусь 2 HD
 5807 | Лева HD
 5811 | Оружие
 5818 | ТипТоп HD
@@ -1526,7 +1531,7 @@
 6668 | Усадьба ТВ
 6680 | 12 Канал (Омск)
 6701 | TERRA
-6707 | Беларусь 5
+6707 | Беларусь 5 HD
 6708 | Югра
 6711 | Перец International
 6714 | САПФИР HD
@@ -1536,11 +1541,11 @@
 6726 | Tivibu Sport 1 HD
 6727 | Tivibu Sport 2 HD
 6728 | Kanal D HD [TR]
-6740 | СТВ [BL]
+6740 | СТВ HD [BL]
 6741 | РТР-Беларусь
 6742 | ОНТ
-6746 | Беларусь 3
-6748 | Беларусь 1
+6746 | Беларусь 3 HD
+6748 | Беларусь 1 HD
 6749 | Известия HD
 6750 | Известия
 6751 | Диалоги о рыбалке
@@ -1550,6 +1555,20 @@
 6755 | News Front
 6759 | Продвижение
 6760 | ДОН 24
+6770 | Беларусь 4 HD
+6771 | 8 Канал HD [BL]
+6772 | БелМуз ТВ
+6773 | Звезда Беларусь
+6774 | Мир Беларусь HD
+6775 | НТВ Беларусь
+6776 | Первый Информационный HD
+6777 | Перец BY
+6778 | Сарафан [BL]
+6779 | Светлое BY
+6780 | Союзный [BL]
+6782 | ТВ-3 Минск
+6783 | ЯСНАе ТV
+6784 | RU.TV BY
 6787 | NTV HD
 6790 | 360° Новости HD
 6791 | 360° HD
