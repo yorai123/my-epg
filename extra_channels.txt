@@ -2639,7 +2639,7 @@ BigTen1.us | US - Big Ten Network 1
 BigTen2.us | US - Big Ten Network 2
 BigTen3.us | US - Big Ten Network 3
 BigTen4.us | US - Big Ten Network 4
-BillboardTop500SummerHits.sxm | SXM - Billboard Top 500 Summer Hits
+BillboardTop500SummerHits.sxm | SXM - Billboard Top 500
 BilliardTV.us | US - Billiard TV
 BingeTV.us | US - Binge TV
 BizarreFoodswithAndrewZimmern.us | US - Bizarre Foods with Andrew Zimmern
@@ -4594,7 +4594,7 @@ DukeBlueDevils.ncaaf | NCAAF - Duke Blue Devils
 DukeBlueDevils.ncaasb | NCAASB - Duke Blue Devils
 DukeBlueDevils.ncaaw | NCAAW - Duke Blue Devils
 DuquesneDukes.ncaaf | NCAAF - Duquesne Dukes
-DwightYoakamandTheBakersfieldBeat.sxm | SXM - Dwight Yoakam and The Bakersfield Beat
+DwightYoakamandTheBakersfieldBeat.sxm | SXM - Bakersfield Beat
 Dynasty.pluto | PLUTO - Dynasty
 E!.il | IL - E!
 EEntertainmentTelevision.ca | CA - E! Entertainment Television
@@ -6325,7 +6325,7 @@ EncoreKVIEDT2.us | US - Encore KVIE-DT2 Sacramento CA
 EncoreWLAEDT2.us | US - Encore WLAE-DT2 New Orleans LA
 Enlace.us | US - ENLACE
 EntertainmentNow.sxm | SXM - Entertainment Now
-EricChurchOutsidersRadio.sxm | SXM - Eric Church Outsiders Radio
+EricChurchOutsidersRadio.sxm | SXM - Outsiders Radio
 ErieOtters.ohl | OHL - Erie Otters
 Escape.sxm | SXM - Escape
 Esperanza.sxm | SXM - Esperanza
@@ -7355,7 +7355,7 @@ FoxWHIZDT2.us | US - Fox WHIZ-DT2 Zanesville OH
 France24.ca | CA - France 24
 France24enEspanol.us | US - France 24 en Español
 FratParty.sxm | SXM - Frat Party
-FreakonomicsRadioNetwork.sxm | SXM - Freakonomics Radio Network
+FreakonomicsRadioNetwork.sxm | SXM - Freakonomics Radio
 FreeSpeechTV.us | US - Free Speech TV
 FreedomKAUT.us | US - Freedom KAUT Oklahoma City OK
 Freeform.us | US - FREEFORM
@@ -7460,7 +7460,7 @@ GonzagaBulldogs.ncaabb | NCAABB - Gonzaga Bulldogs
 GonzagaBulldogs.ncaasb | NCAASB - Gonzaga Bulldogs
 GramblingTigers.ncaaf | NCAAF - Grambling Tigers
 GrandRapidsGriffins.ahl | AHL - Grand Rapids Griffins
-GratefulDeadChannel.sxm | SXM - Grateful Dead Channel
+GratefulDeadChannel.sxm | SXM - Grateful Dead
 GravitasMovies.us | US - Gravitas Movies
 GreatAmericanFamily.us | US - Great American Family
 GreatAmericanLiving.us | US - Great American Living
@@ -7898,7 +7898,7 @@ KansasStateWildcats.ncaasb | NCAASB - Kansas State Wildcats
 KansasStateWildcats.ncaaw | NCAAW - Kansas State Wildcats
 KaraokeBar.sxm | SXM - Karaoke Bar
 KartoonChannel!.pluto | PLUTO - Kartoon Channel!
-KellyClarksonConnection.sxm | SXM - Kelly Clarkson Connection
+KellyClarksonConnection.sxm | SXM - The Kelly Clarkson Connection
 KelownaRockets.whl | WHL - Kelowna Rockets
 KennesawStateOwls.ncaaf | NCAAF - Kennesaw State Owls
 KentStateGoldenFlashes.ncaaf | NCAAF - Kent State Golden Flashes
@@ -8673,7 +8673,7 @@ MusicChoiceAltAndRockFavorites.us | US - Music Choice Alt & Rock Favorites
 MusicChoiceAmericana.us | US - Music Choice Americana
 MusicChoiceBigBand.us | US - Music Choice Big Band
 MusicChoiceBluegrass.us | US - Music Choice Bluegrass
-MusicChoiceBlues.us | US - Music Choice Blues Audio
+MusicChoiceBlues.us | US - Music Choice Blues
 MusicChoiceBrazilianPop.us | US - Music Choice Brazilian Pop
 MusicChoiceBroadway.us | US - Music Choice Broadway
 MusicChoiceCalmingClassical.us | US - Music Choice Calming Classical
@@ -12149,7 +12149,7 @@ SiriusXMACCRadio.sxm | SXM - SiriusXM ACC Radio
 SiriusXMAppOriginals.sxm | SXM - SiriusXM App Originals
 SiriusXMBigTenRadio.sxm | SXM - SiriusXM Big Ten Radio
 SiriusXMChill.sxm | SXM - SiriusXM Chill
-SiriusXMCollegeSportsRadio.sxm | SXM - SiriusXM College Sports Radio
+SiriusXMCollegeSportsRadio.sxm | SXM - College Sports Radio
 SiriusXMComedyClub.sxm | SXM - SiriusXM Comedy Club
 SiriusXMComesAlive.sxm | SXM - SiriusXM Comes Alive!
 SiriusXMDhamaka.sxm | SXM - SiriusXM Dhamaka
@@ -13627,7 +13627,7 @@ WesternTV.pluto | PLUTO - Western TV
 WesternsPlus.us | US - Westerns Plus
 WestwoodOneSports.sxm | SXM - Westwood One Sports
 WhistleTV.us | US - Whistle TV
-WholeLottaRedHot.sxm | SXM - Whole Lotta Red Hot
+WholeLottaRedHot.sxm | SXM - Red Hot Chili Peppers
 WichitaStateShockers.ncaab | NCAAB - Wichita State Shockers
 WichitaStateShockers.ncaabb | NCAABB - Wichita State Shockers
 WichitaStateShockers.ncaasb | NCAASB - Wichita State Shockers
