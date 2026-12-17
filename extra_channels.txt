@@ -449,6 +449,7 @@
 19208 | BTV HD [LT]
 19209 | TV3 [EE]
 19210 | TV6 [EE]
+19211 | TV3 Life [EE]
 19212 | Kanal 2 [EE]
 19213 | Duo 5 [EE]
 19214 | Duo Drama [EE]
@@ -468,6 +469,8 @@
 19230 | Kino 7 [Baltic]
 19231 | Pukas TV HD [LT]
 19232 | Seimas tiesiogiai [LT]
+19233 | Sport2 [LT]
+19234 | Sport 2 [Baltic]
 193 | NIKI Kids
 19300 | Nickelodeon [LT]
 19301 | Nick Jr. [LT]
@@ -1569,6 +1572,7 @@
 6782 | ТВ-3 Минск
 6783 | ЯСНАе ТV
 6784 | RU.TV BY
+6785 | Спорт ТВ HD [BL]
 6787 | NTV HD
 6790 | 360° Новости HD
 6791 | 360° HD
