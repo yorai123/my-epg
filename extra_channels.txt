@@ -471,6 +471,7 @@
 19232 | Seimas tiesiogiai [LT]
 19233 | Sport2 [LT]
 19234 | Sport 2 [Baltic]
+19235 | Sport 1 [Baltic]
 193 | NIKI Kids
 19300 | Nickelodeon [LT]
 19301 | Nick Jr. [LT]
@@ -1764,7 +1765,6 @@
 8014 | LIBERTY ЗАНАВЕС FHD
 8015 | LIBERTY АНИМЕ FHD
 8016 | LIBERTY ШОУ FHD
-8017 | LIBERTY ЛЕГЕНДА 4K
 8018 | LIBERTY МУЛЬТ UKR 4K
 8019 | LIBERTY КИНО UKR 4K
 802 | RTL HD
@@ -1781,7 +1781,6 @@
 803 | N-TV HD
 8030 | LIBERTY ФАНТАСТИКА FHD
 8031 | LIBERTY КИНО ENG  4K
-8032 | LIBERTY МУЛЬТ ENG  4K
 8033 | LIBERTY АВТО ГИР FHD
 8034 | LIBERTY МАРВЕЛ  FHD
 8035 | LIBERTY ТРИЛЛЕРЫ 4K
