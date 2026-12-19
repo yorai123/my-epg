@@ -155,6 +155,7 @@
 14359 | DYN Sport 19 [DE]
 14360 | DYN Sport 20 [DE]
 14361 | DYN Sport 21 [DE]
+14362 | DYN Sport 22 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -465,6 +466,7 @@
 19225 | Setanta Sports 2 HD [Baltic]
 19226 | Super Baltic [Baltic]
 19227 | Super+ [Baltic]
+19228 | Duo One [EE]
 19229 | Kanal 7 [Baltic]
 19230 | Kino 7 [Baltic]
 19231 | Pukas TV HD [LT]
@@ -1765,6 +1767,7 @@
 8014 | LIBERTY ЗАНАВЕС FHD
 8015 | LIBERTY АНИМЕ FHD
 8016 | LIBERTY ШОУ FHD
+8017 | LIBERTY ЛЕГЕНДА 4K
 8018 | LIBERTY МУЛЬТ UKR 4K
 8019 | LIBERTY КИНО UKR 4K
 802 | RTL HD
@@ -1781,6 +1784,7 @@
 803 | N-TV HD
 8030 | LIBERTY ФАНТАСТИКА FHD
 8031 | LIBERTY КИНО ENG  4K
+8032 | LIBERTY МУЛЬТ ENG  4K
 8033 | LIBERTY АВТО ГИР FHD
 8034 | LIBERTY МАРВЕЛ  FHD
 8035 | LIBERTY ТРИЛЛЕРЫ 4K
