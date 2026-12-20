@@ -156,6 +156,8 @@
 14360 | DYN Sport 20 [DE]
 14361 | DYN Sport 21 [DE]
 14362 | DYN Sport 22 [DE]
+14363 | DYN Sport 23 [DE]
+14364 | DYN Sport 24 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -543,6 +545,7 @@
 20450 | Седьмой канал [KZ]
 20451 | Astana TV [KZ]
 20452 | Balapan [KZ]
+20456 | 31 канал [KZ]
 20457 | НТК [KZ]
 20460 | 5 канал [KZ]
 20461 | SARYARQA [KZ]
@@ -669,7 +672,6 @@
 20799 | Ultra HD Cinema
 208 | Travel+Adventure HD
 20800 | Наш Кинопоказ HD
-20801 | Блокбастер HD
 20802 | Наше Мужское HD
 20803 | Хит HD
 20804 | Про Любовь HD
@@ -1293,7 +1295,6 @@
 314 | Мама
 315 | Авто 24
 316 | РБК-ТВ
-317 | Da Vinci Kids
 318 | viju TV1000 Русское
 3185 | Первый канал HD (+4)
 3187 | СТС HD
@@ -1385,7 +1386,6 @@
 4804 | HSE24 HD [DE]
 4805 | HSE24 Extra HD [DE]
 4806 | HSE24 Trend [DE]
-4830 | Trash HD
 484 | Plan B
 48Hours.pluto | PLUTO - 48 Hours
 4992 | Epic Drama HD
@@ -1444,7 +1444,6 @@
 5275 | Уникум
 5276 | Детский мир
 5283 | Bridge TV
-5288 | 8 канал
 5296 | ТНТ International
 5297 | СТС International
 5299 | Россия РТР
@@ -1487,7 +1486,6 @@
 5668 | FX Life
 5673 | RTVi
 5689 | Легенда
-5691 | Грозный
 5726 | Ducktv
 5770 | START Air HD
 5771 | START World HD
