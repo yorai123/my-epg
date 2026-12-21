@@ -668,7 +668,6 @@
 20791 | MiniMax Воронины
 20796 | Патриот
 20797 | Советская киноклассика HD
-20798 | Липецкое время
 20799 | Ultra HD Cinema
 208 | Travel+Adventure HD
 20800 | Наш Кинопоказ HD
@@ -840,7 +839,6 @@
 21204 | BOX Gurman HD
 21205 | BOX AutoTrend HD
 21209 | BOX Franchise HDR
-21210 | BCU PREMIERE HDR
 21211 | BCU FANTASTIC HDR
 21212 | BCU Russia 90s HD
 21221 | BOX UltraStars 4K
@@ -849,7 +847,6 @@
 21225 | BCU Kinozakaz 4K HDR
 21226 | BOX Kosmo 4K
 21227 | BCU Premium Premiere+ 4K HDR
-21229 | BOX Serial Premiere 4K HDR
 21230 | BOX Russian 4K
 21241 | BCU Biography HDR
 21242 | BOX Music 2 4K HDR
@@ -1144,9 +1141,7 @@
 23983 | Катунь 24
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
 24/7Laughs.paramount+ | PARAMOUNT+ - 24/7 Laughs
-240 | Fast and Fun Box HD
 24000 | Вся Уфа
-241 | FightBox HD
 24160 | Blaze [UK]
 24161 | U and Yesterday [UK]
 24162 | DMAX [UK]
@@ -1273,7 +1268,6 @@
 294 | Русский Иллюзион
 295 | Москва 24
 296 | Сов. Секретно
-297 | BRIDGE TV Deluxe
 298 | BRIDGE TV Русский Хит
 299 | Tiji TV
 2KsMellowHits.sxm | SXM - 2Ks Mellow Hits
@@ -1302,7 +1296,6 @@
 320 | viju TV1000
 321 | viju Explore
 324 | МУЗ
-325 | Euronews Россия
 326 | Дикая рыбалка HD
 327 | Дикая охота HD
 328 | НТВ-ХИТ
@@ -1352,7 +1345,6 @@
 362 | СТС Kids HD
 363 | Че!
 364 | ТНТ4
-365 | FON MUSIC
 3650 | ТНТ4 (+7)
 365BLK.us | US - 365BLK
 365BlkKGMBDT3.us | US - 365BLK KGMB-DT3 Honolulu HI
@@ -1428,7 +1420,6 @@
 5242 | Extreme Sports
 5243 | Хоккей ТВ HD
 5244 | viju+ Sport HD
-5245 | 2x2
 5246 | Старт Триумф HD
 5247 | Шансон ТВ
 5248 | Футбол HD
@@ -1556,7 +1547,6 @@
 6752 | СуперГерои
 6753 | Соловьев Live
 6754 | Дикий
-6755 | News Front
 6759 | Продвижение
 6760 | ДОН 24
 6770 | Беларусь 4 HD
@@ -1588,7 +1578,6 @@
 6859 | Cartoon Network
 6861 | Bridge TV Classic
 6867 | Рыжий
-6888 | FilmBox
 6917 | Eleven Sports 1
 6918 | Eleven Sports 2
 6919 | Eleven Sports 3
