@@ -530,7 +530,6 @@
 20239 | Наука HD
 20240 | Наука
 20241 | Еда
-20283 | Тамыр
 203 | National Geographic HD
 20302 | Хузур
 20319 | АТВ Ставрополь
@@ -540,6 +539,7 @@
 2036 | Sky Sport 1
 20386 | Зоо ТВ
 204 | Матч! Арена HD
+20447 | QAZAQSTAN [KZ]
 20448 | КТК [KZ]
 20449 | Первый канал Евразия [KZ]
 20450 | Седьмой канал [KZ]
@@ -839,6 +839,7 @@
 21204 | BOX Gurman HD
 21205 | BOX AutoTrend HD
 21209 | BOX Franchise HDR
+21210 | BCU PREMIERE HDR
 21211 | BCU FANTASTIC HDR
 21212 | BCU Russia 90s HD
 21221 | BOX UltraStars 4K
@@ -847,6 +848,7 @@
 21225 | BCU Kinozakaz 4K HDR
 21226 | BOX Kosmo 4K
 21227 | BCU Premium Premiere+ 4K HDR
+21229 | BOX Serial Premiere 4K HDR
 21230 | BOX Russian 4K
 21241 | BCU Biography HDR
 21242 | BOX Music 2 4K HDR
@@ -1108,7 +1110,6 @@
 2342 | A Haber [TR]
 23423 | Матур ТВ
 23426 | Волга 24
-23430 | Наша сибирь 4K
 23433 | Polsat Sport Fight HD [PL]
 23434 | Polsat Sport Extra 3 [PL]
 23435 | Polsat Sport Extra 4 [PL]
@@ -1226,6 +1227,7 @@
 253 | НТВ HD
 254 | Animal Planet HD
 255 | Матч! HD
+25528 | QAZAQSTAN HD [KZ]
 256 | 1HD
 258 | Amedia Premium
 259 | History HD
@@ -1345,6 +1347,7 @@
 362 | СТС Kids HD
 363 | Че!
 364 | ТНТ4
+365 | FON MUSIC
 3650 | ТНТ4 (+7)
 365BLK.us | US - 365BLK
 365BlkKGMBDT3.us | US - 365BLK KGMB-DT3 Honolulu HI
@@ -1547,6 +1550,7 @@
 6752 | СуперГерои
 6753 | Соловьев Live
 6754 | Дикий
+6755 | News Front
 6759 | Продвижение
 6760 | ДОН 24
 6770 | Беларусь 4 HD
