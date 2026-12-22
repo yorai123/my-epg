@@ -758,7 +758,6 @@
 20952 | Oasis Alien and Predator HD
 20953 | Oasis Про животных HD
 20954 | Oasis Anime HD
-20955 | Oasis Biography HD
 20956 | Oasis Blocks HD
 20957 | Oasis Celentano Brando Connery HD
 20958 | Oasis Comedy HD
@@ -784,7 +783,6 @@
 20979 | Oasis Marvel HD
 2098 | Sky Cinema Premieren
 20980 | Oasis Мелодрама HD
-20981 | Oasis Миядзаки HD
 20982 | Oasis Old Horrors HD
 20983 | Oasis Наша планета HD
 20984 | Oasis Pixar HD
@@ -1789,7 +1787,6 @@
 8042 | LIBERTY XX ВЕК 4K
 8043 | LIBERTY АВАНПОСТ 4K
 8044 | LIBERTY КИНО UKR FHD
-8045 | LIBERTY МУЛЬТ UKR FHD
 8046 | LIBERTY ТУРК ФИЛЬМ 4K
 8047 | LIBERTY СЕРИАЛЫ FHD
 8048 | LIBERTY ДРИМ ВОРКС 4K
