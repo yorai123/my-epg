@@ -1143,6 +1143,7 @@
 23923 | Курай HD
 23963 | viju Nature HD
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
+24/7Laughs.paramount+ | PARAMOUNT+ - 24/7 Laughs
 240 | Fast and Fun Box HD
 24000 | Вся Уфа
 24160 | Blaze [UK]
@@ -1822,6 +1823,7 @@
 80s90sPop.sxm | SXM - 80s/90s Pop
 80sChillpill.sxm | SXM - 80s Chillpill
 80sRewind.pluto | PLUTO - 80s Rewind
+80sSitcoms.paramount+ | PARAMOUNT+ - 80s Sitcoms
 80son8.sxm | SXM - 80s on 8
 80son8Dance.sxm | SXM - 80s on 8 Dance
 80son8Party.sxm | SXM - 80s on 8 Party
@@ -1895,6 +1897,7 @@
 90sChillax.sxm | SXM - 90s Chillax
 90sKidsTV2.pluto | PLUTO - 90s Kids TV 2
 90sRockAndHipHop.sxm | SXM - 90s Rock & Hip-Hop
+90sSitcoms.paramount+ | PARAMOUNT+ - 90s Sitcoms
 90sThrowback.pluto | PLUTO - 90s Throwback
 90son9.sxm | SXM - 90s on 9
 90son9Dance.sxm | SXM - 90s on 9 Dance
@@ -2253,6 +2256,7 @@ AceTVWBXZD10.us | US - AceTV WBXZ-D10 Buffalo NY
 AcousticGuitarInstrumentals.sxm | SXM - Acoustic Guitar Instrumentals
 ActionHollywoodMovies.us | US - Action Hollywood Movies
 ActionPlus.us | US - Action Plus
+AdultAnimation.paramount+ | PARAMOUNT+ - Adult Animation
 AdultSection.bossdummy | BOSSDUMMY - Adult Section
 AdultSwim.ca | CA - ADULT SWIM
 AdultSwimPacific.ca | CA - Adult Swim West
@@ -2406,6 +2410,7 @@ AnimalPlanet.il | IL - Animal Planet
 AnimalPlanet.us | US - Animal Planet
 AnimalPlanetPacific.us | US - ANIMAL PLANET WEST
 Animation+.us | US - Animation+
+AnimationFavorites.paramount+ | PARAMOUNT+ - Animation Favorites
 Antena3Int.us | US - Antena 3 Internacional
 AntennaSatellite.us | US - Antenna Satellite
 AntennaTV.us | US - ANTENNA TV
@@ -2645,6 +2650,7 @@ BizarreFoodswithAndrewZimmern.us | US - Bizarre Foods with Andrew Zimmern
 BlackFamilySitcoms.pluto | PLUTO - Black Family Sitcoms
 BlackInkCrew.pluto | PLUTO - Black Ink Crew
 BlackPix.us | US - BlackPix
+BlackVoices.paramount+ | PARAMOUNT+ - Black Voices
 Blainville-BoisbriandArmada.qmjhl | QMJHL - Blainville-Boisbriand Armada
 BlazeLive.pluto | PLUTO - Blaze Live
 BlazeTV.us | US - Blaze TV
@@ -4599,7 +4605,6 @@ EFL33.v1 | V - EFL33
 EFL34.v1 | V - EFL34
 EKeepingUp.us | US - E! Keeping Up
 ELLEFICTIONS.ca | CA - ELLE FICTIONS
-EMCITV.ca | CA - EMCI TV
 EPL01.v1 | V - EPL01
 EPL02.v1 | V - EPL02
 EPL03.v1 | V - EPL03
@@ -4614,6 +4619,12 @@ EPL11.v1 | V - EPL11
 EPL12.v1 | V - EPL12
 EPL13.v1 | V - EPL13
 ESNE.us | US - ESNE
+ESPN+00.rtv | RTV - ESPN+ 00
+ESPN+01.rtv | RTV - ESPN+ 01
+ESPN+02.rtv | RTV - ESPN+ 02
+ESPN+03.rtv | RTV - ESPN+ 03
+ESPN+04.rtv | RTV - ESPN+ 04
+ESPN+05.rtv | RTV - ESPN+ 05
 ESPN+051.dko | DKO - ESPN+ 051
 ESPN+052.dko | DKO - ESPN+ 052
 ESPN+053.dko | DKO - ESPN+ 053
@@ -4623,6 +4634,7 @@ ESPN+056.dko | DKO - ESPN+ 056
 ESPN+057.dko | DKO - ESPN+ 057
 ESPN+058.dko | DKO - ESPN+ 058
 ESPN+059.dko | DKO - ESPN+ 059
+ESPN+06.rtv | RTV - ESPN+ 06
 ESPN+060.dko | DKO - ESPN+ 060
 ESPN+061.dko | DKO - ESPN+ 061
 ESPN+062.dko | DKO - ESPN+ 062
@@ -4633,6 +4645,7 @@ ESPN+066.dko | DKO - ESPN+ 066
 ESPN+067.dko | DKO - ESPN+ 067
 ESPN+068.dko | DKO - ESPN+ 068
 ESPN+069.dko | DKO - ESPN+ 069
+ESPN+07.rtv | RTV - ESPN+ 07
 ESPN+070.dko | DKO - ESPN+ 070
 ESPN+071.dko | DKO - ESPN+ 071
 ESPN+072.dko | DKO - ESPN+ 072
@@ -4643,6 +4656,7 @@ ESPN+076.dko | DKO - ESPN+ 076
 ESPN+077.dko | DKO - ESPN+ 077
 ESPN+078.dko | DKO - ESPN+ 078
 ESPN+079.dko | DKO - ESPN+ 079
+ESPN+08.rtv | RTV - ESPN+ 08
 ESPN+080.dko | DKO - ESPN+ 080
 ESPN+081.dko | DKO - ESPN+ 081
 ESPN+082.dko | DKO - ESPN+ 082
@@ -4653,6 +4667,7 @@ ESPN+086.dko | DKO - ESPN+ 086
 ESPN+087.dko | DKO - ESPN+ 087
 ESPN+088.dko | DKO - ESPN+ 088
 ESPN+089.dko | DKO - ESPN+ 089
+ESPN+09.rtv | RTV - ESPN+ 09
 ESPN+090.dko | DKO - ESPN+ 090
 ESPN+091.dko | DKO - ESPN+ 091
 ESPN+092.dko | DKO - ESPN+ 092
@@ -4665,6 +4680,7 @@ ESPN+098.dko | DKO - ESPN+ 098
 ESPN+099.dko | DKO - ESPN+ 099
 ESPN+1.v | V - ESPN+ 1
 ESPN+1.v3 | V3 - ESPN+ 1
+ESPN+10.rtv | RTV - ESPN+ 10
 ESPN+10.v | V - ESPN+ 10
 ESPN+10.v3 | V3 - ESPN+ 10
 ESPN+100.dko | DKO - ESPN+ 100
@@ -4697,6 +4713,7 @@ ESPN+108.v3 | V3 - ESPN+ 108
 ESPN+109.dko | DKO - ESPN+ 109
 ESPN+109.v | V - ESPN+ 109
 ESPN+109.v3 | V3 - ESPN+ 109
+ESPN+11.rtv | RTV - ESPN+ 11
 ESPN+11.v | V - ESPN+ 11
 ESPN+11.v3 | V3 - ESPN+ 11
 ESPN+110.dko | DKO - ESPN+ 110
@@ -4729,6 +4746,7 @@ ESPN+118.v3 | V3 - ESPN+ 118
 ESPN+119.dko | DKO - ESPN+ 119
 ESPN+119.v | V - ESPN+ 119
 ESPN+119.v3 | V3 - ESPN+ 119
+ESPN+12.rtv | RTV - ESPN+ 12
 ESPN+12.v | V - ESPN+ 12
 ESPN+12.v3 | V3 - ESPN+ 12
 ESPN+120.dko | DKO - ESPN+ 120
@@ -4761,6 +4779,7 @@ ESPN+128.v3 | V3 - ESPN+ 128
 ESPN+129.dko | DKO - ESPN+ 129
 ESPN+129.v | V - ESPN+ 129
 ESPN+129.v3 | V3 - ESPN+ 129
+ESPN+13.rtv | RTV - ESPN+ 13
 ESPN+13.v | V - ESPN+ 13
 ESPN+13.v3 | V3 - ESPN+ 13
 ESPN+130.dko | DKO - ESPN+ 130
@@ -4792,6 +4811,7 @@ ESPN+138.v3 | V3 - ESPN+ 138
 ESPN+139.dko | DKO - ESPN+ 139
 ESPN+139.v | V - ESPN+ 139
 ESPN+139.v3 | V3 - ESPN+ 139
+ESPN+14.rtv | RTV - ESPN+ 14
 ESPN+14.v | V - ESPN+ 14
 ESPN+14.v3 | V3 - ESPN+ 14
 ESPN+140.dko | DKO - ESPN+ 140
@@ -4824,6 +4844,7 @@ ESPN+148.v3 | V3 - ESPN+ 148
 ESPN+149.dko | DKO - ESPN+ 149
 ESPN+149.v | V - ESPN+ 149
 ESPN+149.v3 | V3 - ESPN+ 149
+ESPN+15.rtv | RTV - ESPN+ 15
 ESPN+15.v | V - ESPN+ 15
 ESPN+15.v3 | V3 - ESPN+ 15
 ESPN+150.dko | DKO - ESPN+ 150
@@ -4856,6 +4877,7 @@ ESPN+158.v3 | V3 - ESPN+ 158
 ESPN+159.dko | DKO - ESPN+ 159
 ESPN+159.v | V - ESPN+ 159
 ESPN+159.v3 | V3 - ESPN+ 159
+ESPN+16.rtv | RTV - ESPN+ 16
 ESPN+16.v | V - ESPN+ 16
 ESPN+16.v3 | V3 - ESPN+ 16
 ESPN+160.dko | DKO - ESPN+ 160
@@ -4888,6 +4910,7 @@ ESPN+168.v3 | V3 - ESPN+ 168
 ESPN+169.dko | DKO - ESPN+ 169
 ESPN+169.v | V - ESPN+ 169
 ESPN+169.v3 | V3 - ESPN+ 169
+ESPN+17.rtv | RTV - ESPN+ 17
 ESPN+17.v | V - ESPN+ 17
 ESPN+17.v3 | V3 - ESPN+ 17
 ESPN+170.dko | DKO - ESPN+ 170
@@ -4920,6 +4943,7 @@ ESPN+178.v3 | V3 - ESPN+ 178
 ESPN+179.dko | DKO - ESPN+ 179
 ESPN+179.v | V - ESPN+ 179
 ESPN+179.v3 | V3 - ESPN+ 179
+ESPN+18.rtv | RTV - ESPN+ 18
 ESPN+18.v | V - ESPN+ 18
 ESPN+18.v3 | V3 - ESPN+ 18
 ESPN+180.dko | DKO - ESPN+ 180
@@ -4952,6 +4976,7 @@ ESPN+188.v3 | V3 - ESPN+ 188
 ESPN+189.dko | DKO - ESPN+ 189
 ESPN+189.v | V - ESPN+ 189
 ESPN+189.v3 | V3 - ESPN+ 189
+ESPN+19.rtv | RTV - ESPN+ 19
 ESPN+19.v | V - ESPN+ 19
 ESPN+19.v3 | V3 - ESPN+ 19
 ESPN+190.dko | DKO - ESPN+ 190
@@ -4986,6 +5011,7 @@ ESPN+199.v | V - ESPN+ 199
 ESPN+199.v3 | V3 - ESPN+ 199
 ESPN+2.v | V - ESPN+ 2
 ESPN+2.v3 | V3 - ESPN+ 2
+ESPN+20.rtv | RTV - ESPN+ 20
 ESPN+20.v | V - ESPN+ 20
 ESPN+20.v3 | V3 - ESPN+ 20
 ESPN+200.dko | DKO - ESPN+ 200
@@ -5018,6 +5044,7 @@ ESPN+208.v3 | V3 - ESPN+ 208
 ESPN+209.dko | DKO - ESPN+ 209
 ESPN+209.v | V - ESPN+ 209
 ESPN+209.v3 | V3 - ESPN+ 209
+ESPN+21.rtv | RTV - ESPN+ 21
 ESPN+21.v | V - ESPN+ 21
 ESPN+21.v3 | V3 - ESPN+ 21
 ESPN+210.dko | DKO - ESPN+ 210
@@ -5050,6 +5077,7 @@ ESPN+218.v3 | V3 - ESPN+ 218
 ESPN+219.dko | DKO - ESPN+ 219
 ESPN+219.v | V - ESPN+ 219
 ESPN+219.v3 | V3 - ESPN+ 219
+ESPN+22.rtv | RTV - ESPN+ 22
 ESPN+22.v | V - ESPN+ 22
 ESPN+22.v3 | V3 - ESPN+ 22
 ESPN+220.dko | DKO - ESPN+ 220
@@ -5082,6 +5110,7 @@ ESPN+228.v3 | V3 - ESPN+ 228
 ESPN+229.dko | DKO - ESPN+ 229
 ESPN+229.v | V - ESPN+ 229
 ESPN+229.v3 | V3 - ESPN+ 229
+ESPN+23.rtv | RTV - ESPN+ 23
 ESPN+23.v | V - ESPN+ 23
 ESPN+23.v3 | V3 - ESPN+ 23
 ESPN+230.dko | DKO - ESPN+ 230
@@ -5114,6 +5143,7 @@ ESPN+238.v3 | V3 - ESPN+ 238
 ESPN+239.dko | DKO - ESPN+ 239
 ESPN+239.v | V - ESPN+ 239
 ESPN+239.v3 | V3 - ESPN+ 239
+ESPN+24.rtv | RTV - ESPN+ 24
 ESPN+24.v | V - ESPN+ 24
 ESPN+24.v3 | V3 - ESPN+ 24
 ESPN+240.dko | DKO - ESPN+ 240
@@ -5146,6 +5176,7 @@ ESPN+248.v3 | V3 - ESPN+ 248
 ESPN+249.dko | DKO - ESPN+ 249
 ESPN+249.v | V - ESPN+ 249
 ESPN+249.v3 | V3 - ESPN+ 249
+ESPN+25.rtv | RTV - ESPN+ 25
 ESPN+25.v | V - ESPN+ 25
 ESPN+25.v3 | V3 - ESPN+ 25
 ESPN+250.dko | DKO - ESPN+ 250
@@ -5178,6 +5209,7 @@ ESPN+258.v3 | V3 - ESPN+ 258
 ESPN+259.dko | DKO - ESPN+ 259
 ESPN+259.v | V - ESPN+ 259
 ESPN+259.v3 | V3 - ESPN+ 259
+ESPN+26.rtv | RTV - ESPN+ 26
 ESPN+26.v | V - ESPN+ 26
 ESPN+26.v3 | V3 - ESPN+ 26
 ESPN+260.dko | DKO - ESPN+ 260
@@ -5210,6 +5242,7 @@ ESPN+268.v3 | V3 - ESPN+ 268
 ESPN+269.dko | DKO - ESPN+ 269
 ESPN+269.v | V - ESPN+ 269
 ESPN+269.v3 | V3 - ESPN+ 269
+ESPN+27.rtv | RTV - ESPN+ 27
 ESPN+27.v | V - ESPN+ 27
 ESPN+27.v3 | V3 - ESPN+ 27
 ESPN+270.dko | DKO - ESPN+ 270
@@ -5242,6 +5275,7 @@ ESPN+278.v3 | V3 - ESPN+ 278
 ESPN+279.dko | DKO - ESPN+ 279
 ESPN+279.v | V - ESPN+ 279
 ESPN+279.v3 | V3 - ESPN+ 279
+ESPN+28.rtv | RTV - ESPN+ 28
 ESPN+28.v | V - ESPN+ 28
 ESPN+28.v3 | V3 - ESPN+ 28
 ESPN+280.dko | DKO - ESPN+ 280
@@ -5274,6 +5308,7 @@ ESPN+288.v3 | V3 - ESPN+ 288
 ESPN+289.dko | DKO - ESPN+ 289
 ESPN+289.v | V - ESPN+ 289
 ESPN+289.v3 | V3 - ESPN+ 289
+ESPN+29.rtv | RTV - ESPN+ 29
 ESPN+29.v | V - ESPN+ 29
 ESPN+29.v3 | V3 - ESPN+ 29
 ESPN+290.dko | DKO - ESPN+ 290
@@ -5308,6 +5343,7 @@ ESPN+299.v | V - ESPN+ 299
 ESPN+299.v3 | V3 - ESPN+ 299
 ESPN+3.v | V - ESPN+ 3
 ESPN+3.v3 | V3 - ESPN+ 3
+ESPN+30.rtv | RTV - ESPN+ 30
 ESPN+30.v | V - ESPN+ 30
 ESPN+30.v3 | V3 - ESPN+ 30
 ESPN+300.dko | DKO - ESPN+ 300
@@ -5331,6 +5367,7 @@ ESPN+308.dko | DKO - ESPN+ 308
 ESPN+308.v3 | V3 - ESPN+ 308
 ESPN+309.dko | DKO - ESPN+ 309
 ESPN+309.v3 | V3 - ESPN+ 309
+ESPN+31.rtv | RTV - ESPN+ 31
 ESPN+31.v | V - ESPN+ 31
 ESPN+31.v3 | V3 - ESPN+ 31
 ESPN+310.dko | DKO - ESPN+ 310
@@ -5353,6 +5390,7 @@ ESPN+318.dko | DKO - ESPN+ 318
 ESPN+318.v3 | V3 - ESPN+ 318
 ESPN+319.dko | DKO - ESPN+ 319
 ESPN+319.v3 | V3 - ESPN+ 319
+ESPN+32.rtv | RTV - ESPN+ 32
 ESPN+32.v | V - ESPN+ 32
 ESPN+32.v3 | V3 - ESPN+ 32
 ESPN+320.dko | DKO - ESPN+ 320
@@ -5375,6 +5413,7 @@ ESPN+328.dko | DKO - ESPN+ 328
 ESPN+328.v3 | V3 - ESPN+ 328
 ESPN+329.dko | DKO - ESPN+ 329
 ESPN+329.v3 | V3 - ESPN+ 329
+ESPN+33.rtv | RTV - ESPN+ 33
 ESPN+33.v | V - ESPN+ 33
 ESPN+33.v3 | V3 - ESPN+ 33
 ESPN+330.dko | DKO - ESPN+ 330
@@ -5397,6 +5436,7 @@ ESPN+338.dko | DKO - ESPN+ 338
 ESPN+338.v3 | V3 - ESPN+ 338
 ESPN+339.dko | DKO - ESPN+ 339
 ESPN+339.v3 | V3 - ESPN+ 339
+ESPN+34.rtv | RTV - ESPN+ 34
 ESPN+34.v | V - ESPN+ 34
 ESPN+34.v3 | V3 - ESPN+ 34
 ESPN+340.dko | DKO - ESPN+ 340
@@ -5419,6 +5459,7 @@ ESPN+348.dko | DKO - ESPN+ 348
 ESPN+348.v3 | V3 - ESPN+ 348
 ESPN+349.dko | DKO - ESPN+ 349
 ESPN+349.v3 | V3 - ESPN+ 349
+ESPN+35.rtv | RTV - ESPN+ 35
 ESPN+35.v | V - ESPN+ 35
 ESPN+35.v3 | V3 - ESPN+ 35
 ESPN+350.dko | DKO - ESPN+ 350
@@ -5441,6 +5482,7 @@ ESPN+358.dko | DKO - ESPN+ 358
 ESPN+358.v3 | V3 - ESPN+ 358
 ESPN+359.dko | DKO - ESPN+ 359
 ESPN+359.v3 | V3 - ESPN+ 359
+ESPN+36.rtv | RTV - ESPN+ 36
 ESPN+36.v | V - ESPN+ 36
 ESPN+36.v3 | V3 - ESPN+ 36
 ESPN+360.dko | DKO - ESPN+ 360
@@ -5463,6 +5505,7 @@ ESPN+368.dko | DKO - ESPN+ 368
 ESPN+368.v3 | V3 - ESPN+ 368
 ESPN+369.dko | DKO - ESPN+ 369
 ESPN+369.v3 | V3 - ESPN+ 369
+ESPN+37.rtv | RTV - ESPN+ 37
 ESPN+37.v | V - ESPN+ 37
 ESPN+37.v3 | V3 - ESPN+ 37
 ESPN+370.dko | DKO - ESPN+ 370
@@ -5485,6 +5528,7 @@ ESPN+378.dko | DKO - ESPN+ 378
 ESPN+378.v3 | V3 - ESPN+ 378
 ESPN+379.dko | DKO - ESPN+ 379
 ESPN+379.v3 | V3 - ESPN+ 379
+ESPN+38.rtv | RTV - ESPN+ 38
 ESPN+38.v | V - ESPN+ 38
 ESPN+38.v3 | V3 - ESPN+ 38
 ESPN+380.dko | DKO - ESPN+ 380
@@ -6676,7 +6720,9 @@ FlixPacific.us | US - Flix West
 FloHockey.us | US - FloHockey
 FloRacing.us | US - FloRacing
 FloSports0.prmtv | PRMTV - FloSports 0
+FloSports1.prmtv | PRMTV - FloSports 1
 FloSports1.v | V - Flo Sports 1
+FloSports10.prmtv | PRMTV - FloSports 10
 FloSports10.v | V - Flo Sports 10
 FloSports100.v | V - Flo Sports 100
 FloSports101.v | V - Flo Sports 101
@@ -6688,6 +6734,7 @@ FloSports106.v | V - Flo Sports 106
 FloSports107.v | V - Flo Sports 107
 FloSports108.v | V - Flo Sports 108
 FloSports109.v | V - Flo Sports 109
+FloSports11.prmtv | PRMTV - FloSports 11
 FloSports11.v | V - Flo Sports 11
 FloSports110.v | V - Flo Sports 110
 FloSports111.v | V - Flo Sports 111
@@ -6795,6 +6842,7 @@ FloSports196.v | V - Flo Sports 196
 FloSports197.v | V - Flo Sports 197
 FloSports198.v | V - Flo Sports 198
 FloSports199.v | V - Flo Sports 199
+FloSports2.prmtv | PRMTV - FloSports 2
 FloSports2.v | V - Flo Sports 2
 FloSports20.prmtv | PRMTV - FloSports 20
 FloSports20.v | V - Flo Sports 20
@@ -6908,6 +6956,7 @@ FloSports296.v | V - Flo Sports 296
 FloSports297.v | V - Flo Sports 297
 FloSports298.v | V - Flo Sports 298
 FloSports299.v | V - Flo Sports 299
+FloSports3.prmtv | PRMTV - FloSports 3
 FloSports3.v | V - Flo Sports 3
 FloSports30.prmtv | PRMTV - FloSports 30
 FloSports30.v | V - Flo Sports 30
@@ -7013,6 +7062,7 @@ FloSports396.v | V - Flo Sports 396
 FloSports397.v | V - Flo Sports 397
 FloSports398.v | V - Flo Sports 398
 FloSports399.v | V - Flo Sports 399
+FloSports4.prmtv | PRMTV - FloSports 4
 FloSports4.v | V - Flo Sports 4
 FloSports40.v | V - Flo Sports 40
 FloSports400.v | V - Flo Sports 400
@@ -7025,6 +7075,7 @@ FloSports46.v | V - Flo Sports 46
 FloSports47.v | V - Flo Sports 47
 FloSports48.v | V - Flo Sports 48
 FloSports49.v | V - Flo Sports 49
+FloSports5.prmtv | PRMTV - FloSports 5
 FloSports5.v | V - Flo Sports 5
 FloSports50.v | V - Flo Sports 50
 FloSports51.v | V - Flo Sports 51
@@ -7036,6 +7087,7 @@ FloSports56.v | V - Flo Sports 56
 FloSports57.v | V - Flo Sports 57
 FloSports58.v | V - Flo Sports 58
 FloSports59.v | V - Flo Sports 59
+FloSports6.prmtv | PRMTV - FloSports 6
 FloSports6.v | V - Flo Sports 6
 FloSports60.v | V - Flo Sports 60
 FloSports61.v | V - Flo Sports 61
@@ -7047,6 +7099,7 @@ FloSports66.v | V - Flo Sports 66
 FloSports67.v | V - Flo Sports 67
 FloSports68.v | V - Flo Sports 68
 FloSports69.v | V - Flo Sports 69
+FloSports7.prmtv | PRMTV - FloSports 7
 FloSports7.v | V - Flo Sports 7
 FloSports70.v | V - Flo Sports 70
 FloSports71.v | V - Flo Sports 71
@@ -7058,6 +7111,7 @@ FloSports76.v | V - Flo Sports 76
 FloSports77.v | V - Flo Sports 77
 FloSports78.v | V - Flo Sports 78
 FloSports79.v | V - Flo Sports 79
+FloSports8.prmtv | PRMTV - FloSports 8
 FloSports8.v | V - Flo Sports 8
 FloSports80.v | V - Flo Sports 80
 FloSports81.v | V - Flo Sports 81
@@ -7069,6 +7123,7 @@ FloSports86.v | V - Flo Sports 86
 FloSports87.v | V - Flo Sports 87
 FloSports88.v | V - Flo Sports 88
 FloSports89.v | V - Flo Sports 89
+FloSports9.prmtv | PRMTV - FloSports 9
 FloSports9.v | V - Flo Sports 9
 FloSports90.v | V - Flo Sports 90
 FloSports91.v | V - Flo Sports 91
@@ -7660,6 +7715,7 @@ KentuckyWildcats.ncaabb | NCAABB - Kentucky Wildcats
 KentuckyWildcats.ncaasb | NCAASB - Kentucky Wildcats
 KentuckyWildcats.ncaaw | NCAAW - Kentucky Wildcats
 KidoodleTV.us | US - Kidoodle TV
+KidsAndFamilyFun.paramount+ | PARAMOUNT+ - Kids & Family Fun
 KidsInTheHall.us | US - Kids in the Hall
 KidsPlace.sxm | SXM - Kids Place
 KidsStreet.us | US - Kids Street
@@ -10812,16 +10868,23 @@ PPV13.rtv | RTV - PPV 13
 PPV13.v3 | V3 - PPV 13
 PPV14.art | ART - PPV 14
 PPV14.rtv | RTV - PPV 14
+PPV14.v3 | V3 - PPV 14
 PPV15.art | ART - PPV 15
 PPV15.rtv | RTV - PPV 15
+PPV15.v3 | V3 - PPV 15
 PPV16.art | ART - PPV 16
 PPV16.rtv | RTV - PPV 16
+PPV16.v3 | V3 - PPV 16
 PPV17.art | ART - PPV 17
 PPV17.rtv | RTV - PPV 17
+PPV17.v3 | V3 - PPV 17
 PPV18.art | ART - PPV 18
 PPV18.rtv | RTV - PPV 18
+PPV18.v3 | V3 - PPV 18
 PPV19.art | ART - PPV 19
 PPV19.rtv | RTV - PPV 19
+PPV19.v3 | V3 - PPV 19
+PPV2.v3 | V3 - PPV 2
 PPV20.art | ART - PPV 20
 PPV20.rtv | RTV - PPV 20
 PPV20.v3 | V3 - PPV 20
@@ -10842,7 +10905,14 @@ PPV26.v3 | V3 - PPV 26
 PPV27.v3 | V3 - PPV 27
 PPV28.v3 | V3 - PPV 28
 PPV29.v3 | V3 - PPV 29
+PPV3.v3 | V3 - PPV 3
 PPV30.v3 | V3 - PPV 30
+PPV4.v3 | V3 - PPV 4
+PPV5.v3 | V3 - PPV 5
+PPV6.v3 | V3 - PPV 6
+PPV7.v3 | V3 - PPV 7
+PPV8.v3 | V3 - PPV 8
+PPV9.v3 | V3 - PPV 9
 PPVA-01.v | V - PPVA-01
 PPVA-02.v | V - PPVA-02
 PPVA-03.v | V - PPVA-03
@@ -11198,6 +11268,7 @@ ParamountPlus_event7.p13 | P13 - ParamountPlus: event7
 ParamountPlus_event8.p13 | P13 - ParamountPlus: event8
 ParamountPlus_event9.p13 | P13 - ParamountPlus: event9
 Pasiones.us | US - Pasiones
+PawPatrol.paramount+ | PARAMOUNT+ - Paw Patrol
 PeachtreeSportsNetworkWPCHDT2.us | US - Peachtree Sports Network WPCH-DT2 Atlanta GA
 Peacock1.peacock | PEACOCK - Peacock 1
 Peacock10.peacock | PEACOCK - Peacock 10
@@ -11424,6 +11495,7 @@ PremierSportsGB_event7.p13 | P13 - Premier Sports GB: event7
 PremierSportsGB_event8.p13 | P13 - Premier Sports GB: event8
 PremierSportsGB_event9.p13 | P13 - Premier Sports GB: event9
 PresbyterianBlueHose.ncaaw | NCAAW - Presbyterian Blue Hose
+PreschoolCorner.paramount+ | PARAMOUNT+ - Preschool Corner
 PriceIsRight_Bob_Barker.ca | CA - Price is Right (Bob Barker)
 PrimeAsia.ca | CA - Prime Asia
 PrimeCountry.sxm | SXM - Prime Country
@@ -11834,6 +11906,7 @@ SkyMulti_event15.p13 | P13 - Sky Multi: event15
 SkyMulti_event16.p13 | P13 - Sky Multi: event16
 SkyMulti_event17.p13 | P13 - Sky Multi: event17
 SkyMulti_event18.p13 | P13 - Sky Multi: event18
+SkyMulti_event19.p13 | P13 - Sky Multi: event19
 SkyMulti_event2.p13 | P13 - Sky Multi: event2
 SkyMulti_event20.p13 | P13 - Sky Multi: event20
 SkyMulti_event21.p13 | P13 - Sky Multi: event21
@@ -11948,6 +12021,7 @@ SpectrumofHipHop.sxm | SXM - Spectrum of Hip-Hop
 SpikeOutdoors.pluto | PLUTO - Spike Outdoors
 SpikePlutoTV.pluto | PLUTO - Spike Pluto TV
 SpokaneChiefs.whl | WHL - Spokane Chiefs
+SpongeBobUniverse.paramount+ | PARAMOUNT+ - SpongeBob Universe
 SportingKansasCity.mls | MLS - Sporting Kansas City
 SportsGrid.us | US - SPORTSGRID
 SportsNet1.prmtv | PRMTV - SportsNet 1 PrimeTV
@@ -12371,6 +12445,7 @@ TVBE.us | US - TVBE
 TVBNews.us | US - TVB News
 TVCI.il | IL - TVCI
 TVChile.us | US - TVCHILE
+TVClassics.paramount+ | PARAMOUNT+ - TV Classics
 TVE.il | IL - TVE
 TVGloboInternacional.us | US - TV Globo Internacional
 TVIInternacional.us | US - TVI Internacional
@@ -12542,6 +12617,7 @@ TheBobRossChannel.us | US - The Bob Ross Channel
 TheBridge.sxm | SXM - The Bridge
 TheBridgeDeepCuts.sxm | SXM - The Bridge Deep Cuts
 TheCatholicChannel.sxm | SXM - The Catholic Channel
+TheChallenge.paramount+ | PARAMOUNT+ - The Challenge
 TheChallenge.pluto | PLUTO - The Challenge
 TheChallenge.us | US - The Challenge
 TheCoffeeHouse.sxm | SXM - The Coffee House
