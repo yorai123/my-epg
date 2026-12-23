@@ -2189,7 +2189,6 @@ AHL28.art | ART - AHL 28
 AHL29.art | ART - AHL 29
 AHL30.art | ART - AHL 30
 ALF.us | US - ALF
-ALJAZEERAENGLISH.il | IL - ALJAZEERA ENGLISH
 ALLBLKGems.pluto | PLUTO - ALLBLK Gems
 ALLBLKGems.us | US - ALLBLK Gems
 AMC.ca | CA - AMC
@@ -2237,7 +2236,6 @@ AandENetwork.us | US - A&E Network
 AandENetworkPacific.us | US - A&E Network West
 AapkaColors.us | US - Aapka Colors
 AbbotsfordCanucks.ahl | AHL - Abbotsford Canucks
-AbileneChristianWildcats.ncaaf | NCAAF - Abilene Christian Wildcats
 Acadie-BathurstTitan.qmjhl | QMJHL - Acadie-Bathurst Titan
 AcapulcoShore.pluto | PLUTO - Acapulco Shore
 Accuweather.us | US - Accuweather
@@ -2249,24 +2247,17 @@ AdultAnimation.paramount+ | PARAMOUNT+ - Adult Animation
 AdultSection.bossdummy | BOSSDUMMY - Adult Section
 AdultSwim.ca | CA - ADULT SWIM
 AdultSwimPacific.ca | CA - Adult Swim West
-AdventureSportsTV.us | US - Adventure Sports TV
 AffirmationsRadio.sxm | SXM - Affirmations Radio
 AfricaChannel.us | US - Africa Channel
 Aguila.sxm | SXM - Águila
 AirAndSpaceChannel.us | US - Air & Space Channel
-AirForceFalcons.ncaaf | NCAAF - Air Force Falcons
-AkronZips.ncaaf | NCAAF - Akron Zips
 AlJazeera.ca | CA - Al Jazeera
 AlJazeera.us | US - Al Jazeera
-AlabamaAandMBulldogs.ncaaf | NCAAF - Alabama A&amp;M Bulldogs
 AlabamaCrimsonTide.ncaab | NCAAB - Alabama Crimson Tide
 AlabamaCrimsonTide.ncaabb | NCAABB - Alabama Crimson Tide
-AlabamaCrimsonTide.ncaaf | NCAAF - Alabama Crimson Tide
 AlabamaCrimsonTide.ncaasb | NCAASB - Alabama Crimson Tide
 AlabamaCrimsonTide.ncaaw | NCAAW - Alabama Crimson Tide
-AlabamaStateHornets.ncaaf | NCAAF - Alabama State Hornets
 AlarmClockRadio.sxm | SXM - Alarm Clock Radio
-AlcornStateBraves.ncaaf | NCAAF - Alcorn State Braves
 AlienNationByDUST.us | US - Alien Nation by DUST
 AllArts.us | US - All Arts
 AllDayDrama.paramount+ | PARAMOUNT+ - All Day Drama
@@ -2417,7 +2408,6 @@ AntiquesRoadTrip.pluto | PLUTO - Antiques Road Trip
 AntiquesRoadshowUK.pluto | PLUTO - Antiques Roadshow UK
 AntiquesRoadshowUK.us | US - Antiques Roadshow UK
 AplausoTV.us | US - Aplauso TV
-AppStateMountaineers.ncaaf | NCAAF - App State Mountaineers
 AreWeThereYet?.us | US - Are We There Yet?
 ArgentinaLigaProfesionaldeFutbol.paramount+ | PARAMOUNT+ - Argentina Liga Profesional de Fútbol
 ArizonaCardinals.nfl | NFL - Arizona Cardinals
@@ -2426,22 +2416,16 @@ ArizonaDiamondbacks.mlb | MLB - Arizona Diamondbacks
 ArizonaDiamondbacks.sxm | SXM - Arizona Diamondbacks
 ArizonaStateSunDevils.ncaab | NCAAB - Arizona State Sun Devils
 ArizonaStateSunDevils.ncaabb | NCAABB - Arizona State Sun Devils
-ArizonaStateSunDevils.ncaaf | NCAAF - Arizona State Sun Devils
 ArizonaStateSunDevils.ncaasb | NCAASB - Arizona State Sun Devils
 ArizonaStateSunDevils.ncaaw | NCAAW - Arizona State Sun Devils
 ArizonaWildcats.ncaab | NCAAB - Arizona Wildcats
 ArizonaWildcats.ncaabb | NCAABB - Arizona Wildcats
-ArizonaWildcats.ncaaf | NCAAF - Arizona Wildcats
 ArizonaWildcats.ncaasb | NCAASB - Arizona Wildcats
 ArizonaWildcats.ncaaw | NCAAW - Arizona Wildcats
-Arkansas-PineBluffGoldenLions.ncaaf | NCAAF - Arkansas-Pine Bluff Golden Lions
 ArkansasRazorbacks.ncaab | NCAAB - Arkansas Razorbacks
 ArkansasRazorbacks.ncaabb | NCAABB - Arkansas Razorbacks
-ArkansasRazorbacks.ncaaf | NCAAF - Arkansas Razorbacks
 ArkansasRazorbacks.ncaasb | NCAASB - Arkansas Razorbacks
 ArkansasRazorbacks.ncaaw | NCAAW - Arkansas Razorbacks
-ArkansasStateRedWolves.ncaaf | NCAAF - Arkansas State Red Wolves
-ArmyBlackKnights.ncaaf | NCAAF - Army Black Knights
 AsianCrush.us | US - AsianCrush
 AtHomewithFamilyHandyman.us | US - At Home with Family Handyman
 AtTheMovies.us | US - At the Movies
@@ -2459,13 +2443,10 @@ Atlantas57WATC.us | US - Atlantas57 WATC Atlanta GA
 AttitudeFranco.sxm | SXM - Attitude Franco
 AuburnTigers.ncaab | NCAAB - Auburn Tigers
 AuburnTigers.ncaabb | NCAABB - Auburn Tigers
-AuburnTigers.ncaaf | NCAAF - Auburn Tigers
 AuburnTigers.ncaasb | NCAASB - Auburn Tigers
 AuburnTigers.ncaaw | NCAAW - Auburn Tigers
 AustinFC.mls | MLS - Austin FC
-AustinPeayGovernors.ncaaf | NCAAF - Austin Peay Governors
 AxMen.us | US - Ax Men
-AztecaInternacional.us | US - Azteca Internacional
 B4UMovies.ca | CA - B4U Movies
 B4UMovies.us | US - B4U Movies
 B4UMusic.ca | CA - B4U Music
@@ -2597,13 +2578,11 @@ BUZZR.pluto | PLUTO - BUZZR
 BUZZR.us | US - BUZZR
 BYUCougars.ncaab | NCAAB - BYU Cougars
 BYUCougars.ncaabb | NCAABB - BYU Cougars
-BYUCougars.ncaaf | NCAAF - BYU Cougars
 BYUCougars.ncaasb | NCAASB - BYU Cougars
 BYUCougars.ncaaw | NCAAW - BYU Cougars
 BYUradio.sxm | SXM - BYUradio
 BYUtv.us | US - BYU Brigham Young University TV
 BabyFirst.us | US - BABY FIRST
-BabyRUS.il | IL - Baby (RUS)
 BabySharkTV.pluto | PLUTO - Baby Shark TV
 BabyTV.ca | CA - Baby TV
 BabyTV.us | US - BABY TV
@@ -2612,7 +2591,6 @@ BacheloretteParty.sxm | SXM - Bachelorette Party
 BadGirlsClub.pluto | PLUTO - Bad Girls Club
 Baie-ComeauDrakkar.qmjhl | QMJHL - Baie-Comeau Drakkar
 BakersfieldCondors.ahl | AHL - Bakersfield Condors
-BallStateCardinals.ncaaf | NCAAF - Ball State Cardinals
 BaltimoreOrioles.mlb | MLB - Baltimore Orioles
 BaltimoreOrioles.sxm | SXM - Baltimore Orioles
 BaltimoreRavens.nfl | NFL - Baltimore Ravens
@@ -2623,7 +2601,6 @@ BarRescue.pluto | PLUTO - Bar Rescue
 BarrieColts.ohl | OHL - Barrie Colts
 BaylorBears.ncaab | NCAAB - Baylor Bears
 BaylorBears.ncaabb | NCAABB - Baylor Bears
-BaylorBears.ncaaf | NCAAF - Baylor Bears
 BaylorBears.ncaasb | NCAASB - Baylor Bears
 BaylorBears.ncaaw | NCAAW - Baylor Bears
 BeachDay.pluto | PLUTO - Beach Day
@@ -2636,7 +2613,6 @@ BelmontBruins.ncaabb | NCAABB - Belmont Bruins
 BelmontBruins.ncaasb | NCAASB - Belmont Bruins
 BestofBobbyFlaybyFoodNetwork.pluto | PLUTO - Best of Bobby Flay by Food Network
 BestofDr.Phil.pluto | PHIL - Best of Dr. Phil
-Bethune-CookmanWildcats.ncaaf | NCAAF - Bethune-Cookman Wildcats
 BeverlyHillbillies.pluto | PLUTO - Beverly Hillbillies
 BeverlyHills90210.pluto | PLUTO - Beverly Hills 90210
 BeyondtheGates.pluto | PLUTO - Beyond the Gates
@@ -2664,8 +2640,6 @@ BlackVoices.paramount+ | PARAMOUNT+ - Black Voices
 Blainville-BoisbriandArmada.qmjhl | QMJHL - Blainville-Boisbriand Armada
 BlazeLive.pluto | PLUTO - Blaze Live
 BlazeTV.us | US - Blaze TV
-BleavFootball.us | US - Bleav Football
-BleavSports.us | US - Bleav Sports
 Bloomberg.us | US - BLOOMBERG
 BloombergOriginals.us | US - Bloomberg Originals
 BloombergRadio.sxm | SXM - Bloomberg Radio
@@ -2673,7 +2647,6 @@ BloombergTV+.pluto | PLUTO - Bloomberg TV+
 BloomingtonBison.echl | ECHL - Bloomington Bison
 BlueBloods.pluto | PLUTO - Blue Bloods
 BluegrassJunction.sxm | SXM - Bluegrass Junction
-BoiseStateBroncos.ncaaf | NCAAF - Boise State Broncos
 BollyShow.il | IL - BollyShow
 BonAppetit.us | US - Bon Appetit
 BonJoviRadio.sxm | SXM - Bon Jovi Radio
@@ -2688,7 +2661,6 @@ BostonCeltics.nba | NBA - Boston Celtics
 BostonCeltics.sxm | SXM - Boston Celtics
 BostonCollegeEagles.ncaab | NCAAB - Boston College Eagles
 BostonCollegeEagles.ncaabb | NCAABB - Boston College Eagles
-BostonCollegeEagles.ncaaf | NCAAF - Boston College Eagles
 BostonCollegeEagles.ncaasb | NCAASB - Boston College Eagles
 BostonCollegeEagles.ncaaw | NCAAW - Boston College Eagles
 BostonRedSox.mlb | MLB - Boston Red Sox
@@ -2697,7 +2669,6 @@ BounceKGMBDT4.us | US - Bounce KGMB-DT4 Honolulu Hi
 BounceTV.us | US - BOUNCE TV
 BounceXL.pluto | PLUTO - BounceXL
 BounceXL.us | US - Bounce XL
-BowlingGreenFalcons.ncaaf | NCAAF - Bowling Green Falcons
 BowlingTV.us | US - Bowling TV
 BoyBands.sxm | SXM - Boy Bands
 BradleyBraves.ncaab | NCAAB - Bradley Braves
@@ -2718,10 +2689,8 @@ BritBoxMysteries.pluto | PLUTO - BritBox Mysteries
 BroadwayClassics.sxm | SXM - Broadway Classics
 BrooklynNets.nba | NBA - Brooklyn Nets
 BrooklynNets.sxm | SXM - Brooklyn Nets
-BucknellBison.ncaaf | NCAAF - Bucknell Bison
 BuffaloBills.nfl | NFL - Buffalo Bills
 BuffaloBills.sxm | SXM - Buffalo Bills
-BuffaloBulls.ncaaf | NCAAF - Buffalo Bulls
 BuffaloSabres.nhl | NHL - Buffalo Sabres
 BuffaloSabres.sxm | SXM - Buffalo Sabres
 BurlingtonBees.ProspectLeague | PROSPECTLEAGUE - Burlington Bees
@@ -3057,7 +3026,6 @@ CBSWYOU.us | US - CBS WYOU Wilkes-Barre PA
 CBSWZMQDT2.us | US - CBS WZMQ-DT2 Marquette MI
 CBSWest_KCBS.us | US - CBS West KCBS
 CBSenespañol.pluto | PLUTO - CBS en español
-CBSreality.il | IL - CBS reality
 CCTV-4.us | US - CCTV-4
 CCTV-Entertainment.us | US - CCTV-Entertainment
 CCTV-Opera.us | US - CCTV-Opera
@@ -3471,7 +3439,6 @@ Caliente.sxm | SXM - Caliente
 CalienteDiscovery.sxm | SXM - Caliente Discovery
 CaliforniaGoldenBears.ncaab | NCAAB - California Golden Bears
 CaliforniaGoldenBears.ncaabb | NCAABB - California Golden Bears
-CaliforniaGoldenBears.ncaaf | NCAAF - California Golden Bears
 CaliforniaGoldenBears.ncaasb | NCAASB - California Golden Bears
 CaliforniaGoldenBears.ncaaw | NCAAW - California Golden Bears
 CanadaTalks.sxm | SXM - Canada Talks
@@ -3502,12 +3469,8 @@ CartoonNetworkPacific.us | US - CARTOON NETWORK WEST
 CasosdelaDra.Polo.pluto | POLO - Casos de la Dra. Polo
 CatchyComedy.us | US - Catchy Comedy
 CatchyKICUDT4.us | US - Catchy Comedy KICU-DT4 San Jose CA
-CatholicTV.us | US - CatholicTV
 Celebrate.sxm | SXM - Celebrate!
 CeliaCruzAZUCAR.sxm | SXM - Celia Cruz AZÚCAR!
-CentralArkansasBears.ncaaf | NCAAF - Central Arkansas Bears
-CentralConnecticutBlueDevils.ncaaf | NCAAF - Central Connecticut Blue Devils
-CentralMichiganChippewas.ncaaf | NCAAF - Central Michigan Chippewas
 CentroamericaTV.us | US - Centroamérica TV
 ChampionCityHalfTrax.ProspectLeague | PROSPECTLEAGUE - Champion City Half Trax
 Channel13.us | US - Channel 13
@@ -3515,11 +3478,8 @@ Channel4WJXT.us | US - Channel4 WJXT Jacksonville FL
 Charge!.us | US - Charge!
 Charge!KAZTDT4.us | US - Charge! West KAZT-DT4 Phoenix AZ
 ChargeKUBEDT4.us | US - Charge KUBE-DT4 HOUSTON TX
-CharlestonSouthernBuccaneers.ncaaf | NCAAF - Charleston Southern Buccaneers
-CharlestonSouthernBuccaneers.ncaaw | NCAAW - Charleston Southern Buccaneers
 Charlotte49ers.ncaab | NCAAB - Charlotte 49ers
 Charlotte49ers.ncaabb | NCAABB - Charlotte 49ers
-Charlotte49ers.ncaaf | NCAAF - Charlotte 49ers
 Charlotte49ers.ncaasb | NCAASB - Charlotte 49ers
 CharlotteCheckers.ahl | AHL - Charlotte Checkers
 CharlotteFC.mls | MLS - Charlotte FC
@@ -3557,7 +3517,6 @@ Choppertown.us | US - Choppertown
 ChrisStapletonRadio.sxm | SXM - Chris Stapleton Radio
 CincinnatiBearcats.ncaab | NCAAB - Cincinnati Bearcats
 CincinnatiBearcats.ncaabb | NCAABB - Cincinnati Bearcats
-CincinnatiBearcats.ncaaf | NCAAF - Cincinnati Bearcats
 CincinnatiBearcats.ncaasb | NCAASB - Cincinnati Bearcats
 CincinnatiBearcats.ncaaw | NCAAW - Cincinnati Bearcats
 CincinnatiBengals.nfl | NFL - Cincinnati Bengals
@@ -3565,8 +3524,6 @@ CincinnatiBengals.sxm | SXM - Cincinnati Bengals
 CincinnatiReds.mlb | MLB - Cincinnati Reds
 CincinnatiReds.sxm | SXM - Cincinnati Reds
 CineAmor.pluto | PLUTO - Cine Amor
-CineClásico.pluto | PLUTO - Cine Clásico
-CineCrimen.pluto | PLUTO - Cine Crimen
 CineEstelar.us | US - Cine Estelar
 CineLatino.us | US - Cine Latino
 CineLife.us | US - CineLife
@@ -3634,7 +3591,6 @@ ClassicalStudyscape.sxm | SXM - Classical Studyscape
 ClassicalforSleep.sxm | SXM - Classical for Sleep
 ClemsonTigers.ncaab | NCAAB - Clemson Tigers
 ClemsonTigers.ncaabb | NCAABB - Clemson Tigers
-ClemsonTigers.ncaaf | NCAAF - Clemson Tigers
 ClemsonTigers.ncaasb | NCAASB - Clemson Tigers
 ClemsonTigers.ncaaw | NCAAW - Clemson Tigers
 CleoTV.us | US - CLEO TV
@@ -3650,28 +3606,23 @@ ClevelandStateVikings.ncaabb | NCAABB - Cleveland State Vikings
 ClevelandStateVikings.ncaasb | NCAASB - Cleveland State Vikings
 ClintonLumberKings.ProspectLeague | PROSPECTLEAGUE - Clinton LumberKings
 ClosedCaptionTest3.pluto | PLUTO - Closed Caption Test 3
-ClubMTV.il | IL - Club MTV
 ClubberTV.bossdummy | BOSSDUMMY - Clubber TV
 CoComelonAndFriends.sxm | SXM - CoComelon & Friends
 CoachellaValleyFirebirds.ahl | AHL - Coachella Valley Firebirds
-CoastalCarolinaChanticleers.ncaaf | NCAAF - Coastal Carolina Chanticleers
 CoffeeHouseClassics.sxm | SXM - Coffee House Classics
 CoffeeHouseDiscovery.sxm | SXM - Coffee House Discovery
 ColdCaseFilesByAandE.us | US - Cold Case Files by A&E
 ColdCaseFilesbyA&E.pluto | PLUTO - Cold Case Files by A&E
-ColgateRaiders.ncaaf | NCAAF - Colgate Raiders
 ColoradoAvalanche.nhl | NHL - Colorado Avalanche
 ColoradoAvalanche.sxm | SXM - Colorado Avalanche
 ColoradoBuffaloes.ncaab | NCAAB - Colorado Buffaloes
 ColoradoBuffaloes.ncaabb | NCAABB - Colorado Buffaloes
-ColoradoBuffaloes.ncaaf | NCAAF - Colorado Buffaloes
 ColoradoBuffaloes.ncaasb | NCAASB - Colorado Buffaloes
 ColoradoBuffaloes.ncaaw | NCAAW - Colorado Buffaloes
 ColoradoEagles.ahl | AHL - Colorado Eagles
 ColoradoRapids.mls | MLS - Colorado Rapids
 ColoradoRockies.mlb | MLB - Colorado Rockies
 ColoradoRockies.sxm | SXM - Colorado Rockies
-ColoradoStateRams.ncaaf | NCAAF - Colorado State Rams
 ColorsBangla.ca | CA - Colors Bangla
 ColorsCineplex.us | US - Colors Cineplex
 ColorsMarathi.ca | CA - Colors Marathi
@@ -3751,7 +3702,6 @@ Crunchyroll.us | US - Crunchyroll
 Crímenesimperfectos.pluto | PLUTO - Crímenes imperfectos
 CuriosityNOW.us | US - Curiosity NOW
 CuriousityStream.us | US - Curiuosity Stream
-CurrentTime.il | IL - Current Time
 D+001.uk | UK - D+ 001
 D+002.uk | UK - D+ 002
 D+003.uk | UK - D+ 003
@@ -4032,7 +3982,6 @@ DallasWings.wnba | WNBA - Dallas Wings
 DanceMomsByLifetime.us | US - Dance Moms by Lifetime
 DangerTV.us | US - Danger TV
 DanvilleDans.ProspectLeague | PROSPECTLEAGUE - Danville Dans
-DarkShadows.pluto | PLUTO - Dark Shadows
 Dateline24/7.pluto | PLUTO - Dateline 24/7
 DatingDisasters.pluto | PLUTO - Dating Disasters
 DaveMatthewsBandRadio.sxm | SXM - Dave Matthews Band Radio
@@ -4437,7 +4386,6 @@ DaznUS_Event6.p13 | P13 - Dazn US Event 6
 DaznUS_Event7.p13 | P13 - Dazn US Event 7
 DaznUS_Event8.p13 | P13 - Dazn US Event 8
 DaznUS_Event9.p13 | P13 - Dazn US Event 9
-DeFiance.us | US - DeFiance
 DePaulBlueDemons.ncaab | NCAAB - DePaul Blue Demons
 DePaulBlueDemons.ncaabb | NCAABB - DePaul Blue Demons
 DePaulBlueDemons.ncaasb | NCAASB - DePaul Blue Demons
@@ -4459,7 +4407,6 @@ DefyTVWPXJDT5.us | US - DefyTV WPXJ-DT5 Buffalo NY
 Degrassi.pluto | PLUTO - Degrassi
 DegrassiVIDAATEST.pluto | PLUTO - Degrassi VIDAA TEST
 DejaView.ca | CA - DEJAVIEW
-DelawareBlueHens.ncaaf | NCAAF - Delaware Blue Hens
 DeliciousEatsbyFoodNetwork.pluto | PLUTO - Delicious Eats by Food Network
 DenverBroncos.nfl | NFL - Denver Broncos
 DenverBroncos.sxm | SXM - Denver Broncos
@@ -4485,7 +4432,6 @@ DirecTV4K.us | US - DirecTV 4K
 DirecTV4KLive2_106.us | US - DirecTV 4K Live 2 (106)
 DirecTV4KLive_105.us | US - DirecTV 4K Live (105)
 DirecTVMusicChoiceMovieScores.us | US - DirecTV Music Choice Movie Scores
-DiscoPoloMusic.us | US - Disco Polo Music
 DiscoveryChannel.ca | CA - DISCOVERY
 DiscoveryChannel.us | US - Discovery Channel
 DiscoveryChannelPacific.us | US - DISCOVERY WEST
@@ -4494,7 +4440,6 @@ DiscoveryFamiliaEnEspanol.us | US - Discovery Familia
 DiscoveryFamilyChannel.us | US - DISCOVERY FAMILY
 DiscoveryLifeChannel.us | US - DISCOVERY LIFE
 DiscoveryLifePacific.us | US - Discovery Life West
-DiscoveryScience.il | IL - Discovery Science
 DiscoveryTurbo.us | US - Discovery Turbo
 DiscoveryTurboFASTTV.us | US - Discovery Turbo FAST TV
 DiscoveryTurboTV.pluto | PLUTO - Discovery Turbo TV
@@ -4506,10 +4451,8 @@ DisneyHits.sxm | SXM - Disney Hits
 DisneyJrRadio.sxm | SXM - Disney Jr. Radio
 DisneyJunior.us | US - DISNEY JR
 DisneyJuniorPacific.us | US - DISNEY JR WEST
-DisneyJuniorRUS.il | IL - Disney Junior RUS
 DisneyXD.us | US - DISNEY XD
 DisneyXDPacific.us | US - DISNEY XD WEST
-DittyTV.us | US - Ditty TV
 DoctorRadio.sxm | SXM - Doctor Radio
 DoctorWhoClassic.pluto | PLUTO - Doctor Who Classic
 Documentary+.us | US - Documentary+
@@ -4604,10 +4547,8 @@ DuckDynasty.us | US - Duck Dynasty
 DudePerfect.us | US - Dude Perfect
 DukeBlueDevils.ncaab | NCAAB - Duke Blue Devils
 DukeBlueDevils.ncaabb | NCAABB - Duke Blue Devils
-DukeBlueDevils.ncaaf | NCAAF - Duke Blue Devils
 DukeBlueDevils.ncaasb | NCAASB - Duke Blue Devils
 DukeBlueDevils.ncaaw | NCAAW - Duke Blue Devils
-DuquesneDukes.ncaaf | NCAAF - Duquesne Dukes
 DwightYoakamandTheBakersfieldBeat.sxm | SXM - Bakersfield Beat
 Dynasty.pluto | PLUTO - Dynasty
 E!.il | IL - E!
@@ -4666,61 +4607,11 @@ EPL12.v1 | V - EPL12
 EPL13.v1 | V - EPL13
 ESNE.us | US - ESNE
 ESPN+00.rtv | RTV - ESPN+ 00
-ESPN+001.dko | DKO - ESPN+ 001
-ESPN+002.dko | DKO - ESPN+ 002
-ESPN+003.dko | DKO - ESPN+ 003
-ESPN+004.dko | DKO - ESPN+ 004
-ESPN+005.dko | DKO - ESPN+ 005
-ESPN+006.dko | DKO - ESPN+ 006
-ESPN+007.dko | DKO - ESPN+ 007
-ESPN+008.dko | DKO - ESPN+ 008
-ESPN+009.dko | DKO - ESPN+ 009
 ESPN+01.rtv | RTV - ESPN+ 01
-ESPN+010.dko | DKO - ESPN+ 010
-ESPN+011.dko | DKO - ESPN+ 011
-ESPN+012.dko | DKO - ESPN+ 012
-ESPN+013.dko | DKO - ESPN+ 013
-ESPN+014.dko | DKO - ESPN+ 014
-ESPN+015.dko | DKO - ESPN+ 015
-ESPN+016.dko | DKO - ESPN+ 016
-ESPN+017.dko | DKO - ESPN+ 017
-ESPN+018.dko | DKO - ESPN+ 018
-ESPN+019.dko | DKO - ESPN+ 019
 ESPN+02.rtv | RTV - ESPN+ 02
-ESPN+020.dko | DKO - ESPN+ 020
-ESPN+021.dko | DKO - ESPN+ 021
-ESPN+022.dko | DKO - ESPN+ 022
-ESPN+023.dko | DKO - ESPN+ 023
-ESPN+024.dko | DKO - ESPN+ 024
-ESPN+025.dko | DKO - ESPN+ 025
-ESPN+026.dko | DKO - ESPN+ 026
-ESPN+027.dko | DKO - ESPN+ 027
-ESPN+028.dko | DKO - ESPN+ 028
-ESPN+029.dko | DKO - ESPN+ 029
 ESPN+03.rtv | RTV - ESPN+ 03
-ESPN+030.dko | DKO - ESPN+ 030
-ESPN+031.dko | DKO - ESPN+ 031
-ESPN+032.dko | DKO - ESPN+ 032
-ESPN+033.dko | DKO - ESPN+ 033
-ESPN+034.dko | DKO - ESPN+ 034
-ESPN+035.dko | DKO - ESPN+ 035
-ESPN+036.dko | DKO - ESPN+ 036
-ESPN+037.dko | DKO - ESPN+ 037
-ESPN+038.dko | DKO - ESPN+ 038
-ESPN+039.dko | DKO - ESPN+ 039
 ESPN+04.rtv | RTV - ESPN+ 04
-ESPN+040.dko | DKO - ESPN+ 040
-ESPN+041.dko | DKO - ESPN+ 041
-ESPN+042.dko | DKO - ESPN+ 042
-ESPN+043.dko | DKO - ESPN+ 043
-ESPN+044.dko | DKO - ESPN+ 044
-ESPN+045.dko | DKO - ESPN+ 045
-ESPN+046.dko | DKO - ESPN+ 046
-ESPN+047.dko | DKO - ESPN+ 047
-ESPN+048.dko | DKO - ESPN+ 048
-ESPN+049.dko | DKO - ESPN+ 049
 ESPN+05.rtv | RTV - ESPN+ 05
-ESPN+050.dko | DKO - ESPN+ 050
 ESPN+051.dko | DKO - ESPN+ 051
 ESPN+052.dko | DKO - ESPN+ 052
 ESPN+053.dko | DKO - ESPN+ 053
@@ -5863,75 +5754,10 @@ ESPN+99.rtv | RTV - ESPN+ 99
 ESPN+99.v | V - ESPN+ 99
 ESPN+99.v3 | V3 - ESPN+ 99
 ESPN.us | US - ESPN
-ESPN1.ESPN | ESPN - ESPN 01 HD
-ESPN10.ESPN | ESPN - ESPN 10 HD
-ESPN11.ESPN | ESPN - ESPN 11 HD
-ESPN12.ESPN | ESPN - ESPN 12 HD
-ESPN13.ESPN | ESPN - ESPN 13 HD
-ESPN14.ESPN | ESPN - ESPN 14 HD
-ESPN15.ESPN | ESPN - ESPN 15 HD
-ESPN16.ESPN | ESPN - ESPN 16 HD
-ESPN17.ESPN | ESPN - ESPN 17 HD
-ESPN18.ESPN | ESPN - ESPN 18 HD
-ESPN19.ESPN | ESPN - ESPN 19 HD
-ESPN2.ESPN | ESPN - ESPN 02 HD
 ESPN2.us | US - ESPN 2
-ESPN20.ESPN | ESPN - ESPN 20 HD
-ESPN21.ESPN | ESPN - ESPN 21 HD
-ESPN22.ESPN | ESPN - ESPN 22 HD
-ESPN23.ESPN | ESPN - ESPN 23 HD
-ESPN24.ESPN | ESPN - ESPN 24 HD
-ESPN25.ESPN | ESPN - ESPN 25 HD
-ESPN26.ESPN | ESPN - ESPN 26 HD
-ESPN27.ESPN | ESPN - ESPN 27 HD
-ESPN28.ESPN | ESPN - ESPN 28 HD
-ESPN29.ESPN | ESPN - ESPN 29 HD
-ESPN3.ESPN | ESPN - ESPN 03 HD
 ESPN3.us | US - ESPN 3
-ESPN30.ESPN | ESPN - ESPN 30 HD
-ESPN31.ESPN | ESPN - ESPN 31 HD
-ESPN32.ESPN | ESPN - ESPN 32 HD
-ESPN33.ESPN | ESPN - ESPN 33 HD
-ESPN34.ESPN | ESPN - ESPN 34 HD
-ESPN35.ESPN | ESPN - ESPN 35 HD
-ESPN36.ESPN | ESPN - ESPN 36 HD
-ESPN37.ESPN | ESPN - ESPN 37 HD
-ESPN38.ESPN | ESPN - ESPN 38 HD
-ESPN39.ESPN | ESPN - ESPN 39 HD
-ESPN4.ESPN | ESPN - ESPN 04 HD
-ESPN40.ESPN | ESPN - ESPN 40 HD
-ESPN41.ESPN | ESPN - ESPN 41 HD
-ESPN42.ESPN | ESPN - ESPN 42 HD
-ESPN43.ESPN | ESPN - ESPN 43 HD
-ESPN44.ESPN | ESPN - ESPN 44 HD
-ESPN45.ESPN | ESPN - ESPN 45 HD
-ESPN46.ESPN | ESPN - ESPN 46 HD
-ESPN47.ESPN | ESPN - ESPN 47 HD
-ESPN48.ESPN | ESPN - ESPN 48 HD
-ESPN49.ESPN | ESPN - ESPN 49 HD
 ESPN4K.us | US - ESPN 4K
-ESPN5.ESPN | ESPN - ESPN 05 HD
-ESPN50.ESPN | ESPN - ESPN 50 HD
-ESPN51.ESPN | ESPN - ESPN 51 HD
-ESPN52.ESPN | ESPN - ESPN 52 HD
-ESPN53.ESPN | ESPN - ESPN 53 HD
-ESPN54.ESPN | ESPN - ESPN 54 HD
-ESPN55.ESPN | ESPN - ESPN 55 HD
-ESPN56.ESPN | ESPN - ESPN 56 HD
-ESPN57.ESPN | ESPN - ESPN 57 HD
-ESPN58.ESPN | ESPN - ESPN 58 HD
-ESPN59.ESPN | ESPN - ESPN 59 HD
-ESPN6.ESPN | ESPN - ESPN 06 HD
-ESPN60.ESPN | ESPN - ESPN 60 HD
-ESPN61.ESPN | ESPN - ESPN 61 HD
-ESPN62.ESPN | ESPN - ESPN 62 HD
-ESPN63.ESPN | ESPN - ESPN 63 HD
-ESPN64.ESPN | ESPN - ESPN 64 HD
-ESPN65.ESPN | ESPN - ESPN 65 HD
-ESPN7.ESPN | ESPN - ESPN 07 HD
-ESPN8.ESPN | ESPN - ESPN 08 HD
 ESPN8TheOcho.us | US - ESPN8: The Ocho
-ESPN9.ESPN | ESPN - ESPN 09 HD
 ESPNDeportes.us | US - ESPN Deportes
 ESPNEWS.us | US - ESPNEWS
 ESPNPLAY1.v | V - ESPN PLAY 1
@@ -6312,13 +6138,9 @@ EarthXtra.us | US - EarthXtra
 EarthxTV.us | US - EarthxTV
 EastCarolinaPirates.ncaab | NCAAB - East Carolina Pirates
 EastCarolinaPirates.ncaabb | NCAABB - East Carolina Pirates
-EastCarolinaPirates.ncaaf | NCAAF - East Carolina Pirates
 EastCarolinaPirates.ncaasb | NCAASB - East Carolina Pirates
 EasternConference.ProspectLeague | PROSPECTLEAGUE - Eastern Conference
 EasternIllinoisPanthers.ncabb | NCABB - Eastern Illinois Panthers
-EasternKentuckyColonels.ncaaf | NCAAF - Eastern Kentucky Colonels
-EasternMichiganEagles.ncaaf | NCAAF - Eastern Michigan Eagles
-EbonyTVDrama.pluto | PLUTO - Ebony TV Drama
 EbonyTVbyLionsgate.us | US - Ebony TV by Lionsgate
 EcuavisaInternacional.us | US - Ecuavisa Internacional
 EdgeSport.us | US - Edge Sport
@@ -6356,7 +6178,6 @@ EvansvillePurpleAces.ncaabb | NCAABB - Evansville Purple Aces
 EvansvillePurpleAces.ncaasb | NCAASB - Evansville Purple Aces
 EverettSilvertips.whl | WHL - Everett Silvertips
 ExpertsOnlyRadio.sxm | SXM - Experts Only Radio
-F1Channel.pluto | PLUTO - F1 Channel
 F1Channel.us | US - F1 Channel
 F1TV.us | US - F1TV
 FCCincinnati.mls | MLS - FC Cincinnati
@@ -6571,7 +6392,6 @@ FMC.us | US - Family Movie Classics (FMC)
 FOX+9WFTCDT2.us | US - FOX+9 WFTC-DT2 WFTC Minneapolis Saint Paul MN
 FOX4K.us | US - FOX 4K
 FOXBusiness.sxm | SXM - FOX Business
-FOXDeportes.pluto | PLUTO - FOX Deportes
 FOXKABB.us | US - FOX KABB San Antonio TX
 FOXKADN.us | US - FOX KADN Lafayette LA
 FOXKAEFDT2.us | US - FOX KAEF-DT2 Eureka CA
@@ -6792,8 +6612,6 @@ FPTV.ca | CA - FPTV
 FRANCE2.il | IL - FRANCE2
 FRANCE24.il | IL - FRANCE 24
 FRANCE3.il | IL - FRANCE 3
-FTFSports.us | US - FTF Sports
-FTV.il | IL - FTV
 FX.ca | CA - FX HD
 FX.us | US - FX
 FXMovies.us | US - FX Movies
@@ -6846,7 +6664,6 @@ FanDuelSportsNetworkSouthwest.us | US - FanDuel Sports Network Southwest
 FanDuelSportsNetworkStLouis.us | US - FanDuel Sports Network St. Louis
 FanDuelSportsNetworkStLouisExtra.us | US - FanDuel Sports Network St. Louis Extra
 FanDuelSportsNetworkSun.us | US - FanDuel Sports Network Sun
-FanDuelSportsNetworkSunNorthFlorida.us | US - FanDuel Sports Network Sun North Florida
 FanDuelSportsNetworkTennessee.us | US - FanDuel Sports Network Tennessee
 FanDuelSportsNetworkTennesseeExtra.us | US - FanDuel Sports Network Tennessee Extra
 FanDuelSportsNetworkWest.us | US - FanDuel Sports Network West
@@ -6854,7 +6671,6 @@ FanDuelSportsNetworkWestExtra.us | US - FanDuel Sports Network West Extra
 FanDuelSportsNetworkWisconsin.us | US - FanDuel Sports Network Wisconsin
 FanDuelSportsNetworkWisconsinExtra.us | US - FanDuel Sports Network Wisconsin Extra
 FanDuelTV.us | US - FanDuel TV
-FanDuelTVExtra.pluto | PLUTO - FanDuel TV Extra
 FanduelTVExtra.us | US - Fanduel TV Extra
 FantasySportsRadio.sxm | SXM - Fantasy Sports Radio
 FaveTV.us | US - Fave TV
@@ -6890,7 +6706,6 @@ FlixFling Now | FlixFling Now
 FlixPacific.us | US - Flix West
 FloHockey.us | US - FloHockey
 FloRacing.us | US - FloRacing
-FloSports.us | US - FloSports
 FloSports0.prmtv | PRMTV - FloSports 0
 FloSports1.prmtv | PRMTV - FloSports 1
 FloSports1.v | V - Flo Sports 1
@@ -7307,22 +7122,17 @@ FloSports96.v | V - Flo Sports 96
 FloSports97.v | V - Flo Sports 97
 FloSports98.v | V - Flo Sports 98
 FloSports99.v | V - Flo Sports 99
-FloridaAandMRattlers.ncaaf | NCAAF - Florida A&amp;M Rattlers
 FloridaAtlanticOwls.ncaab | NCAAB - Florida Atlantic Owls
 FloridaAtlanticOwls.ncaabb | NCAABB - Florida Atlantic Owls
-FloridaAtlanticOwls.ncaaf | NCAAF - Florida Atlantic Owls
 FloridaAtlanticOwls.ncaasb | NCAASB - Florida Atlantic Owls
 FloridaGators.ncaab | NCAAB - Florida Gators
 FloridaGators.ncaabb | NCAABB - Florida Gators
-FloridaGators.ncaaf | NCAAF - Florida Gators
 FloridaGators.ncaasb | NCAASB - Florida Gators
 FloridaGators.ncaaw | NCAAW - Florida Gators
-FloridaInternationalPanthers.ncaaf | NCAAF - Florida International Panthers
 FloridaPanthers.nhl | NHL - Florida Panthers
 FloridaPanthers.sxm | SXM - Florida Panthers
 FloridaStateSeminoles.ncaab | NCAAB - Florida State Seminoles
 FloridaStateSeminoles.ncaabb | NCAABB - Florida State Seminoles
-FloridaStateSeminoles.ncaaf | NCAAF - Florida State Seminoles
 FloridaStateSeminoles.ncaasb | NCAASB - Florida State Seminoles
 FloridaStateSeminoles.ncaaw | NCAAW - Florida State Seminoles
 FlowNacion.sxm | SXM - Flow Nación
@@ -7336,7 +7146,6 @@ Food52.us | US - Food52
 FoodNetwork.ca | CA - Food Network
 FoodNetwork.us | US - Food Network
 FoodNetworkPacific.us | US - FOOD NETWORK WEST
-FordhamRams.ncaaf | NCAAF - Fordham Rams
 ForensicFiles.pluto | PLUTO - Forensic Files
 ForestDreams.sxm | SXM - Forest Dreams
 ForeverKids.pluto | PLUTO - Forever Kids
@@ -7375,7 +7184,6 @@ FreedomKAUT.us | US - Freedom KAUT Oklahoma City OK
 Freeform.us | US - FREEFORM
 FreeformPacific.us | US - Freeform West
 FreestyleDance.sxm | SXM - Freestyle Dance
-FresnoStateBulldogs.ncaaf | NCAAF - Fresno State Bulldogs
 FrissonsTV.ca | CA - FRISSOSTV
 FuboMovies.us | US - Fubo Movies
 FuelTV+.us | US - Fuel TV+
@@ -7387,13 +7195,11 @@ FuseMusic.us | US - FUSE MUSIC
 GAMEPLUS.ca | CA - Game +
 GCSENWVUEDT3.us | US - GCSEN WVUE-DT3 New Orleans LA
 GEMShoppingNetwork.us | US - GEM SHOPPING NETWORK
-GLORYKickboxing.pluto | PLUTO - GLORY Kickboxing
 GLORYKickboxing.us | US - GLORY Kickboxing
 GMALifeTV.us | US - GMA Life TV
 GMANewsTV.us | US - GMA News TV
 GMAPinoyTV.us | US - GMA Pinoy TV
 GOLTVEnglish.us | US - GOL TV
-GOLTVespanol.us | US - GOLTV
 GRITKHONDT3.us | US - GRIT KHON-DT3 Honolulu HI
 GTV.il | IL - GTV
 GaaGo_event1.p13 | P13 - GaaGo: event1
@@ -7422,19 +7228,12 @@ GeminiTV.us | US - Gemini TV
 GeoTV.ca | CA - Geo TV
 GeorgetownHoyas.ncaab | NCAAB - Georgetown Hoyas
 GeorgetownHoyas.ncaabb | NCAABB - Georgetown Hoyas
-GeorgetownHoyas.ncaaf | NCAAF - Georgetown Hoyas
 GeorgetownHoyas.ncaasb | NCAASB - Georgetown Hoyas
-GeorgiaBulldogs.ncaab | NCAAB - Georgia Bulldogs
 GeorgiaBulldogs.ncaabb | NCAABB - Georgia Bulldogs
-GeorgiaBulldogs.ncaaf | NCAAF - Georgia Bulldogs
 GeorgiaBulldogs.ncaasb | NCAASB - Georgia Bulldogs
 GeorgiaLadyBulldogs.ncaaw | NCAAW - Georgia Lady Bulldogs
-GeorgiaSouthernEagles.ncaab | NCAAB - Georgia Southern Eagles
-GeorgiaSouthernEagles.ncaaf | NCAAF - Georgia Southern Eagles
-GeorgiaStatePanthers.ncaaf | NCAAF - Georgia State Panthers
 GeorgiaTechYellowJackets.ncaab | NCAAB - Georgia Tech Yellow Jackets
 GeorgiaTechYellowJackets.ncaabb | NCAABB - Georgia Tech Yellow Jackets
-GeorgiaTechYellowJackets.ncaaf | NCAAF - Georgia Tech Yellow Jackets
 GeorgiaTechYellowJackets.ncaasb | NCAASB - Georgia Tech Yellow Jackets
 GeorgiaTechYellowJackets.ncaaw | NCAAW - Georgia Tech Yellow Jackets
 GhostHunters.pluto | PLUTO - Ghost Hunters
@@ -7472,7 +7271,6 @@ GolfPass.us | US - GolfPass
 GonzagaBulldogs.ncaab | NCAAB - Gonzaga Bulldogs
 GonzagaBulldogs.ncaabb | NCAABB - Gonzaga Bulldogs
 GonzagaBulldogs.ncaasb | NCAASB - Gonzaga Bulldogs
-GramblingTigers.ncaaf | NCAAF - Grambling Tigers
 GrandRapidsGriffins.ahl | AHL - Grand Rapids Griffins
 GratefulDeadChannel.sxm | SXM - Grateful Dead
 GravitasMovies.us | US - Gravitas Movies
@@ -7490,7 +7288,6 @@ GritKFTHDT3.us | US - Grit KFTH-DT3 HOUSTON TX
 GritKPXBDT3.us | US - Grit KPXB-DT3 HOUSTON TX
 GritXtra.us | US - Grit Xtra
 GrownFolkJAMZ.sxm | SXM - Grown Folk JAMZ
-GrowthDayNetwork.pluto | PLUTO - GrowthDay Network
 GuelphStorm.ohl | OHL - Guelph Storm
 Gunsmoke.pluto | PLUTO - Gunsmoke
 Gusto.ca | CA - Gusto
@@ -7621,7 +7418,6 @@ HairNation.sxm | SXM - Hair Nation
 HairNationDeepCuts.sxm | SXM - Hair Nation Deep Cuts
 HairNationParty.sxm | SXM - Hair Nation Party
 HairNationTop100.sxm | SXM - Hair Nation Top 100
-HalaTV.il | IL - Hala TV
 HalifaxMooseheads.qmjhl | QMJHL - Halifax Mooseheads
 HallmarkChannel.us | US - HALLMARK CHANNEL
 HallmarkChannelPacific.us | US - Hallmark Channel West
@@ -7688,7 +7484,6 @@ HollywoodSuite2000sMovies.ca | CA - Hollywood Suite 2000s Movies
 HollywoodSuite2010s+Movies.ca | CA - Hollywood Suite 2010s+ Movies
 HollywoodSuite70s+Movies.ca | CA - Hollywood Suite 70s+ Movies
 HollywoodSuite80sAnd90sMovies.ca | CA - Hollywood Suite 80s & 90s Movies
-HolyCrossCrusaders.ncaaf | NCAAF - Holy Cross Crusaders
 HolyCultureRadio.sxm | SXM - Holy Culture Radio
 HomeCookingbyFoodNetwork.pluto | PLUTO - Home Cooking by Food Network
 HomeMadeNation.us | MADE - Home.Made.Nation / US - Home.Made.Nation
@@ -7706,7 +7501,6 @@ HoustonAstros.mlb | MLB - Houston Astros
 HoustonAstros.sxm | SXM - Houston Astros
 HoustonCougars.ncaab | NCAAB - Houston Cougars
 HoustonCougars.ncaabb | NCAABB - Houston Cougars
-HoustonCougars.ncaaf | NCAAF - Houston Cougars
 HoustonCougars.ncaasb | NCAASB - Houston Cougars
 HoustonCougars.ncaaw | NCAAW - Houston Cougars
 HoustonDynamoFC.mls | MLS - Houston Dynamo FC
@@ -7717,7 +7511,6 @@ HoustonTexans.sxm | SXM - Houston Texans
 HowTo.us | US - How To
 Howard100.sxm | SXM - Howard 100
 HumTV.us | US - Hum TV
-HuntChannel.us | US - Hunt Channel
 IAlmostGotAwayWithIt.us | US - I (Almost) Got Away With It
 ICI-RDI.ca | CA - ICI RDI
 ICIARTVCanada.ca | CA - ICI ARTV
@@ -7781,14 +7574,11 @@ IWTV09.art | ART - IWTV 09
 IWTV10.art | ART - IWTV 10
 IceRoadTruckers.us | US - Ice Road Truckers
 Iceberg.sxm | SXM - Iceberg
-IllinoisFightingIllini.ncaab | NCAAB - Illinois Fighting Illini
 IllinoisFightingIllini.ncaabb | NCAABB - Illinois Fighting Illini
-IllinoisFightingIllini.ncaaf | NCAAF - Illinois Fighting Illini
 IllinoisFightingIllini.ncaasb | NCAASB - Illinois Fighting Illini
 IllinoisFightingIllini.ncaaw | NCAAW - Illinois Fighting Illini
 IllinoisStateRedbirds.ncaab | NCAAB - Illinois State Redbirds
 IllinoisStateRedbirds.ncaabb | NCAABB - Illinois State Redbirds
-IllinoisStateRedbirds.ncaaf | NCAAF - Illinois State Redbirds
 IllinoisStateRedbirds.ncaasb | NCAASB - Illinois State Redbirds
 IllinoisStateRedbirds.ncaaw | NCAAW - Illinois State Redbirds
 IllinoisValleyPistolShrimp.ProspectLeague | PROSPECTLEAGUE - Illinois Valley Pistol Shrimp
@@ -7814,14 +7604,12 @@ IndiaToday.ca | CA - INDTOD
 IndianaFever.wnba | WNBA - Indiana Fever
 IndianaHoosiers.ncaab | NCAAB - Indiana Hoosiers
 IndianaHoosiers.ncaabb | NCAABB - Indiana Hoosiers
-IndianaHoosiers.ncaaf | NCAAF - Indiana Hoosiers
 IndianaHoosiers.ncaasb | NCAASB - Indiana Hoosiers
 IndianaHoosiers.ncaaw | NCAAW - Indiana Hoosiers
 IndianaPacers.nba | NBA - Indiana Pacers
 IndianaPacers.sxm | SXM - Indiana Pacers
 IndianaStateSycamores.ncaab | NCAAB - Indiana State Sycamores
 IndianaStateSycamores.ncaabb | NCAABB - Indiana State Sycamores
-IndianaStateSycamores.ncaaf | NCAAF - Indiana State Sycamores
 IndianaStateSycamores.ncaasb | NCAASB - Indiana State Sycamores
 IndianapolisColts.nfl | NFL - Indianapolis Colts
 IndianapolisColts.sxm | SXM - Indianapolis Colts
@@ -7848,25 +7636,20 @@ IonTV.us | US - ION TV
 IonWGPX.us | US - Ion WGPX Burlington NC
 IowaHawkeyes.ncaab | NCAAB - Iowa Hawkeyes
 IowaHawkeyes.ncaabb | NCAABB - Iowa Hawkeyes
-IowaHawkeyes.ncaaf | NCAAF - Iowa Hawkeyes
 IowaHawkeyes.ncaasb | NCAASB - Iowa Hawkeyes
 IowaHawkeyes.ncaaw | NCAAW - Iowa Hawkeyes
 IowaStateCyclones.ncaab | NCAAB - Iowa State Cyclones
 IowaStateCyclones.ncaabb | NCAABB - Iowa State Cyclones
-IowaStateCyclones.ncaaf | NCAAF - Iowa State Cyclones
 IowaStateCyclones.ncaasb | NCAASB - Iowa State Cyclones
 IowaStateCyclones.ncaaw | NCAAW - Iowa State Cyclones
 IowaWild.ahl | AHL - Iowa Wild
 JBS.us | US - Jewish Broadcasting Service
 JLTV.ca | CA - JLTV
 JacksonRockabillys.ProspectLeague | PROSPECTLEAGUE - Jackson Rockabillys
-JacksonStateTigers.ncaaf | NCAAF - Jackson State Tigers
 JacksonvilleJaguars.nfl | NFL - Jacksonville Jaguars
 JacksonvilleJaguars.sxm | SXM - Jacksonville Jaguars
-JacksonvilleStateGamecocks.ncaaf | NCAAF - Jacksonville State Gamecocks
 JamOn309.sxm | SXM - Jam On 309
 JamesMadisonDukes.ncaab | NCAAB - James Madison Dukes
-JamesMadisonDukes.ncaaf | NCAAF - James Madison Dukes
 JayaTV.ca | CA - Jaya TV
 JerseyShore.pluto | PLUTO - Jersey Shore
 JewelryTelevision.us | US - Jewelry Television
@@ -7879,7 +7662,6 @@ JohnnyCarsonTV.us | US - Johnny Carson TV
 JohnstownMillRats.ProspectLeague | PROSPECTLEAGUE - Johnstown Mill Rats
 Journy.us | US - Journy
 JoyTV.ca | CA - JOYTV 10 BRITISH COLUMBIA (CHUN)
-Jubao.us | US - Jubao
 JudgeNosey.pluto | PLUTO - Judge Nosey
 JudgeNosey.us | US - Judge Nosey
 JusticeCentral.us | US - JUSTICE CENTRAL
@@ -7902,23 +7684,18 @@ KansasCityRoyals.mlb | MLB - Kansas City Royals
 KansasCityRoyals.sxm | SXM - Kansas City Royals
 KansasJayhawks.ncaab | NCAAB - Kansas Jayhawks
 KansasJayhawks.ncaabb | NCAABB - Kansas Jayhawks
-KansasJayhawks.ncaaf | NCAAF - Kansas Jayhawks
 KansasJayhawks.ncaasb | NCAASB - Kansas Jayhawks
 KansasJayhawks.ncaaw | NCAAW - Kansas Jayhawks
 KansasStateWildcats.ncaab | NCAAB - Kansas State Wildcats
 KansasStateWildcats.ncaabb | NCAABB - Kansas State Wildcats
-KansasStateWildcats.ncaaf | NCAAF - Kansas State Wildcats
 KansasStateWildcats.ncaasb | NCAASB - Kansas State Wildcats
 KansasStateWildcats.ncaaw | NCAAW - Kansas State Wildcats
 KaraokeBar.sxm | SXM - Karaoke Bar
 KartoonChannel!.pluto | PLUTO - Kartoon Channel!
 KellyClarksonConnection.sxm | SXM - The Kelly Clarkson Connection
 KelownaRockets.whl | WHL - Kelowna Rockets
-KennesawStateOwls.ncaaf | NCAAF - Kennesaw State Owls
-KentStateGoldenFlashes.ncaaf | NCAAF - Kent State Golden Flashes
 KentuckyWildcats.ncaab | NCAAB - Kentucky Wildcats
 KentuckyWildcats.ncaabb | NCAABB - Kentucky Wildcats
-KentuckyWildcats.ncaaf | NCAAF - Kentucky Wildcats
 KentuckyWildcats.ncaasb | NCAASB - Kentucky Wildcats
 KentuckyWildcats.ncaaw | NCAAW - Kentucky Wildcats
 KidoodleTV.us | US - Kidoodle TV
@@ -7935,19 +7712,16 @@ KokomoCreekChubs.ProspectLeague | PROSPECTLEAGUE - Kokomo Creek Chubs
 KoreaToday.sxm | SXM - Korea Today
 LAFFKIKUDT3.us | US - LAFF KIKU-DT3 Honolulu HI
 LAGalaxy.mls | MLS - LA Galaxy
-LBC.il | IL - LBC
 LEGOKidsTV.pluto | PLUTO - LEGO Kids TV
 LOCALNOW.us | US - LOCAL NOW
 LOLNetwork.us | US - LOL Network
 LSUTigers.ncaab | NCAAB - LSU Tigers
 LSUTigers.ncaabb | NCAABB - LSU Tigers
-LSUTigers.ncaaf | NCAAF - LSU Tigers
 LSUTigers.ncaasb | NCAASB - LSU Tigers
 LSUTigers.ncaaw | NCAAW - LSU Tigers
 LaFamiliadelBarrio.pluto | PLUTO - La Familia del Barrio
 LaKueva.sxm | SXM - La Kueva
 LafayetteAviators.ProspectLeague | PROSPECTLEAGUE - Lafayette Aviators
-LafayetteLeopards.ncaaf | NCAAF - Lafayette Leopards
 Laff.us | US - LAFF TV
 LaffMore.us | US - Laff More
 LasVegasAces.wnba | WNBA - Las Vegas Aces
@@ -7963,13 +7737,11 @@ LawAndCrimeNetwork.peacocktv | PEACOCKTV - Law & Crime Network
 LawandCrimeRewind.us | US - Law and Crime Rewind
 LeCanalNouvellesTVA.ca | CA - LCN
 LeCanalVie.ca | CA - CANAL VIE
-LehighMountainHawks.ncaaf | NCAAF - Lehigh Mountain Hawks
 LehighValleyPhantoms.ahl | AHL - Lehigh Valley Phantoms
 LesTubes8090.sxm | SXM - Les Tubes 80-90
 LesTubesFranco.sxm | SXM - Les Tubes Franco
 LethbridgeHurricanes.whl | WHL - Lethbridge Hurricanes
 LevelUp.sxm | SXM - LevelUp
-LibertyFlames.ncaaf | NCAAF - Liberty Flames
 LifeOK.us | US - Life OK
 Lifetime.ca | CA - Lifetime
 Lifetime.us | US - Lifetime
@@ -7992,7 +7764,6 @@ LimitedEdition6.sxm | SXM - Limited Edition 6
 LimitedEdition7.sxm | SXM - Limited Edition 7
 LimitedEdition8.sxm | SXM - Limited Edition 8
 LimitedEdition9.sxm | SXM - Limited Edition 9
-LindenwoodLions.ncaaf | NCAAF - Lindenwood Lions
 LineDance.sxm | SXM - Line Dance
 LionsgateCollection.us | US - Lionsgate Collection
 LiquidMetal.sxm | SXM - Liquid Metal
@@ -8048,7 +7819,6 @@ LogoPacific.us | US - Logo West
 LogoPlutoTV.pluto | PLUTO - Logo Pluto TV
 LondonKnights.ohl | OHL - London Knights
 LoneStarClassics.us | US - Lone Star Classics
-LongIslandUniversitySharks.ncaaf | NCAAF - Long Island University Sharks
 LongwoodLancers.ncaaw | NCAAW - Longwood Lancers
 LooLooKidsTV.us | US - LooLoo Kids TV
 LosAngelesAngels.mlb | MLB - Los Angeles Angels
@@ -8067,10 +7837,7 @@ LosAngelesLakers.sxm | SXM - Los Angeles Lakers
 LosAngelesRams.nfl | NFL - Los Angeles Rams
 LosAngelesRams.sxm | SXM - Los Angeles Rams
 LosAngelesSparks.wnba | WNBA - Los Angeles Sparks
-LouisianaTechBulldogs.ncaaf | NCAAF - Louisiana Tech Bulldogs
-LouisvilleCardinals.ncaab | NCAAB - Louisville Cardinals
 LouisvilleCardinals.ncaabb | NCAABB - Louisville Cardinals
-LouisvilleCardinals.ncaaf | NCAAF - Louisville Cardinals
 LouisvilleCardinals.ncaasb | NCAASB - Louisville Cardinals
 LouisvilleCardinals.ncaaw | NCAAW - Louisville Cardinals
 Love&HipHop.pluto | PLUTO - Love & Hip Hop
@@ -8084,7 +7851,6 @@ LoyolaMarymountLions.ncaab | NCAAB - Loyola Marymount Lions
 LoyolaMarymountLions.ncaabb | NCAABB - Loyola Marymount Lions
 LoyolaMarymountLions.ncaasb | NCAASB - Loyola Marymount Lions
 LubelskaTV.us | US - Lubelska TV
-LuchaLibreAAA.pluto | PLUTO - Lucha Libre AAA
 Lullaby.sxm | SXM - Lullaby
 Luna.sxm | SXM - Luna
 MASN.us | US - MASN
@@ -8308,19 +8074,16 @@ MTV.il | IL - MTV
 MTV.us | US - MTV
 MTV2.us | US - MTV 2
 MTV2Pacific.us | US - MTV2 WEST
-MTV80s.il | IL - MTV 80s
 MTVBiggestPop.pluto | PLUTO - MTV Biggest Pop
 MTVClassic.us | US - MTV CLASSIC
 MTVClassicPacific.us | US - MTV Classic West
 MTVFlowLatino.pluto | PLUTO - MTV Flow Latino
-MTVHD.il | IL - MTV HD
 MTVHITS.il | IL - MTV HITS
 MTVIndia.ca | CA - MTVIndia.ca
 MTVLive.us | US - MTV LIVE
 MTVPacific.us | US - MTV WEST
 MTVPlutoTV.pluto | PLUTO - MTV Pluto TV
 MTVenespañol.pluto | PLUTO - MTV en español
-MUTV.il | IL - MUTV
 MYKCPN.us | US - MY KCPN Amarillo TX
 MYKDFI.us | US - MY MY27 KDFI Dallas FORT WORTH TX
 MYKMYL.us | US - MY KMYL Lubbock TX
@@ -8351,7 +8114,6 @@ MYWUPL.us | US - MY WUPL New Orleans Slidell LA
 MYWUXP.us | US - MY MY30 WUXP Nashville TN
 MYWWOR.us | US - MY WWOR NEW JERSEY
 MYWXSP.us | US - MY WXSP Grand Rapids MI
-MaaMusic.us | US - Maa Music
 MadDogSportsRadio.sxm | SXM - Mad Dog Sports Radio
 MadeInHollywood.us | US - Made In Hollywood
 MagellanTVWildest.us | US - MagellanTV Wildest
@@ -8365,13 +8127,10 @@ MarqueeSports.us | US - Marquee Sports Network
 MarquetteGoldenEagles.ncaab | NCAAB - Marquette Golden Eagles
 MarquetteGoldenEagles.ncaabb | NCAABB - Marquette Golden Eagles
 MarquetteGoldenEagles.ncaasb | NCAASB - Marquette Golden Eagles
-MarshallThunderingHerd.ncaaf | NCAAF - Marshall Thundering Herd
 MarylandTerrapins.ncaab | NCAAB - Maryland Terrapins
 MarylandTerrapins.ncaabb | NCAABB - Maryland Terrapins
-MarylandTerrapins.ncaaf | NCAAF - Maryland Terrapins
 MarylandTerrapins.ncaasb | NCAASB - Maryland Terrapins
 MarylandTerrapins.ncaaw | NCAAW - Maryland Terrapins
-MassachusettsMinutemen.ncaaf | NCAAF - Massachusetts Minutemen
 MatchedMarriedMeetbyLifetime.pluto | PLUTO - Matched Married Meet by Lifetime
 Matlock.pluto | PLUTO - Matlock
 MaverickBlackCinema.us | US - Maverick Black Cinema
@@ -8398,9 +8157,7 @@ MemphisGrizzlies.nba | NBA - Memphis Grizzlies
 MemphisGrizzlies.sxm | SXM - Memphis Grizzlies
 MemphisTigers.ncaab | NCAAB - Memphis Tigers
 MemphisTigers.ncaabb | NCAABB - Memphis Tigers
-MemphisTigers.ncaaf | NCAAF - Memphis Tigers
 MemphisTigers.ncaasb | NCAASB - Memphis Tigers
-MercyhurstLakers.ncaaf | NCAAF - Mercyhurst Lakers
 MessageFoundations.sxm | SXM - Message Foundations
 MessageWorship.sxm | SXM - Message Worship
 MetOperaRadio.sxm | SXM - Met Opera Radio
@@ -8566,35 +8323,29 @@ MiLB96.hc | HC - MiLB 96
 MiLB97.hc | HC - MiLB 97
 MiLB98.hc | HC - MiLB 98
 MiLB99.hc | HC - MiLB 99
-Miami(OH)RedHawks.ncaaf | NCAAF - Miami (OH) RedHawks
 MiamiDolphins.nfl | NFL - Miami Dolphins
 MiamiDolphins.sxm | SXM - Miami Dolphins
 MiamiHeat.nba | NBA - Miami Heat
 MiamiHeat.sxm | SXM - Miami Heat
 MiamiHurricanes.ncaab | NCAAB - Miami Hurricanes
 MiamiHurricanes.ncaabb | NCAABB - Miami Hurricanes
-MiamiHurricanes.ncaaf | NCAAF - Miami Hurricanes
 MiamiHurricanes.ncaasb | NCAASB - Miami Hurricanes
 MiamiHurricanes.ncaaw | NCAAW - Miami Hurricanes
 MiamiMarlins.mlb | MLB - Miami Marlins
 MiamiMarlins.sxm | SXM - Miami Marlins
 MichiganStateSpartans.ncaab | NCAAB - Michigan State Spartans
 MichiganStateSpartans.ncaabb | NCAABB - Michigan State Spartans
-MichiganStateSpartans.ncaaf | NCAAF - Michigan State Spartans
 MichiganStateSpartans.ncaasb | NCAASB - Michigan State Spartans
 MichiganStateSpartans.ncaaw | NCAAW - Michigan State Spartans
 MichiganWolverines.ncaab | NCAAB - Michigan Wolverines
 MichiganWolverines.ncaabb | NCAABB - Michigan Wolverines
-MichiganWolverines.ncaaf | NCAAF - Michigan Wolverines
 MichiganWolverines.ncaasb | NCAASB - Michigan Wolverines
 MichiganWolverines.ncaaw | NCAAW - Michigan Wolverines
-MiddleTennesseeBlueRaiders.ncaaf | NCAAF - Middle Tennessee Blue Raiders
 MidnightPulp.us | US - Midnight Pulp
 MidsomerMurders.pluto | PLUTO - Midsomer Murders
 MilenioTelevision.us | US - Milenio Televisión
 MilitaryHeroesByHistory.us | US - Military Heroes By History
 MilitaryHistoryChannel.us | US - MILITARY HISTORY
-MilitaryTimes.us | US - MilitaryTimes
 MillionDollarListingVault.pluto | PLUTO - Million Dollar Listing Vault
 MillionDollarListingVault.us | US - Million Dollar Listing Vault
 MilwaukeeAdmirals.ahl | AHL - Milwaukee Admirals
@@ -8605,9 +8356,7 @@ MilwaukeeBucks.sxm | SXM - Milwaukee Bucks
 MilwaukeePanthers.ncaab | NCAAB - Milwaukee Panthers
 MilwaukeePanthers.ncaabb | NCAABB - Milwaukee Panthers
 MilwaukeePanthers.ncaasb | NCAASB - Milwaukee Panthers
-MinnesotaGoldenGophers.ncaab | NCAAB - Minnesota Golden Gophers
 MinnesotaGoldenGophers.ncaabb | NCAABB - Minnesota Golden Gophers
-MinnesotaGoldenGophers.ncaaf | NCAAF - Minnesota Golden Gophers
 MinnesotaGoldenGophers.ncaasb | NCAASB - Minnesota Golden Gophers
 MinnesotaGoldenGophers.ncaaw | NCAAW - Minnesota Golden Gophers
 MinnesotaLynx.wnba | WNBA - Minnesota Lynx
@@ -8625,24 +8374,19 @@ MissionImpossible.pluto | PLUTO - Mission Impossible
 MississaugaSteelheads.ohl | OHL - Mississauga Steelheads
 MississippiStateBulldogs.ncaab | NCAAB - Mississippi State Bulldogs
 MississippiStateBulldogs.ncaabb | NCAABB - Mississippi State Bulldogs
-MississippiStateBulldogs.ncaaf | NCAAF - Mississippi State Bulldogs
 MississippiStateBulldogs.ncaasb | NCAASB - Mississippi State Bulldogs
 MississippiStateBulldogs.ncaaw | NCAAW - Mississippi State Bulldogs
-MississippiValleyStateDeltaDevils.ncaaf | NCAAF - Mississippi Valley State Delta Devils
 MissouriStateBears.ncaab | NCAAB - Missouri State Bears
 MissouriStateBears.ncaabb | NCAABB - Missouri State Bears
-MissouriStateBears.ncaaf | NCAAF - Missouri State Bears
 MissouriStateBears.ncaasb | NCAASB - Missouri State Bears
 MissouriTigers.ncaab | NCAAB - Missouri Tigers
 MissouriTigers.ncaabb | NCAABB - Missouri Tigers
-MissouriTigers.ncaaf | NCAAF - Missouri Tigers
 MissouriTigers.ncaasb | NCAASB - Missouri Tigers
 MissouriTigers.ncaaw | NCAAW - Missouri Tigers
 Misteriossinresolver.pluto | PLUTO - Misterios sin resolver
 Mixible.paramount+ | PARAMOUNT+ - Mixible
 ModernMarvelsbyHISTORY.pluto | PLUTO - Modern Marvels by HISTORY
 MomJeans.sxm | SXM - Mom Jeans
-Monarch.us | US - Monarch
 MonctonWildcats.qmjhl | QMJHL - Moncton Wildcats
 MonsterJam.pluto | PLUTO - Monster Jam
 MontrealCanadiens.nhl | NHL - Montréal Canadiens
@@ -8656,7 +8400,6 @@ MoreTrueCrime.pluto | PLUTO - More True Crime
 MorganWallenRadio.sxm | SXM - Morgan Wallen Radio
 MorningSlaylist.sxm | SXM - Morning Slaylist
 Mosaic.sxm | SXM - Mosaic
-MotoAmericaTV.us | US - MotoAmerica TV
 MotorvisionTV.us | US - Motorvision TV
 MoviePlex.us | US - MoviePlex
 MoviePlexPacific.us | US - MoviePlex West
@@ -8667,13 +8410,10 @@ MovieTime.ca | CA - MovieTime
 Movies!.us | US - MOVIES!
 Movies!KTXHDT2.us | US - Movies! KTXH-DT2 HOUSTON TX
 Movies.paramount+ | PARAMOUNT+ - Movies
-MoviesforGamers.pluto | PLUTO - Movies for Gamers
 MrBeanLiveAction.us | US - Mr. Bean Live Action
 MuchMusic.ca | CA - MUCHHD
 Murder,SheWrote.pluto | PLUTO - Murder She Wrote
-MurrayStateRacers.ncaab | NCAAB - Murray State Racers
 MurrayStateRacers.ncaabb | NCAABB - Murray State Racers
-MurrayStateRacers.ncaaf | NCAAF - Murray State Racers
 MurrayStateRacers.ncaasb | NCAASB - Murray State Racers
 MusicChoice60sAnd70sMellowHits.us | US - Music Choice &apos;60s & &apos;70s Mellow Hits
 MusicChoice60sGeneration.us | US - Music Choice &apos;60s Generation
@@ -8761,7 +8501,6 @@ MusicChoiceTropicales.us | US - Music Choice Tropicales
 MusicChoiceVietnamese.us | US - Music Choice Vietnamese
 MusicChoiceWorkout.us | US - Music Choice Workout
 MusicChoiceYachtRock.us | US - Music Choice Yacht Rock
-MusicLegends.us | US - Music Legends
 MusicforCats.sxm | SXM - Music for Cats
 MusicforDogs.sxm | SXM - Music for Dogs
 MusicforPlants.sxm | SXM - Music for Plants
@@ -9977,7 +9716,6 @@ NCAAFBackup84.v | V - NCAAF Backup 84
 NCAAFBackup85.v | V - NCAAF Backup 85
 NCStateWolfpack.ncaab | NCAAB - NC State Wolfpack
 NCStateWolfpack.ncaabb | NCAABB - NC State Wolfpack
-NCStateWolfpack.ncaaf | NCAAF - NC State Wolfpack
 NCStateWolfpack.ncaasb | NCAASB - NC State Wolfpack
 NCStateWolfpack.ncaaw | NCAAW - NC State Wolfpack
 NDTV247.ca | CA - NDTV 247
@@ -10220,24 +9958,17 @@ NationalGeographicWild.ca | CA - NAT GEO WILD
 NationalGeographicWild.us | US - NAT GEO WILD
 NationalLampoon.us | US - National Lampoon
 Naturescape.pluto | PLUTO - Naturescape
-NavyMidshipmen.ncaaf | NCAAF - Navy Midshipmen
-NebraskaCornhuskers.ncaab | NCAAB - Nebraska Cornhuskers
 NebraskaCornhuskers.ncaabb | NCAABB - Nebraska Cornhuskers
-NebraskaCornhuskers.ncaaf | NCAAF - Nebraska Cornhuskers
 NebraskaCornhuskers.ncaasb | NCAASB - Nebraska Cornhuskers
 NebraskaCornhuskers.ncaaw | NCAAW - Nebraska Cornhuskers
 NetflixIsAJokeRadio.sxm | SXM - Netflix Is A Joke Radio
 NevadaSportsNet.us | US - Nevada SportsNet
-NevadaWolfPack.ncaaf | NCAAF - Nevada Wolf Pack
 NewEnglandPatriots.nfl | NFL - New England Patriots
 NewEnglandPatriots.sxm | SXM - New England Patriots
 NewEnglandRevolution.mls | MLS - New England Revolution
-NewHavenChargers.ncaaf | NCAAF - New Haven Chargers
 NewJerseyDevils.nhl | NHL - New Jersey Devils
 NewJerseyDevils.sxm | SXM - New Jersey Devils
 NewMexicoLobos.ncaab | NCAAB - New Mexico Lobos
-NewMexicoLobos.ncaaf | NCAAF - New Mexico Lobos
-NewMexicoStateAggies.ncaaf | NCAAF - New Mexico State Aggies
 NewMusicMash.sxm | SXM - New Music Mash
 NewOrleansPelicans.nba | NBA - New Orleans Pelicans
 NewOrleansPelicans.sxm | SXM - New Orleans Pelicans
@@ -10298,31 +10029,21 @@ Nitro.sxm | SXM - Nitro
 NoReservations.pluto | PLUTO - No Reservations
 NoShoesRadio.sxm | SXM - No Shoes Radio
 NormalCornBelters.ProspectLeague | PROSPECTLEAGUE - Normal CornBelters
-NorthAlabamaLions.ncaaf | NCAAF - North Alabama Lions
 NorthAmericana.sxm | SXM - North Americana
 NorthBayBattalion.ohl | OHL - North Bay Battalion
 NorthCarolinaTarHeels.ncaab | NCAAB - North Carolina Tar Heels
 NorthCarolinaTarHeels.ncaabb | NCAABB - North Carolina Tar Heels
-NorthCarolinaTarHeels.ncaaf | NCAAF - North Carolina Tar Heels
 NorthCarolinaTarHeels.ncaasb | NCAASB - North Carolina Tar Heels
 NorthCarolinaTarHeels.ncaaw | NCAAW - North Carolina Tar Heels
-NorthDakotaFightingHawks.ncaaf | NCAAF - North Dakota Fighting Hawks
-NorthDakotaStateBison.ncaaf | NCAAF - North Dakota State Bison
 NorthTexasMeanGreen.ncaab | NCAAB - North Texas Mean Green
 NorthTexasMeanGreen.ncaabb | NCAABB - North Texas Mean Green
-NorthTexasMeanGreen.ncaaf | NCAAF - North Texas Mean Green
 NorthTexasMeanGreen.ncaasb | NCAASB - North Texas Mean Green
-NorthernIllinoisHuskies.ncaaf | NCAAF - Northern Illinois Huskies
 NorthernIowaPanthers.ncaab | NCAAB - Northern Iowa Panthers
 NorthernIowaPanthers.ncaabb | NCAABB - Northern Iowa Panthers
-NorthernIowaPanthers.ncaaf | NCAAF - Northern Iowa Panthers
 NorthernIowaPanthers.ncaasb | NCAASB - Northern Iowa Panthers
-NorthernKentuckyNorse.ncaab | NCAAB - Northern Kentucky Norse
 NorthernKentuckyNorse.ncaabb | NCAABB - Northern Kentucky Norse
 NorthernKentuckyNorse.ncaasb | NCAASB - Northern Kentucky Norse
-NorthwesternWildcats.ncaab | NCAAB - Northwestern Wildcats
 NorthwesternWildcats.ncaabb | NCAABB - Northwestern Wildcats
-NorthwesternWildcats.ncaaf | NCAAF - Northwestern Wildcats
 NorthwesternWildcats.ncaasb | NCAASB - Northwestern Wildcats
 NorthwesternWildcats.ncaaw | NCAAW - Northwestern Wildcats
 Nosey.peacocktv | PEACOCKTV - Nosey
@@ -10333,7 +10054,6 @@ NostalgicHits.paramount+ | PARAMOUNT+ - Nostalgic Hits
 NoticiasTelemundoAHORA.us | US - Noticias Telemundo AHORA
 NotreDameFightingIrish.ncaab | NCAAB - Notre Dame Fighting Irish
 NotreDameFightingIrish.ncaabb | NCAABB - Notre Dame Fighting Irish
-NotreDameFightingIrish.ncaaf | NCAAF - Notre Dame Fighting Irish
 NotreDameFightingIrish.ncaasb | NCAASB - Notre Dame Fighting Irish
 NotreDameFightingIrish.ncaaw | NCAAW - Notre Dame Fighting Irish
 NuestraTeleInt.us | US - Nuestra Tele
@@ -10343,7 +10063,6 @@ OMNIEdmonton.ca | CA - OMNI Edmonton
 OMNIPrairies.ca | CA - OMNI Prairies
 ONE.il | IL - ONE
 ONE2.il | IL - ONE2
-ONEChampionshipTV.pluto | PLUTO - ONE Championship TV
 ONEChampionshipTV.us | US - ONE Championship TV
 ONEderland.sxm | SXM - ONEderland
 OUTtv.ca | CA - OUTTV
@@ -10359,32 +10078,25 @@ OctaneJustMusic.sxm | SXM - Octane Just Music
 OctaneTestDrive.sxm | SXM - Octane Test Drive
 OctaneTopHits.sxm | SXM - Octane Top Hits
 OctaneWorkout.sxm | SXM - Octane Workout
-OhioBobcats.ncaaf | NCAAF - Ohio Bobcats
 OhioStateBuckeyes.ncaab | NCAAB - Ohio State Buckeyes
 OhioStateBuckeyes.ncaabb | NCAABB - Ohio State Buckeyes
-OhioStateBuckeyes.ncaaf | NCAAF - Ohio State Buckeyes
 OhioStateBuckeyes.ncaasb | NCAASB - Ohio State Buckeyes
 OhioStateBuckeyes.ncaaw | NCAAW - Ohio State Buckeyes
 OklahomaCityThunder.nba | NBA - Oklahoma City Thunder
 OklahomaCityThunder.sxm | SXM - Oklahoma City Thunder
 OklahomaSooners.ncaab | NCAAB - Oklahoma Sooners
 OklahomaSooners.ncaabb | NCAABB - Oklahoma Sooners
-OklahomaSooners.ncaaf | NCAAF - Oklahoma Sooners
 OklahomaSooners.ncaasb | NCAASB - Oklahoma Sooners
 OklahomaSooners.ncaaw | NCAAW - Oklahoma Sooners
 OklahomaStateCowboys.ncaab | NCAAB - Oklahoma State Cowboys
 OklahomaStateCowboys.ncaabb | NCAABB - Oklahoma State Cowboys
-OklahomaStateCowboys.ncaaf | NCAAF - Oklahoma State Cowboys
 OklahomaStateCowboys.ncaasb | NCAASB - Oklahoma State Cowboys
 OklahomaStateCowgirls.ncaaw | NCAAW - Oklahoma State Cowgirls
-OldDominionMonarchs.ncaaf | NCAAF - Old Dominion Monarchs
 OldiesParty.sxm | SXM - Oldies Party
 OleMissRebels.ncaab | NCAAB - Ole Miss Rebels
 OleMissRebels.ncaabb | NCAABB - Ole Miss Rebels
-OleMissRebels.ncaaf | NCAAF - Ole Miss Rebels
 OleMissRebels.ncaasb | NCAASB - Ole Miss Rebels
 OleMissRebels.ncaaw | NCAAW - Ole Miss Rebels
-OlympicChannel.ca | CA - Olympic Channel
 Omni1-CFMT.ca | CA - OMNI 1
 Omni2-CJMT.ca | CA - OMNI 2
 OmniBC.ca | CA - OMNI BC
@@ -10405,14 +10117,11 @@ OptusSport5.prmtv | PRMTV - Optus Sport 5 PrimeTV
 OptusSport6.prmtv | PRMTV - Optus Sport 6 PrimeTV
 OptusSport7.prmtv | PRMTV - Optus Sport 7 PrimeTV
 OptusSport8.prmtv | PRMTV - Optus Sport 8 PrimeTV
-OregonDucks.ncaab | NCAAB - Oregon Ducks
 OregonDucks.ncaabb | NCAABB - Oregon Ducks
-OregonDucks.ncaaf | NCAAF - Oregon Ducks
 OregonDucks.ncaasb | NCAASB - Oregon Ducks
 OregonDucks.ncaaw | NCAAW - Oregon Ducks
 OregonStateBeavers.ncaab | NCAAB - Oregon State Beavers
 OregonStateBeavers.ncaabb | NCAABB - Oregon State Beavers
-OregonStateBeavers.ncaaf | NCAAF - Oregon State Beavers
 OregonStateBeavers.ncaasb | NCAASB - Oregon State Beavers
 OriginSports.us | US - Origin Sports
 OrlandoCity.mls | MLS - Orlando City
@@ -11471,7 +11180,6 @@ PacificTigers.ncaab | NCAAB - Pacific Tigers
 PacificTigers.ncaabb | NCAABB - Pacific Tigers
 PacificTigers.ncaasb | NCAASB - Pacific Tigers
 PandoraNow.sxm | SXM - Pandora Now
-PanicTV.us | US - Panic TV
 Paramount+Picks.pluto | PLUTO - Paramount+ Picks
 Paramount+withShowtime.us | US - Paramount+ with Showtime
 Paramount+withShowtimePacific.us | US - Paramount+ with Showtime West
@@ -11620,7 +11328,6 @@ PearlJamRadio.sxm | SXM - Pearl Jam Radio
 PennStateLadyLions.ncaaw | NCAAW - Penn State Lady Lions
 PennStateNittanyLions.ncaab | NCAAB - Penn State Nittany Lions
 PennStateNittanyLions.ncaabb | NCAABB - Penn State Nittany Lions
-PennStateNittanyLions.ncaaf | NCAAF - Penn State Nittany Lions
 PennStateNittanyLions.ncaasb | NCAASB - Penn State Nittany Lions
 PeopleAreAwesome.us | US - People are Awesome
 PeoriaRivermen.sphl | SPHL - Peoria Rivermen
@@ -11651,13 +11358,9 @@ PhoenixSuns.sxm | SXM - Phoenix Suns
 PianoInstrumentals.sxm | SXM - Piano Instrumentals
 Pickers&Pawn.pluto | PLUTO - Pickers & Pawn
 PickleTV.us | US - PickleTV
-Pickleball-1.us | US - Pickleball 1
-Pickleball-2.us | US - Pickleball 2
-Pickleball-3.us | US - Pickleball 3
 PickleballTV.us | US - PickleballTV
 PittsburghPanthers.ncaab | NCAAB - Pittsburgh Panthers
 PittsburghPanthers.ncaabb | NCAABB - Pittsburgh Panthers
-PittsburghPanthers.ncaaf | NCAAF - Pittsburgh Panthers
 PittsburghPanthers.ncaasb | NCAASB - Pittsburgh Panthers
 PittsburghPanthers.ncaaw | NCAAW - Pittsburgh Panthers
 PittsburghPenguins.nhl | NHL - Pittsburgh Penguins
@@ -11718,7 +11421,6 @@ PopAndDanceMix.sxm | SXM - Pop & Dance Mix
 PopHipHopCountry.sxm | SXM - Pop/Hip-Hop/Country
 PopRocks.sxm | SXM - PopRocks
 PopTop500.sxm | SXM - Pop Top 500
-Popstar!TV.us | US - Popstar! TV
 PortlandFire.wnba | WNBA - Portland Fire
 PortlandPilots.ncaab | NCAAB - Portland Pilots
 PortlandPilots.ncaabb | NCAABB - Portland Pilots
@@ -11730,7 +11432,6 @@ PortlandWinterhawks.whl | WHL - Portland Winterhawks
 Portlandia.us | US - Portlandia
 Positiv.us | US - Positiv
 PositivTVKZJLDT5.us | US - PositivTV KZJL-DT5 HOUSTON TX
-PrairieViewAandMPanthers.ncaaf | NCAAF - Prairie View A&amp;M Panthers
 Premier1.us | US - Premier 1
 Premier2.us | US - Premier 2
 Premier3.us | US - Premier 3
@@ -11786,7 +11487,6 @@ PrimeWTTWDT2.us | US - Prime WTTW-DT2 Chicago IL
 PrinceAlbertRaiders.whl | WHL - Prince Albert Raiders
 PrinceGeorgeCougars.whl | WHL - Prince George Cougars
 Prise2.ca | CA - PRISE 2
-ProWestlingTV.us | US - Pro Westling TV
 ProgRockRadio.sxm | SXM - Prog Rock Radio
 ProjectRunway.pluto | PLUTO - Project Runway
 PromRadio.sxm | SXM - Prom Radio
@@ -11801,7 +11501,6 @@ Punjabi5.ca | CA - Punjabi 5
 PunjabiPlus.ca | CA - Punjabi Plus
 PurdueBoilermakers.ncaab | NCAAB - Purdue Boilermakers
 PurdueBoilermakers.ncaabb | NCAABB - Purdue Boilermakers
-PurdueBoilermakers.ncaaf | NCAAF - Purdue Boilermakers
 PurdueBoilermakers.ncaasb | NCAASB - Purdue Boilermakers
 PurdueBoilermakers.ncaaw | NCAAW - Purdue Boilermakers
 PurdueFortWayneMastodons.ncaab | NCAAB - Purdue Fort Wayne Mastodons
@@ -11816,7 +11515,6 @@ QVC.us | US - QVC
 QVC2.pluto | PLUTO - QVC2
 QVC2.us | US - QVC 2
 QVC3.us | US - QVC3
-QVCNow.us | US - QVC Now
 QelloConcerts.pluto | PLUTO - Qello Concerts
 QelloConcertsbyStingray.us | US - Qello Concerts by Stingray
 QuebecRemparts.qmjhl | QMJHL - Québec Remparts
@@ -11826,7 +11524,6 @@ QueensofRAndB.sxm | SXM - Queens of R&B
 Quest.us | US - Quest TV
 QuestWFAADT4.us | US - Quest WFAA-DT4 Dallas FORT WORTH TX
 QuincyDoggyPaddlers.ProspectLeague | PROSPECTLEAGUE - Quincy Doggy Paddlers
-QuoVadis.ca | CA - Quo Vadis
 RACE01.art | ART - RACE 01
 RACE01.v | V - RACE 01
 RACE02.art | ART - RACE 02
@@ -11895,8 +11592,6 @@ RENTV.il | IL - REN TV
 REVTV.ca | CA - Rev TV
 RFDTV.us | US - RFD TV
 RNNWRNN.us | US - RNN WRNN NYC NY
-ROTANA.il | IL - ROTANA
-ROTANACINEMA.il | IL - ROTANA CINEMA
 RTL.il | IL - RTL
 RTM.il | IL - RTM
 RTNews.us | US - RT News
@@ -11931,7 +11626,6 @@ RecipeTV.us | US - Recipe.TV
 RecordStore.sxm | SXM - Record Store
 RedDeerRebels.whl | WHL - Red Deer Rebels
 RedWhiteAndBooze.sxm | SXM - Red White & Booze
-RedbullTV.us | US - Redbull TV
 ReelzChannel.us | US - Reelz Channel
 ReggaeTop100.sxm | SXM - Reggae Top 100
 ReggaeVibes.sxm | SXM - Reggae Vibes
@@ -11951,9 +11645,7 @@ RewindKHONDT4.us | US - Rewind KHON-DT4 Honolulu HI
 RewindTV.us | US - Rewind TV
 RiceOwls.ncaab | NCAAB - Rice Owls
 RiceOwls.ncaabb | NCAABB - Rice Owls
-RiceOwls.ncaaf | NCAAF - Rice Owls
 RiceOwls.ncaasb | NCAASB - Rice Owls
-RichmondSpiders.ncaaf | NCAAF - Richmond Spiders
 Ridiculousness.pluto | PLUTO - Ridiculousness
 RiffTrax.pluto | PLUTO - RiffTrax
 RigTV.us | US - Rig TV
@@ -11965,9 +11657,7 @@ RoarPacific.us | US - Roar West
 RoarWUTB.us | US - Roar WUTB Baltimore MD
 RobertMorrisColonials.ncaab | NCAAB - Robert Morris Colonials
 RobertMorrisColonials.ncaabb | NCAABB - Robert Morris Colonials
-RobertMorrisColonials.ncaaf | NCAAF - Robert Morris Colonials
 RobertMorrisColonials.ncaasb | NCAASB - Robert Morris Colonials
-RobotWarsbyMECH+.pluto | PLUTO - Robot Wars by MECH+
 RochesterAmericans.ahl | AHL - Rochester Americans
 RockBar.sxm | SXM - RockBar
 RockTheBellsRadio.sxm | SXM - Rock The Bells Radio
@@ -11995,7 +11685,6 @@ RussianMusicBox.il | IL - Russian Music Box
 RusticRetreats.pluto | PLUTO - Rustic Retreats
 RutgersScarletKnights.ncaab | NCAAB - Rutgers Scarlet Knights
 RutgersScarletKnights.ncaabb | NCAABB - Rutgers Scarlet Knights
-RutgersScarletKnights.ncaaf | NCAAF - Rutgers Scarlet Knights
 RutgersScarletKnights.ncaasb | NCAASB - Rutgers Scarlet Knights
 RutgersScarletKnights.ncaaw | NCAAW - Rutgers Scarlet Knights
 RyanAndFriends.us | US - RYAN AND FRIENDS
@@ -12014,7 +11703,6 @@ SKYNEWS.il | IL - SKY NEWS
 SLAMRadio.sxm | SXM - SLAM Radio
 SMUMustangs.ncaab | NCAAB - SMU Mustangs
 SMUMustangs.ncaabb | NCAABB - SMU Mustangs
-SMUMustangs.ncaaf | NCAAF - SMU Mustangs
 SMUMustangs.ncaasb | NCAASB - SMU Mustangs
 SMUMustangs.ncaaw | NCAAW - SMU Mustangs
 SN+1.ca | CA - SN+ 1
@@ -12067,12 +11755,10 @@ SaginawSpirit.ohl | OHL - Saginaw Spirit
 SaharaSamayRashtriya.us | US - Sahara Samay Rashtriya
 SaigonBroadcastingNetwork.us | US - SBTN
 SailorMoon.pluto | PLUTO - Sailor Moon
-SaintFrancisRedFlash.ncaaf | NCAAF - Saint Francis Red Flash
 SaintJohnSeaDogs.qmjhl | QMJHL - Saint John Sea Dogs
 SaladeEmergencias:HistoriasInéditas.pluto | PLUTO - Sala de Emergencias: Historias Inéditas
 SalemNewsChannel.pluto | PLUTO - Salem News Channel
 SalsaParty.sxm | SXM - Salsa Party
-SamHoustonBearkats.ncaaf | NCAAF - Sam Houston Bearkats
 SamuelGoldwynChannel.us | US - Samuel Goldwyn Channel
 SamuelGoldwynClassics.us | US - Samuel Goldwyn Classics
 SanAntonioSpurs.nba | NBA - San Antonio Spurs
@@ -12081,7 +11767,6 @@ SanDiegoFC.mls | MLS - San Diego FC
 SanDiegoGulls.ahl | AHL - San Diego Gulls
 SanDiegoPadres.mlb | MLB - San Diego Padres
 SanDiegoPadres.sxm | SXM - San Diego Padres
-SanDiegoStateAztecs.ncaaf | NCAAF - San Diego State Aztecs
 SanDiegoToreros.ncaab | NCAAB - San Diego Toreros
 SanDiegoToreros.ncaabb | NCAABB - San Diego Toreros
 SanDiegoToreros.ncaasb | NCAASB - San Diego Toreros
@@ -12096,7 +11781,6 @@ SanJoseBarracuda.ahl | AHL - San Jose Barracuda
 SanJoseEarthquakes.mls | MLS - San Jose Earthquakes
 SanJoseSharks.nhl | NHL - San Jose Sharks
 SanJoseSharks.sxm | SXM - San Jose Sharks
-SanJoséStateSpartans.ncaaf | NCAAF - San José State Spartans
 SantaClaraBroncos.ncaab | NCAAB - Santa Clara Broncos
 SantaClaraBroncos.ncaabb | NCAABB - Santa Clara Broncos
 SantaClaraBroncos.ncaasb | NCAASB - Santa Clara Broncos
@@ -12140,7 +11824,6 @@ SherbrookePhœnix.qmjhl | QMJHL - Sherbrooke Phœnix
 ShopLC.pluto | PLUTO - Shop LC
 ShopLC.us | US - ShopLC
 ShortsTV.us | US - SHORTS TV
-ShoutCult.us | US - Shout Cult
 ShoutMovies.us | US - Shout! Movies
 ShoutTV.us | US - Shout! TV
 Showcase.ca | CA - SHOWCASE
@@ -12266,34 +11949,23 @@ SoYummy.us | US - So Yummy!
 SoccerStadium.sxm | SXM - Soccer Stadium
 SomosNovelas.us | US - Somos Novelas
 SonyAath.ca | CA - Sony Aath
-SonyCanalEscapePerfecto.pluto | PLUTO - Sony Canal Escape Perfecto
 SonyMovieChannel.us | US - SONY MOVIE CHANNEL
 SooGreyhounds.ohl | OHL - Soo Greyhounds
 Soothe.sxm | SXM - Soothe
 SoundCloudRadio.sxm | SXM - SoundCloud Radio
 SoundsofIbiza.sxm | SXM - Sounds of Ibiza
-SouthAlabamaJaguars.ncaaf | NCAAF - South Alabama Jaguars
 SouthCarolinaGamecocks.ncaab | NCAAB - South Carolina Gamecocks
 SouthCarolinaGamecocks.ncaabb | NCAABB - South Carolina Gamecocks
-SouthCarolinaGamecocks.ncaaf | NCAAF - South Carolina Gamecocks
 SouthCarolinaGamecocks.ncaasb | NCAASB - South Carolina Gamecocks
 SouthCarolinaGamecocks.ncaaw | NCAAW - South Carolina Gamecocks
 SouthCarolinaUpstateSpartans.ncaaw | NCAAW - South Carolina Upstate Spartans
-SouthDakotaCoyotes.ncaaf | NCAAF - South Dakota Coyotes
-SouthDakotaStateJackrabbits.ncaaf | NCAAF - South Dakota State Jackrabbits
 SouthFloridaBulls.ncaab | NCAAB - South Florida Bulls
 SouthFloridaBulls.ncaabb | NCAABB - South Florida Bulls
-SouthFloridaBulls.ncaaf | NCAAF - South Florida Bulls
 SouthFloridaBulls.ncaasb | NCAASB - South Florida Bulls
-SoutheastMissouriStateRedhawks.ncaaf | NCAAF - Southeast Missouri State Redhawks
 SoutheasternChannel.us | US - Southeastern Channel
 SouthernIllinoisSalukis.ncaab | NCAAB - Southern Illinois Salukis
 SouthernIllinoisSalukis.ncaabb | NCAABB - Southern Illinois Salukis
-SouthernIllinoisSalukis.ncaaf | NCAAF - Southern Illinois Salukis
 SouthernIllinoisSalukis.ncaasb | NCAASB - Southern Illinois Salukis
-SouthernJaguars.ncaaf | NCAAF - Southern Jaguars
-SouthernMissGoldenEagles.ncaaf | NCAAF - Southern Miss Golden Eagles
-SouthernUtahThunderbirds.ncaaf | NCAAF - Southern Utah Thunderbirds
 Spa.sxm | SXM - Spa
 SpaInstrumental.sxm | SXM - Spa Instrumental
 SpaceCityHomeNetwork.us | US - Space City Home Network
@@ -12346,7 +12018,6 @@ SportsNetWorld1.ca | CA - SportsNet World Plus 1
 SportsNetWorld2.ca | CA - SportsNet World Plus 2
 SportsNetWorld3.ca | CA - SportsNet World Plus 3
 SportsNetWorld4.ca | CA - SportsNet World Plus 4
-SportsNewsHighlights.us | US - Sports News Highlights
 SportsmanChannel.ca | CA - SPORTSMAN CANADA
 SportsmanChannel.us | US - SPORTSMAN CHANNEL
 Sportsnet360.ca | CA - SPORTSNET 360
@@ -12395,12 +12066,10 @@ Stan8.prmtv | PRMTV - Stan 8 PrimeTV
 StanSport.bossdummy | BOSSDUMMY - Stan Sport
 StanfordCardinal.ncaab | NCAAB - Stanford Cardinal
 StanfordCardinal.ncaabb | NCAABB - Stanford Cardinal
-StanfordCardinal.ncaaf | NCAAF - Stanford Cardinal
 StanfordCardinal.ncaasb | NCAASB - Stanford Cardinal
 StanfordCardinal.ncaaw | NCAAW - Stanford Cardinal
 StarBharat.us | US - Star Bharat
 StarGold.us | US - Star Gold
-StarGoldRomance.us | US - Star Gold Romance
 StarPlus.us | US - Star Plus
 StarTrek.paramount+ | PARAMOUNT+ - Star Trek
 StarTrek.pluto | PLUTO - Star Trek
@@ -12503,7 +12172,6 @@ StingrayHitList.ca | CA - Stingray Hit List
 StingrayHitList.us | US - Stingray Hit List
 StingrayHits.ca | CA - Stingray Hits
 StingrayHolidayHits.us | US - Stingray Holiday Hits
-StingrayHolidayscapes.ca | CA - Stingray Holidayscapes
 StingrayHotCountry.ca | CA - Stingray Hot Country
 StingrayHotCountry.us | US - Stingray Hot Country
 StingrayJammin.ca | CA - Stingray Jammin
@@ -12578,10 +12246,8 @@ StingrayTotalHitsRussia.us | US - Stingray Total Hits Russia
 StingrayTrance.us | US - Stingray Trance
 StingrayVibe.ca | CA - Stingray Vibe
 StingrayY2K.us | US - Stingray Y2K
-StonehillSkyhawks.ncaaf | NCAAF - Stonehill Skyhawks
 StorageWarsbyA&E.pluto | PLUTO - Storage Wars by A&E
 StoriesByAMC_Prime.us | US - Stories by AMC (Prime)
-StoriesbyAMC.pluto | PLUTO - Stories by AMC
 StoriesbyAMC.us | US - Stories by AMC
 StoryTelevision.us | US - Story Television
 StrawberryShortcakeandFriends.pluto | PLUTO - Strawberry Shortcake and Friends
@@ -12593,7 +12259,6 @@ SummerSleep.sxm | SXM - Summer Sleep
 SuncoastNetworkNews.us | US - Suncoast Network News
 SundanceTV.us | US - SUNDANCETV
 SundanceTVPacific.us | US - SundanceTV West
-SuperBowl_Game.us | US - SuperBowl Game
 SuperChannelFuse.ca | CA - Super Channel Fuse
 SuperChannelHeartandHome.ca | CA - SUPER CHANNEL HEART & HOME
 SuperChannelQuest.ca | CA - Super Channel Quest
@@ -12619,7 +12284,6 @@ SweetEscapes.us | US - Sweet Escapes
 SwerveCombat.us | US - Swerve Combat
 SwerveWomen’sSports.pluto | PLUTO - Swerve Women’s Sports
 SwiftCurrentBroncos.whl | WHL - Swift Current Broncos
-SwordAndShield.us | US - Sword & Shield
 Syfy.us | US - Syfy
 SyfyPacific.us | US - SYFY WEST
 SymphonyHall.sxm | SXM - Symphony Hall
@@ -12627,7 +12291,6 @@ SymphonyHallJustMusic.sxm | SXM - Symphony Hall Just Music
 SyracuseCrunch.ahl | AHL - Syracuse Crunch
 SyracuseOrange.ncaab | NCAAB - Syracuse Orange
 SyracuseOrange.ncaabb | NCAABB - Syracuse Orange
-SyracuseOrange.ncaaf | NCAAF - Syracuse Orange
 SyracuseOrange.ncaasb | NCAASB - Syracuse Orange
 SyracuseOrange.ncaaw | NCAAW - Syracuse Orange
 T+E.ca | CA - T+E
@@ -12641,7 +12304,6 @@ TCM.us | US - TCM
 TCMPacific.us | US - TCM West
 TCUHornedFrogs.ncaab | NCAAB - TCU Horned Frogs
 TCUHornedFrogs.ncaabb | NCAABB - TCU Horned Frogs
-TCUHornedFrogs.ncaaf | NCAAF - TCU Horned Frogs
 TCUHornedFrogs.ncaasb | NCAASB - TCU Horned Frogs
 TCUHornedFrogs.ncaaw | NCAAW - TCU Horned Frogs
 TDAmeritrade.us | US - TD Ameritrade
@@ -12717,7 +12379,6 @@ TUDNxtra6.us | US - TUDNxtra 6
 TUDNxtra7.us | US - TUDNxtra 7
 TUDNxtra8.us | US - TUDNxtra 8
 TUDNxtra9.us | US - TUDNxtra 9
-TV1000RussianKino.il | IL - TV1000 Russian Kino
 TV20KOFY.us | US - TV20 KOFY San Francisco CA
 TV20WMYD.us | US - TV20 WMYD Detroit MI
 TV2noEvent1.p13 | P13 - TV2no Event 1
@@ -12782,7 +12443,6 @@ TVOneGlobal.us | US - TVOne Global
 TVOntario-CICA.ca | CA - TVO
 TVQuisqueya.us | US - TV Quisqueya
 TVRepublika.us | US - TV Republika
-TVRinternational.il | IL - TVR international
 TViet.us | US - TViet
 TYCSports.us | US - TyC Sports
 TYT.us | US - TYT
@@ -12795,7 +12455,6 @@ TampaBayLightning.nhl | NHL - Tampa Bay Lightning
 TampaBayLightning.sxm | SXM - Tampa Bay Lightning
 TampaBayRays.mlb | MLB - Tampa Bay Rays
 TampaBayRays.sxm | SXM - Tampa Bay Rays
-TarletonStateTexans.ncaaf | NCAAF - Tarleton State Texans
 Tastemade.us | US - Tastemade
 TastemadeHome.us | US - Tastemade Home
 TastemadeSmokehouse.pluto | PLUTO - Tastemade Smokehouse
@@ -12818,7 +12477,6 @@ Telecafe.il | IL - Telecafe
 TelemicroInternacional.us | US - Telemicro Internacional
 Telemundo.pr | PR - Telemundo PR
 Telemundo.us | US - Telemundo East
-TelemundoAlDia.peacocktv | PEACOCKTV - Telemundo Al Dia
 TelemundoKAJA.us | US - Telemundo KAJA Corpus Christi TX
 TelemundoKASA.us | US - Telemundo KASA Santa Fe NM
 TelemundoKBLR.us | US - Telemundo KBLR PARADISE LAS VEGAS NV
@@ -12891,31 +12549,15 @@ TelusNHLCenterIce8.ca | CA - Telus NHL Center Ice 8
 TelusNHLCenterIce9.ca | CA - Telus NHL Center Ice 9
 TempleOwls.ncaab | NCAAB - Temple Owls
 TempleOwls.ncaabb | NCAABB - Temple Owls
-TempleOwls.ncaaf | NCAAF - Temple Owls
 TempleOwls.ncaasb | NCAASB - Temple Owls
 TennesseeLadyVolunteers.ncaaw | NCAAW - Tennessee Lady Volunteers
-TennesseeStateTigers.ncaaf | NCAAF - Tennessee State Tigers
-TennesseeTechGoldenEagles.ncaaf | NCAAF - Tennessee Tech Golden Eagles
 TennesseeTitans.nfl | NFL - Tennessee Titans
 TennesseeTitans.sxm | SXM - Tennessee Titans
-TennesseeVolunteers.ncaab | NCAAB - Tennessee Volunteers
 TennesseeVolunteers.ncaabb | NCAABB - Tennessee Volunteers
-TennesseeVolunteers.ncaaf | NCAAF - Tennessee Volunteers
 TennesseeVolunteers.ncaasb | NCAASB - Tennessee Volunteers
 TennisChannel.us | US - TENNIS CHANNEL
 TennisChannel2.pluto | PLUTO - TennisChannel 2
 TennisChannel2.us | US - Tennis Channel 2
-TennisChannelPlus1.us | US - Tennis Channel Plus 1
-TennisChannelPlus10.us | US - Tennis Channel Plus 10
-TennisChannelPlus11.us | US - Tennis Channel Plus 11
-TennisChannelPlus2.us | US - Tennis Channel Plus 2
-TennisChannelPlus3.us | US - Tennis Channel Plus 3
-TennisChannelPlus4.us | US - Tennis Channel Plus 4
-TennisChannelPlus5.us | US - Tennis Channel Plus 5
-TennisChannelPlus6.us | US - Tennis Channel Plus 6
-TennisChannelPlus7.us | US - Tennis Channel Plus 7
-TennisChannelPlus8.us | US - Tennis Channel Plus 8
-TennisChannelPlus9.us | US - Tennis Channel Plus 9
 TennisTV247.us | US - Tennis TV 24/7
 TerreHauteRex.ProspectLeague | PROSPECTLEAGUE - Terre Haute Rex
 TexasA&MAggies.ncaab | NCAAB - Texas A&M Aggies
@@ -12923,22 +12565,17 @@ TexasA&MAggies.ncaaw | NCAAW - Texas A&M Aggies
 TexasA&amp;MAggies.ncaab | NCAAB - Texas A&amp;M Aggies
 TexasAAndMAggies.ncaasb | NCAASB - Texas A&M Aggies
 TexasAandMAggies.ncaabb | NCAABB - Texas A&amp;M Aggies
-TexasAandMAggies.ncaaf | NCAAF - Texas A&amp;M Aggies
 TexasAandMAggies.ncaasb | NCAASB - Texas A&amp;M Aggies
 TexasLonghorns.ncaab | NCAAB - Texas Longhorns
 TexasLonghorns.ncaabb | NCAABB - Texas Longhorns
-TexasLonghorns.ncaaf | NCAAF - Texas Longhorns
 TexasLonghorns.ncaasb | NCAASB - Texas Longhorns
 TexasLonghorns.ncaaw | NCAAW - Texas Longhorns
 TexasRangers.mlb | MLB - Texas Rangers
 TexasRangers.sxm | SXM - Texas Rangers
-TexasSouthernTigers.ncaaf | NCAAF - Texas Southern Tigers
 TexasStars.ahl | AHL - Texas Stars
-TexasStateBobcats.ncaaf | NCAAF - Texas State Bobcats
 TexasTechLadyRaiders.ncaaw | NCAAW - Texas Tech Lady Raiders
 TexasTechRedRaiders.ncaab | NCAAB - Texas Tech Red Raiders
 TexasTechRedRaiders.ncaabb | NCAABB - Texas Tech Red Raiders
-TexasTechRedRaiders.ncaaf | NCAAF - Texas Tech Red Raiders
 TexasTechRedRaiders.ncaasb | NCAASB - Texas Tech Red Raiders
 The10sSpot.sxm | SXM - The 10s Spot
 The365.us | US - The 365
@@ -12968,7 +12605,6 @@ TheCowboyChannel.us | US - COWBOY CHANNEL
 TheDesignNetwork.us | US - The Design Network
 TheEdSullivanShow.us | US - The Ed Sullivan Show
 TheElevator.sxm | SXM - The Elevator
-TheEmerilLagasseChannel.pluto | PLUTO - The Emeril Lagasse Channel
 TheEmoProject.sxm | SXM - The Emo Project
 TheFamilyChannel.us | US - The Family Channel
 TheFightNetwork.ca | CA - Fight Network
@@ -13024,7 +12660,6 @@ TheSleepChannel.sxm | SXM - The Sleep Channel
 TheSpectrum.sxm | SXM - The Spectrum
 TheSpotArizona58KWBA.us | US - The Spot – Arizona 58 KWBA Tucson AZ
 TheStandUpChannel.us | US - The Stand-Up Channel
-TheT.us | US - The T
 TheThreeStooges+.us | US - The Three Stooges+
 TheTragicallyHipRadio.sxm | SXM - The Tragically Hip Radio
 TheTravelChannelPacific.us | US - TRAVEL WEST
@@ -13055,7 +12690,6 @@ TimesNow.ca | CA - Times Now
 TinyHouseNation.pluto | PLUTO - Tiny House Nation
 TinyHouseNation.us | US - Tiny House Nation
 TodaysShoppingChoice.ca | CA - Todays Shopping Choice
-ToledoRockets.ncaaf | NCAAF - Toledo Rockets
 ToledoWalleye.echl | ECHL - Toledo Walleye
 TomPettyRadio.sxm | SXM - Tom Petty Radio
 TonyRobbinsNetwork.pluto | PLUTO - Tony Robbins Network
@@ -13081,7 +12715,6 @@ ToughJobs.pluto | PLUTO - Tough Jobs
 TowsonTigers.ncaab | NCAAB - Towson Tigers
 TrailerParkBoysTheSwearNetShow.us | US - Trailer Park Boys: The SwearNet Show
 Tranquil.sxm | SXM - Tranquil
-TransformersTV.pluto | PLUTO - Transformers TV
 Travel+Adventure.us | US - Travel + Adventure
 TravelChannel.us | US - Travel Channel
 TravelXP.ca | CA - TravelXP
@@ -13089,11 +12722,9 @@ Travelxp4K.ca | CA - Travelxp 4K
 Treehouse.ca | CA - TREEHOUSE
 Tri-CityAmericans.whl | WHL - Tri-City Americans
 TribecaChannel.us | US - Tribeca Channel
-TritonPoker.pluto | PLUTO - Triton Poker
 TritonPoker.us | US - Triton Poker
 Triumph.sxm | SXM - Triumph
 Tropix.sxm | SXM - Tropix
-TroyTrojans.ncaaf | NCAAF - Troy Trojans
 TroyTrojans.ncabb | NCABB - Troy Trojans
 TrueCRMZ.us | US - True CRMZ
 TrueCrimeNetKHOUDT3.us | US - TrueCrimeNet True Crime Network KHOU-DT3 HOUSTON TX
@@ -13106,11 +12737,9 @@ TrueRealWPXJDT6.us | US - TrueReal WPXJ-DT6 Buffalo NY
 TucsonRoadrunners.ahl | AHL - Tucson Roadrunners
 TulaneGreenWave.ncaab | NCAAB - Tulane Green Wave
 TulaneGreenWave.ncaabb | NCAABB - Tulane Green Wave
-TulaneGreenWave.ncaaf | NCAAF - Tulane Green Wave
 TulaneGreenWave.ncaasb | NCAASB - Tulane Green Wave
 TulsaGoldenHurricane.ncaab | NCAAB - Tulsa Golden Hurricane
 TulsaGoldenHurricane.ncaabb | NCAABB - Tulsa Golden Hurricane
-TulsaGoldenHurricane.ncaaf | NCAAF - Tulsa Golden Hurricane
 TulsaGoldenHurricane.ncaasb | NCAASB - Tulsa Golden Hurricane
 TurboDeepCuts.sxm | SXM - Turbo Deep Cuts
 TurboParty.sxm | SXM - Turbo Party
@@ -13119,21 +12748,17 @@ TurboWorkout.sxm | SXM - Turbo Workout
 TyCSportsInt.us | US - TyC Sports International
 UABBlazers.ncaab | NCAAB - UAB Blazers
 UABBlazers.ncaabb | NCAABB - UAB Blazers
-UABBlazers.ncaaf | NCAAF - UAB Blazers
 UABBlazers.ncaasb | NCAASB - UAB Blazers
 UCFKnights.ncaab | NCAAB - UCF Knights
 UCFKnights.ncaabb | NCAABB - UCF Knights
-UCFKnights.ncaaf | NCAAF - UCF Knights
 UCFKnights.ncaasb | NCAASB - UCF Knights
 UCFKnights.ncaaw | NCAAW - UCF Knights
 UCLABruins.ncaab | NCAAB - UCLA Bruins
 UCLABruins.ncaabb | NCAABB - UCLA Bruins
-UCLABruins.ncaaf | NCAAF - UCLA Bruins
 UCLABruins.ncaasb | NCAASB - UCLA Bruins
 UCLABruins.ncaaw | NCAAW - UCLA Bruins
 UConnHuskies.ncaab | NCAAB - UConn Huskies
 UConnHuskies.ncaabb | NCAABB - UConn Huskies
-UConnHuskies.ncaaf | NCAAF - UConn Huskies
 UConnHuskies.ncaasb | NCAASB - UConn Huskies
 UEFAChampionsLeague.paramount+ | PARAMOUNT+ - UEFA Champions League
 UEFAChampionsLeague.pluto | PLUTO - UEFA Champions League
@@ -13158,7 +12783,6 @@ UFC08.art | ART - UFC 08
 UFC08.us | US - UFC 08
 UFC09.art | ART - UFC 09
 UFC09.us | US - UFC 09
-UFC1.UFC | UFC - UFC 01 HD
 UFC10.art | ART - UFC 10
 UFC10.us | US - UFC 10
 UFC11.art | ART - UFC 11
@@ -13166,11 +12790,7 @@ UFC12.art | ART - UFC 12
 UFC13.art | ART - UFC 13
 UFC14.art | ART - UFC 14
 UFC15.art | ART - UFC 15
-UFC2.UFC | UFC - UFC 02 HD
 UFC24_7.us | US - UFC 24/7
-UFC3.UFC | UFC - UFC 03 HD
-UFC4.UFC | UFC - UFC 04 HD
-UFC5.UFC | UFC - UFC 05 HD
 UICFlames.ncaab | NCAAB - UIC Flames
 UICFlames.ncaabb | NCAABB - UIC Flames
 UICFlames.ncaasb | NCAASB - UIC Flames
@@ -13246,29 +12866,22 @@ UK_Dazn066.v | V - (UK) Dazn 066
 UK_Dazn067.v | V - (UK) Dazn 067
 UK_Dazn068.v | V - (UK) Dazn 068
 UK_Dazn069.v | V - (UK) Dazn 069
-ULMonroeWarhawks.ncaaf | NCAAF - UL Monroe Warhawks
 UNCAshevilleBulldogs.ncaaw | NCAAW - UNC Asheville Bulldogs
 UNIMASKNIC.us | US - UNIMAS KNIC SAN ANTONIO BLANCO TX
 UNIMASWRCF.us | US - UNIMAS WRCF Orlando FL
 UNIVERSO.us | US - Universo
-UNLVRebels.ncaaf | NCAAF - UNLV Rebels
 UP.us | US - UPTV
 USA4K.us | US - USA 4K
 USANetwork.ca | CA - USA Network
 USANetwork.us | US - USA Network
 USANetworkPacific.us | US - USA NETWORK WEST
 USATODAYNews.us | US - USA TODAY News
-USATODAYSportsWire.us | US - USA TODAY SportsWire
 USCTrojans.ncaab | NCAAB - USC Trojans
 USCTrojans.ncaabb | NCAABB - USC Trojans
-USCTrojans.ncaaf | NCAAF - USC Trojans
 USCTrojans.ncaasb | NCAASB - USC Trojans
 USCTrojans.ncaaw | NCAAW - USC Trojans
-UTEPMiners.ncaaf | NCAAF - UTEP Miners
-UTMartinSkyhawks.ncaaf | NCAAF - UT Martin Skyhawks
 UTSARoadrunners.ncaab | NCAAB - UTSA Roadrunners
 UTSARoadrunners.ncaabb | NCAABB - UTSA Roadrunners
-UTSARoadrunners.ncaaf | NCAAF - UTSA Roadrunners
 UTSARoadrunners.ncaasb | NCAASB - UTSA Roadrunners
 UltimateBuilds.pluto | PLUTO - Ultimate Builds
 UltraBanda.us | US - Ultra Banda
@@ -13367,11 +12980,8 @@ UtahJazz.nba | NBA - Utah Jazz
 UtahJazz.sxm | SXM - Utah Jazz
 UtahMammoth.nhl | NHL - Utah Mammoth
 UtahMammoth.sxm | SXM - Utah Mammoth
-UtahStateAggies.ncaaf | NCAAF - Utah State Aggies
-UtahTechTrailblazers.ncaaf | NCAAF - Utah Tech Trailblazers
 UtahUtes.ncaab | NCAAB - Utah Utes
 UtahUtes.ncaabb | NCAABB - Utah Utes
-UtahUtes.ncaaf | NCAAF - Utah Utes
 UtahUtes.ncaasb | NCAASB - Utah Utes
 UtahUtes.ncaaw | NCAAW - Utah Utes
 UticaComets.ahl | AHL - Utica Comets
@@ -13395,7 +13005,6 @@ VancouverGiants.whl | WHL - Vancouver Giants
 VancouverWhitecapsFC.mls | MLS - Vancouver Whitecaps FC
 VanderbiltCommodores.ncaab | NCAAB - Vanderbilt Commodores
 VanderbiltCommodores.ncaabb | NCAABB - Vanderbilt Commodores
-VanderbiltCommodores.ncaaf | NCAAF - Vanderbilt Commodores
 VanderbiltCommodores.ncaasb | NCAASB - Vanderbilt Commodores
 VanderbiltCommodores.ncaaw | NCAAW - Vanderbilt Commodores
 Vegas34KMCC.us | US - Vegas34 KMCC Las Vegas NV
@@ -13476,12 +13085,10 @@ VintageTShirt.sxm | SXM - Vintage T-Shirt
 ViralHits.sxm | SXM - Viral Hits
 VirginiaCavaliers.ncaab | NCAAB - Virginia Cavaliers
 VirginiaCavaliers.ncaabb | NCAABB - Virginia Cavaliers
-VirginiaCavaliers.ncaaf | NCAAF - Virginia Cavaliers
 VirginiaCavaliers.ncaasb | NCAASB - Virginia Cavaliers
 VirginiaCavaliers.ncaaw | NCAAW - Virginia Cavaliers
 VirginiaTechHokies.ncaab | NCAAB - Virginia Tech Hokies
 VirginiaTechHokies.ncaabb | NCAABB - Virginia Tech Hokies
-VirginiaTechHokies.ncaaf | NCAAF - Virginia Tech Hokies
 VirginiaTechHokies.ncaasb | NCAASB - Virginia Tech Hokies
 VirginiaTechHokies.ncaaw | NCAAW - Virginia Tech Hokies
 VisionTV.ca | CA - VISION TV
@@ -13509,7 +13116,6 @@ VixPremiumDeportes7.us | US - Vix Premium Deportes 7
 VixPremiumDeportes8.us | US - Vix Premium Deportes 8
 VixPremiumDeportes9.us | US - Vix Premium Deportes 9
 VmeKids.us | US - Vme Kids
-VoiceOfAmerica.us | US - Voice Of America
 Vremya.il | IL - Vremya
 WAPA+.us | US - WAPA+
 WAPA.pr | PR - WAPA
@@ -13581,10 +13187,8 @@ WSOCCharlotte.pluto | PLUTO - WSOC Charlotte
 WWENXT.us | US - WWE NXT
 WWERaw.us | US - WWE Raw
 WWESmackdown.us | US - WWE Smackdown
-WagnerSeahawks.ncaaf | NCAAF - Wagner Seahawks
 WakeForestDemonDeacons.ncaab | NCAAB - Wake Forest Demon Deacons
 WakeForestDemonDeacons.ncaabb | NCAABB - Wake Forest Demon Deacons
-WakeForestDemonDeacons.ncaaf | NCAAF - Wake Forest Demon Deacons
 WakeForestDemonDeacons.ncaasb | NCAASB - Wake Forest Demon Deacons
 WakeForestDemonDeacons.ncaaw | NCAAW - Wake Forest Demon Deacons
 Walking.sxm | SXM - Walking
@@ -13597,15 +13201,12 @@ WashingtonCommanders.nfl | NFL - Washington Commanders
 WashingtonCommanders.sxm | SXM - Washington Commanders
 WashingtonHuskies.ncaab | NCAAB - Washington Huskies
 WashingtonHuskies.ncaabb | NCAABB - Washington Huskies
-WashingtonHuskies.ncaaf | NCAAF - Washington Huskies
 WashingtonHuskies.ncaasb | NCAASB - Washington Huskies
 WashingtonHuskies.ncaaw | NCAAW - Washington Huskies
 WashingtonMystics.wnba | WNBA - Washington Mystics
 WashingtonNationals.mlb | MLB - Washington Nationals
 WashingtonNationals.sxm | SXM - Washington Nationals
-WashingtonStateCougars.ncaab | NCAAB - Washington State Cougars
 WashingtonStateCougars.ncaabb | NCAABB - Washington State Cougars
-WashingtonStateCougars.ncaaf | NCAAF - Washington State Cougars
 WashingtonStateCougars.ncaasb | NCAASB - Washington State Cougars
 WashingtonWizards.nba | NBA - Washington Wizards
 WashingtonWizards.sxm | SXM - Washington Wizards
@@ -13617,7 +13218,6 @@ WaypointTV.us | US - Waypoint TV
 WeTV.us | US - WE TV
 WeTVPacific.us | US - We TV West
 WeatherChannelenEspanol.us | US - Weather Channel en Español
-WeatherNation.pluto | PLUTO - WeatherNation
 WeatherNationHouston.pluto | PLUTO - WeatherNation Houston
 WeatherNationTV.us | US - WEATHERNATION
 WeatherNetwork.ca | CA - THE WEATHER NETWORK CANADA
@@ -13625,22 +13225,16 @@ WeatherNetworkToronto.ca | CA - Weather Network Toronto
 WeatherSpy.us | US - WeatherSpy
 WeddingCocktailHour.sxm | SXM - Wedding Cocktail Hour
 WenatcheeWild.whl | WHL - Wenatchee Wild
-WestGeorgiaWolves.ncaaf | NCAAF - West Georgia Wolves
 WestVirginiaMountaineers.ncaab | NCAAB - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaabb | NCAABB - West Virginia Mountaineers
-WestVirginiaMountaineers.ncaaf | NCAAF - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaasb | NCAASB - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaaw | NCAAW - West Virginia Mountaineers
 WesternBound.us | US - Western Bound
 WesternConference.ProspectLeague | PROSPECTLEAGUE - Western Conference
-WesternIllinoisLeathernecks.ncaaf | NCAAF - Western Illinois Leathernecks
-WesternKentuckyHilltoppers.ncaaf | NCAAF - Western Kentucky Hilltoppers
 WesternKentuckyHilltoppers.ncabb | NCABB - Western Kentucky Hilltoppers
-WesternMichiganBroncos.ncaaf | NCAAF - Western Michigan Broncos
 WesternTV.pluto | PLUTO - Western TV
 WesternsPlus.us | US - Westerns Plus
 WestwoodOneSports.sxm | SXM - Westwood One Sports
-WhistleTV.us | US - Whistle TV
 WholeLottaRedHot.sxm | SXM - Red Hot Chili Peppers
 WichitaStateShockers.ncaab | NCAAB - Wichita State Shockers
 WichitaStateShockers.ncaabb | NCAABB - Wichita State Shockers
@@ -13662,7 +13256,6 @@ WipeoutXtra.us | US - Wipeout Xtra
 Wired2Fish.us | US - Wired2Fish
 WisconsinBadgers.ncaab | NCAAB - Wisconsin Badgers
 WisconsinBadgers.ncaabb | NCAABB - Wisconsin Badgers
-WisconsinBadgers.ncaaf | NCAAF - Wisconsin Badgers
 WisconsinBadgers.ncaasb | NCAASB - Wisconsin Badgers
 WisconsinBadgers.ncaaw | NCAAW - Wisconsin Badgers
 WishTVWISH.us | US - WishTV CW WISH Indianapolis IN
@@ -13682,7 +13275,6 @@ WorldofLoveIsland.pluto | PLUTO - World of Love Island
 WrightStateRaiders.ncaab | NCAAB - Wright State Raiders
 WrightStateRaiders.ncaabb | NCAABB - Wright State Raiders
 WrightStateRaiders.ncaasb | NCAASB - Wright State Raiders
-WyomingCowboys.ncaaf | NCAAF - Wyoming Cowboys
 XITE80sFlashback.us | US - XITE 80s Flashback
 XITE90sThrowback.us | US - XITE 90s Throwback
 XITECelebrates.us | US - XITE Celebrates
@@ -13720,15 +13312,12 @@ YachtRockRadio.sxm | SXM - Yacht Rock Radio
 YachtSoul.sxm | SXM - Yacht Soul
 YahooFinance.us | US - Yahoo Finance
 YesNetwork.us | US - YES NETWORK
-YesPOPUP.il | IL - Yes POP UP
 YesTV.ca | CA - YES TV
 YesTVAlberta.ca | CA - YesTV Alberta
 Yo!MTV.pluto | PLUTO - Yo! MTV
 Yoga.sxm | SXM - Yoga
 YouTooAmerica.us | US - YTA
-YoungstownStatePenguins.ncaab | NCAAB - Youngstown State Penguins
 YoungstownStatePenguins.ncaabb | NCAABB - Youngstown State Penguins
-YoungstownStatePenguins.ncaaf | NCAAF - Youngstown State Penguins
 YoungstownStatePenguins.ncaasb | NCAASB - Youngstown State Penguins
 Yu-Gi-Oh!.pluto | PLUTO - Yu-Gi-Oh!
 YurViewCalifornia.us | US - YurView California
@@ -13782,8 +13371,6 @@ bigtenplus_event6.p13 | P13 - bigtenplus: event6
 bigtenplus_event7.p13 | P13 - bigtenplus: event7
 bigtenplus_event8.p13 | P13 - bigtenplus: event8
 bigtenplus_event9.p13 | P13 - bigtenplus: event9
-blueHUSTLER.il | IL - blue HUSTLER
-digitvstreaming.us | US - Digi TV
 dirtvision:_event1.p13 | P13 - dirtvision: event1
 dirtvision:_event10.p13 | P13 - dirtvision: event10
 dirtvision:_event2.p13 | P13 - dirtvision: event2
@@ -14987,7 +14574,6 @@ rogerssupersports468.ca | CA - Rogers Super Sports 468
 rogerssupersports469.ca | CA - Rogers Super Sports 469
 rogerssupersports470.ca | CA - Rogers Super Sports 470
 rogerssupersports471.ca | CA - Rogers Super Sports 471
-roosterteeth.us | US - RoosterTeeth
 setantasports_event1.p13 | P13 - setantasports: event1
 setantasports_event10.p13 | P13 - setantasports: event10
 setantasports_event11.p13 | P13 - setantasports: event11
@@ -15276,15 +14862,12 @@ yesTVCOMEDY.il | IL - yes TV COMEDY
 yesTVDRAMA.il | IL - yes TV DRAMA
 yesדוקו.il | IL - yes דוקו
 yesקולנועישראלי.il | IL - yes קולנוע ישראלי
-אלגאזירה.il | IL - אלגאזירה
 בייבי.il | IL - בייבי
 בית+.il | IL - בית+
 בלומברג.il | IL - בלומברג
 גרמניהSAT1.il | IL - גרמניה SAT1
-גרמניהSAT3.il | IL - גרמניה SAT3
 דיסניHD.il | IL - דיסני HD
 דיסקבריHD.il | IL - דיסקברי HD
-האחהגדול.il | IL - האח הגדול
 הופ!.il | IL - הופ!
 החייםהטובים.il | IL - החיים הטובים
 היסטוריהHD.il | IL - היסטוריה HD
@@ -15298,7 +14881,6 @@ yesקולנועישראלי.il | IL - yes קולנוע ישראלי
 מכאן.il | IL - מכאן
 ניקלודיאון.il | IL - ניקלודיאון
 ספורט1HD.il | IL - ספורט 1 HD
-ספורט1SD.il | IL - ספורט 1 SD
 ספורט2HD.il | IL - ספורט 2 HD
 ספורט3HD.il | IL - ספורט 3 HD
 ספורט4HD.il | IL - ספורט 4 HD
@@ -15322,7 +14904,6 @@ yesקולנועישראלי.il | IL - yes קולנוע ישראלי
 ערוץהנופש.il | IL - ערוץ הנופש
 ערוץהסטייל.il | IL - ערוץ הסטייל
 ערוץהעיצוב.il | IL - ערוץ העיצוב
-ערוץהקניות.il | IL - ערוץ הקניות
 ערוץהריאליטי.il | IL - ערוץ הריאליטי
 ערוץהשעשועונים.il | IL - ערוץ השעשועונים
 קשת.il | IL - קשת
