@@ -4599,7 +4599,6 @@ EFL33.v1 | V - EFL33
 EFL34.v1 | V - EFL34
 EKeepingUp.us | US - E! Keeping Up
 ELLEFICTIONS.ca | CA - ELLE FICTIONS
-EMCITV.ca | CA - EMCI TV
 EPL01.v1 | V - EPL01
 EPL02.v1 | V - EPL02
 EPL03.v1 | V - EPL03
@@ -10135,7 +10134,6 @@ OregonDucks.ncaab | NCAAB - Oregon Ducks
 OregonDucks.ncaabb | NCAABB - Oregon Ducks
 OregonDucks.ncaasb | NCAASB - Oregon Ducks
 OregonDucks.ncaaw | NCAAW - Oregon Ducks
-OregonStateBeavers.ncaab | NCAAB - Oregon State Beavers
 OregonStateBeavers.ncaabb | NCAABB - Oregon State Beavers
 OregonStateBeavers.ncaasb | NCAASB - Oregon State Beavers
 OriginSports.us | US - Origin Sports
@@ -10812,7 +10810,6 @@ PPV(1)-16.v | V - PPV(1) - 16
 PPV(1)-17.v | V - PPV(1) - 17
 PPV(1)-18.v | V - PPV(1) - 18
 PPV(2)-01.v | V - PPV(2) - 01
-PPV(2)-02.v | V - PPV(2) - 02
 PPV(2)-03.v | V - PPV(2) - 03
 PPV(2)-04.v | V - PPV(2) - 04
 PPV(2)-05.v | V - PPV(2) - 05
