@@ -72,6 +72,7 @@
 124 | Nat Geo Wild
 125 | Russian Travel Guide HD
 126 | iConcerts
+1263 | FlixSnip
 1266 | КИНЕКО
 127 | Hollywood HD
 128 | Первый канал HD
@@ -138,6 +139,7 @@
 14343 | DYN Sport 3 [DE]
 14345 | DYN Sport 5 [DE]
 14346 | DYN Sport 6 [DE]
+14347 | DYN Sport 7 [DE]
 14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
 14352 | DYN Sport 12 [DE]
@@ -657,11 +659,13 @@
 20786 | MS MAGIC HD
 20789 | MiniMax Кинофестиваль HD
 20791 | MiniMax Воронины
+20796 | Патриот
 20797 | Советская киноклассика HD
 20798 | Липецкое время
 20799 | Ultra HD Cinema
 208 | Travel+Adventure HD
 20800 | Наш Кинопоказ HD
+20801 | Блокбастер HD
 20802 | Наше Мужское HD
 20803 | Хит HD
 20804 | Про Любовь HD
@@ -1037,6 +1041,7 @@
 2273 | КИНОМИКС HD
 2274 | КИНОСЕМЬЯ HD
 228 | .sci-fi
+22813 | Первый городской (Омск)
 2286 | КИНОСЕРИЯ HD
 229 | Матч! Страна
 22901 | Nat Geo Wild HD [RO]
@@ -1137,8 +1142,9 @@
 23963 | viju Nature HD
 23983 | Катунь 24
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
+24/7Laughs.paramount+ | PARAMOUNT+ - 24/7 Laughs
 240 | Fast and Fun Box HD
-24000 | Вся Уфа
+241 | FightBox HD
 24160 | Blaze [UK]
 24161 | U and Yesterday [UK]
 24162 | DMAX [UK]
@@ -1384,6 +1390,7 @@
 4804 | HSE24 HD [DE]
 4805 | HSE24 Extra HD [DE]
 4806 | HSE24 Trend [DE]
+4830 | Trash HD
 484 | Plan B
 4992 | Epic Drama HD
 4997 | Анекдот ТВ
@@ -1434,6 +1441,7 @@
 5257 | Охота и Рыбалка
 5261 | МАТЧ ПРЕМЬЕР
 5264 | Мир Сериала
+5266 | FX
 5268 | MCM Top
 5270 | Зоопарк
 5275 | Уникум
@@ -1483,6 +1491,7 @@
 5668 | FX Life
 5673 | RTVi
 5689 | Легенда
+5691 | Грозный
 5726 | Ducktv
 5770 | START Air HD
 5771 | START World HD
@@ -1596,6 +1605,7 @@
 7011 | МАТЧ! Боец HD
 7012 | Лавстори HD
 7013 | Индия
+7014 | ТВ-21
 7015 | VHS-ka HD
 702 | HBO 3 HD [PL]
 703 | Comedy Central  HD
@@ -1814,6 +1824,7 @@
 80s90sAnd2Ks.sxm | SXM - 80s, 90s & 2Ks
 80s90sPop.sxm | SXM - 80s/90s Pop
 80sChillpill.sxm | SXM - 80s Chillpill
+80sSitcoms.paramount+ | PARAMOUNT+ - 80s Sitcoms
 80son8.sxm | SXM - 80s on 8
 80son8Dance.sxm | SXM - 80s on 8 Dance
 80son8Party.sxm | SXM - 80s on 8 Party
@@ -1886,6 +1897,7 @@
 90sAnd2Ks.sxm | SXM - 90s & 2Ks
 90sChillax.sxm | SXM - 90s Chillax
 90sRockAndHipHop.sxm | SXM - 90s Rock & Hip-Hop
+90sSitcoms.paramount+ | PARAMOUNT+ - 90s Sitcoms
 90son9.sxm | SXM - 90s on 9
 90son9Dance.sxm | SXM - 90s on 9 Dance
 90son9HipHopRAndB.sxm | SXM - 90s on 9 Hip-Hop/R&B
@@ -2244,6 +2256,7 @@ AcousticChristmas.sxm | SXM - Acoustic Christmas
 AcousticGuitarInstrumentals.sxm | SXM - Acoustic Guitar Instrumentals
 ActionHollywoodMovies.us | US - Action Hollywood Movies
 ActionPlus.us | US - Action Plus
+AdultAnimation.paramount+ | PARAMOUNT+ - Adult Animation
 AdultSection.bossdummy | BOSSDUMMY - Adult Section
 AdultSwim.ca | CA - ADULT SWIM
 AdultSwimPacific.ca | CA - Adult Swim West
@@ -2401,6 +2414,7 @@ AnimalPlanet.il | IL - Animal Planet
 AnimalPlanet.us | US - Animal Planet
 AnimalPlanetPacific.us | US - ANIMAL PLANET WEST
 Animation+.us | US - Animation+
+AnimationFavorites.paramount+ | PARAMOUNT+ - Animation Favorites
 Antena3Int.us | US - Antena 3 Internacional
 AntennaSatellite.us | US - Antenna Satellite
 AntennaTV.us | US - ANTENNA TV
@@ -2640,6 +2654,7 @@ BillGaithersenLighten.sxm | SXM - Bill Gaither's enLighten
 Billboard20261s.sxm | SXM - Billboard 2026 #1s
 BillboardTop500SummerHits.sxm | SXM - Billboard Top 500
 BilliardTV.us | US - Billiard TV
+BingeTV.us | US - Binge TV
 BizarreFoodswithAndrewZimmern.us | US - Bizarre Foods with Andrew Zimmern
 BlackPix.us | US - BlackPix
 Blainville-BoisbriandArmada.qmjhl | QMJHL - Blainville-Boisbriand Armada
@@ -4579,6 +4594,7 @@ EFL33.v | V - EFL33
 EFL34.v | V - EFL34
 EKeepingUp.us | US - E! Keeping Up
 ELLEFICTIONS.ca | CA - ELLE FICTIONS
+EMCITV.ca | CA - EMCI TV
 EPL01.v | V - EPL01
 EPL02.v | V - EPL02
 EPL03.v | V - EPL03
@@ -7709,6 +7725,7 @@ KentuckyWildcats.ncaasb | NCAASB - Kentucky Wildcats
 KentuckyWildcats.ncaaw | NCAAW - Kentucky Wildcats
 KevinHartsLaughOutLoudRadio.sxm | SXM - Kevin Hart's LOL Radio
 KidoodleTV.us | US - Kidoodle TV
+KidsAndFamilyFun.paramount+ | PARAMOUNT+ - Kids & Family Fun
 KidsChristmas.sxm | SXM - Kids Christmas
 KidsInTheHall.us | US - Kids in the Hall
 KidsPlace.sxm | SXM - Kids Place
@@ -10990,6 +11007,7 @@ PPV(1)-16.v | V - PPV(1) - 16
 PPV(1)-17.v | V - PPV(1) - 17
 PPV(1)-18.v | V - PPV(1) - 18
 PPV(2)-01.v | V - PPV(2) - 01
+PPV(2)-02.v | V - PPV(2) - 02
 PPV(2)-03.v | V - PPV(2) - 03
 PPV(2)-04.v | V - PPV(2) - 04
 PPV(2)-05.v | V - PPV(2) - 05
@@ -11438,6 +11456,7 @@ ParamountPlus_event7.p13 | P13 - ParamountPlus: event7
 ParamountPlus_event8.p13 | P13 - ParamountPlus: event8
 ParamountPlus_event9.p13 | P13 - ParamountPlus: event9
 Pasiones.us | US - Pasiones
+PawPatrol.paramount+ | PARAMOUNT+ - Paw Patrol
 PeachtreeSportsNetworkWPCHDT2.us | US - Peachtree Sports Network WPCH-DT2 Atlanta GA
 PeachtreeTVWPCH.ca | CA - Peachtree TV WPCH
 Peacock1.peacock | PEACOCK - Peacock 1
@@ -11629,6 +11648,7 @@ PremierSportsGB_event7.p13 | P13 - Premier Sports GB: event7
 PremierSportsGB_event8.p13 | P13 - Premier Sports GB: event8
 PremierSportsGB_event9.p13 | P13 - Premier Sports GB: event9
 PresbyterianBlueHose.ncaaw | NCAAW - Presbyterian Blue Hose
+PreschoolCorner.paramount+ | PARAMOUNT+ - Preschool Corner
 PriceIsRight_Bob_Barker.ca | CA - Price is Right (Bob Barker)
 PrimeAsia.ca | CA - Prime Asia
 PrimeCountry.sxm | SXM - Prime Country
@@ -12167,6 +12187,7 @@ SpectrumXCast2.us | US - Spectrum XCast 2
 SpectrumXCastMultiview.us | US - Spectrum XCast Multiview
 SpectrumofHipHop.sxm | SXM - Spectrum of Hip-Hop
 SpokaneChiefs.whl | WHL - Spokane Chiefs
+SpongeBobUniverse.paramount+ | PARAMOUNT+ - SpongeBob Universe
 SportingKansasCity.mls | MLS - Sporting Kansas City
 SportsGrid.us | US - SPORTSGRID
 SportsNet1.prmtv | PRMTV - SportsNet 1 PrimeTV
