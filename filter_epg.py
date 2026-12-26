@@ -60,9 +60,171 @@ EXTRA_ONLY = {
     "entertainment-il": ("IL: HOT Entertainment", r"^(il\s*[:\-]\s*)?hot\s*entertainment(\.il)?$", "epg-il"),
     "game-show-il-hd": ("IL: Game Show Channel", r"^(il\s*[:\-]\s*)?ערוץ\s*השעשועונים(\.il)?$", "epg-il"),
     "the-design-channel-il-hd": ("IL: Design Channel", r"^(il\s*[:\-]\s*)?ערוץ\s*העיצוב(\.il)?$", "epg-il"),
+    # added: channels that existed in the sources but were not built
+    "classic_comedy_il": ("IL: Classic Comedy Channel", r"^classiccomedychannel\.il$", "epg-il"),
+    "freetv-movies-thriller-il-hd": ("IL: FreeTV Movies Thriller", r"^freetvmoviesthriller\.il$", "epg-il"),
+    "love_channel_il": ("IL: Love Channel", r"^lovechannel\.il$", "epg-il"),
+    "hayeladim_il": ("IL: Aruch Hayeladim", r"^aruchhayeladim\.il$", "epg-il"),
+    "turkish_dramas_il": ("IL: Turkish Dramas", r"^turkishdramas\.il$", "epg-il"),
+    "lfc_il": ("IL: LFC TV", r"^lfc\s*tv\s*hd\s*\[uk\]$", "rv77"),
 }
 EXTRA_FIRST |= set(EXTRA_ONLY)   # Tennis Channel 1: drop the primary feed, use only the extra source
 # Tennis Channel 1 and 2: put the tournament (first line of the description) in the title
+# ---- Pultik guide: used only for channels that have less than THIN_DAYS ahead after all the other sources
+# our channel id -> (channel id in the pultik guide = tvg-id in the pultik m3u, display name)
+PULTIK_URL = "https://pultik.click/epg.xml"
+PULTIK = {
+    "ch427": ("dfac7e02-a85b-4f5f-afb6-b4ded88f380b", "IL: Channel 9"),
+    "ch428": ("622c616b-72f1-4fcb-a1a0-19602225671f", "IL: Channel 11"),
+    "ch429": ("1ae47a5a-2286-421a-8438-438746835c82", "IL: Keshet HD"),
+    "ch430": ("729a488f-cbcb-4a3b-b053-a1deda398226", "IL: Channel 13"),
+    "ch1119": ("ba4b0fba-1a87-4e30-b4a8-0507f4c358bb", "IL: Channel 14"),
+    "ch2824": ("4a9d99e6-a98a-4f50-aefc-76c00ddd2b44", "IL: i24 news heb"),
+    "ch1191": ("cb3389db-36d4-461d-832b-e73492fbdff2", "IL: Yam Tihoni"),
+    "ch1164": ("1e1ea1f0-b4bb-487f-b96d-7f89ea4410e0", "IL: Yam Tihoni 2"),
+    "ch1152": ("6ce9abca-8e19-4304-bd41-1fef22d10829", "IL: Yam Tihoni Plus"),
+    "ch1121": ("dca7f9a3-ca11-4165-b9ab-c99dae1a9b06", "IL: Disney Channel"),
+    "ch1162": ("eaa65529-c940-4397-9d66-52ec5e5ea7f7", "IL: Disney Junior"),
+    "ch1118": ("539c22e5-33ff-4d85-8e37-d5ff29ad9b73", "IL: Baby TV"),
+    "ch1184": ("b13bd04f-d941-4253-8d3c-d6d389f1f329", "IL: Junior"),
+    "hayeladim_il": ("c2056130-78b2-4f33-bbf5-0e18363a54f8", "IL: Aruch Hayeladim"),
+    "ch2625": ("b4b41be5-997e-4791-acb2-5e3e8203f037", "IL: YoYo"),
+    "ch2626": ("6b535a5e-e237-4400-95f0-d68181c088f4", "IL: Logi"),
+    "ch2627": ("21c854ef-e306-4b59-8054-a0fe6ca0c30c", "IL: Fomo"),
+    "ch1189": ("006e5b9d-62b2-48ea-b4fd-672df5951602", "IL: Viva"),
+    "ch1190": ("e0af3e79-8fe4-44a3-ad1b-b0b9f2cdf0d6", "IL: Viva Plus"),
+    "ch1126": ("39f9fd3e-2e85-4d24-a85a-ab2e7321b0c9", "IL: National Geographic"),
+    "ch1138": ("a020dd08-80a0-49b8-9571-12aec5c9913e", "IL: NatGeo Wild HD"),
+    "ch1120": ("055aec60-9d24-4869-ab2b-09a2f845207d", "IL: Discovery Channel HD"),
+    "ch2624": ("2312ad21-011a-4961-8a1b-1ef4e8ea590c", "IL: Animal Planet"),
+    "ch1128": ("33faacd3-0245-47ca-85c0-2b37995a4972", "IL: Sport 1 HD"),
+    "ch1129": ("b9f64412-a5aa-45d7-97c5-be0a2853e808", "IL: Sport 2 HD"),
+    "ch1130": ("dd222774-6616-4f75-becd-9058e6736e88", "IL: Sport 3 HD"),
+    "ch1131": ("4e5b63dc-53e0-47a4-a225-2c78ae16d176", "IL: Sport 4 HD"),
+    "ch1132": ("26494e6b-54bc-4134-ac09-6db505dea85a", "IL: Sport 5 HD"),
+    "ch2623": ("0a02cfd0-6342-4390-a3c3-a0b1b2cf5961", "IL: SPORT 5 MAX"),
+    "ch2211": ("37022c96-7b1b-48d9-b70f-79be723617e4", "IL: Sport 5 4K"),
+    "ch1134": ("ed8e48f3-ccf2-4aeb-a3e7-8830f4d340f7", "IL: Sport 5 plus HD"),
+    "ch1155": ("e6566241-fd5d-4614-a321-8a14ffec1461", "IL: Sport 5 live HD"),
+    "ch1135": ("baacf677-7fff-4825-848b-a1dab5da2ac3", "IL: Sport 5 Gold"),
+    "ch1156": ("b3cb1e0c-b52d-4314-b061-825fe216154c", "IL: Sport 5STARS HD"),
+    "ch2628": ("3bd4ba44-494a-45c6-bdfa-c4becadbd4da", "IL: Sport 6"),
+    "ch1186": ("39e5fd4a-691f-4255-900b-c53ec3d22cee", "IL: ONE HD"),
+    "ch1145": ("5cc2f277-27e2-40ca-a25e-326a6e83408a", "IL: ONE 2 HD"),
+    "ch1195": ("2549d795-358d-4e15-ad93-8b7cb5136293", "IL: ONE Doco"),
+    "ch2629": ("9177f014-b1bd-4073-a74a-1d66b68bba31", "IL: Edge Sport"),
+    "ch2496": ("78eef391-f534-4010-adcc-801dfbdea9bb", "IL: Eurosport 1 HD"),
+    "ch2497": ("6573d46f-96b4-4e1f-9f65-ae93d5b1018d", "IL: Eurosport  2 HD"),
+    "ch1124": ("8e1b3119-81df-4b8e-ac13-e6d471c17ae3", "IL: Food Network HD"),
+    "ch2630": ("f616037f-1a54-418b-a062-9bb6792cca62", "IL: Foody"),
+    "ch2631": ("f269ef6b-b581-4195-9031-fa52d6144584", "IL: Home Plus HD"),
+    "ch1136": ("4ed6785a-5d50-483c-87a9-9f1d29b86931", "IL: Travel"),
+    "ch2632": ("8a0cd4e0-8763-4a40-b1ca-2d60c67b6b85", "IL: TLC"),
+    "ch2498": ("59011fda-0ef5-4df3-8d73-c8899b33ab12", "IL: Ego Total"),
+    "turkish_dramas_il": ("633c286b-1dec-468a-b3a0-678d99bf71b7", "IL: Turkish Dramas HD"),
+    "hist_hd": ("5373fa69-8f55-40c6-bdfe-7e600d5d57ef", "IL: History"),
+    "ch1188": ("e32dd63c-0969-4ed1-ab45-6b3afb30985a", "IL: Viva Premium"),
+    "ch2029": ("a965cde9-053d-438e-b5fa-14435fdc6649", "IL: Turkish Dramas 2"),
+    "ch2611": ("17a0758b-dede-474a-b5ac-cd6133d27c7d", "IL: Turkish Dramas 3"),
+    "ch2028": ("b2a81720-5f3d-4d85-8646-10f693760e06", "IL: Turkish Drama +"),
+    "ch1161": ("a5e5fb78-779f-4b87-b02d-58eb4f18031d", "IL: HOT Cinema 1"),
+    "ch2633": ("50226e03-b110-438c-bf2c-97ec511bc978", "IL: HOT Cinema 1 (rus)"),
+    "ch1172": ("0812657d-4880-429a-988f-26ad807b7b0f", "IL: HOT Cinema 2"),
+    "ch2634": ("134fc86c-208d-48f7-ad2a-f388b550206a", "IL: HOT Cinema 2 (rus)"),
+    "ch1140": ("3c755820-494e-4322-b949-b99b2908477b", "IL: HOT Cinema 3"),
+    "ch2635": ("1013704c-b1a2-46ed-bab4-171b0d907969", "IL: HOT Cinema 3 (rus)"),
+    "ch1192": ("025555d7-9f4b-4550-9a3a-ceb327d3874c", "IL: HOT Cinema 4"),
+    "ch2636": ("3710a975-5dd1-494d-87e5-1a4e9a0438dd", "IL: HOT Cinema 4 (rus)"),
+    "ch1147": ("6cc1b4f7-56c3-4730-8eab-cb5fb31bd955", "IL: HOT 3 (test)"),
+    "ch1174": ("4268daca-64ec-4861-bb66-a3d8b1b4d7ac", "IL: HOT Comedy Central"),
+    "ch1175": ("2dd1a3d7-9c14-43e1-a9b0-b7efbe7c3366", "IL: HOT HBO"),
+    "ch1170": ("a1223eee-fbf6-4946-b764-847c4adc7039", "IL: LULI"),
+    "ch2637": ("71863a58-2c06-46e8-b84e-27c1ed6957b7", "IL: Nick Jr"),
+    "ch1185": ("92d96fd9-1e13-448e-b69b-7776b52cf433", "IL: Nickelodeon"),
+    "ch2500": ("9e78a058-74bc-41a3-b9f3-75d7f6aaf72d", "IL: TeenNick"),
+    "ch1154": ("f7f47567-3245-457a-9a9d-cdc71a72a6bc", "IL: Hop"),
+    "ch1167": ("675edf21-cc31-4768-95af-12037707ee71", "IL: Star Channel"),
+    "ch1171": ("47586996-89da-4788-84fd-b33474729307", "IL: Hinuhit"),
+    "ch1141": ("248856cb-9dde-4e73-aeb0-5dadb7454be4", "IL: Good Life"),
+    "ch1176": ("5973a2bd-e544-4923-b847-7e3f755d6f65", "IL: Health"),
+    "ch1144": ("227fccb2-445d-44f7-b14a-807de8cefa77", "IL: HOT 8"),
+    "ch1178": ("282d0709-e5b4-4ebb-9010-0a50788de762", "IL: Humor"),
+    "ch1173": ("fbfc506b-5349-4ae1-b49b-7c03e92a1c0c", "IL: HOT Real"),
+    "ch1153": ("27f12dca-b69c-4c5e-99bc-4b763d06f688", "IL: HOT Cinema Family"),
+    "ch1133": ("6e28f318-c062-49cd-ac70-fdf6f07ebdfc", "IL: HOT Cinema Israeli"),
+    "ch1139": ("463f8763-f46f-4f4c-beeb-6fccff49a1a8", "IL: HOT Zone"),
+    "ch2638": ("a9db00d2-79bd-4d31-a673-52e089d26729", "IL: HOT Zone (rus)"),
+    "ch2613": ("382ee996-2483-452e-90bd-c5a2a136b429", "IL: HOT Senior"),
+    "entertainment-il": ("e25dc079-c062-439b-852d-c8fec9bbab32", "IL: Hot Entertainment"),
+    "ch2614": ("ecdb59d9-923a-4f2e-b158-f568f6210995", "IL: Hot Buzz"),
+    "ch1160": ("26c8177c-0662-418b-be47-92bdcb3b22e4", "IL: YES DRAMA"),
+    "ch1159": ("972dc6e6-1f31-4796-9816-ee651c637e42", "IL: YES COMEDY"),
+    "ch1137": ("0af7f9a0-557f-47ad-9688-b09de3118906", "IL: YES DOCO"),
+    "ch1151": ("b4faca14-2081-4ae8-a083-3063dc4b263a", "IL: YES Movies Kids"),
+    "ch2030": ("076ba929-b0f3-4b9d-a0da-f8b460967b82", "IL: YES Israeli Cinema"),
+    "ch1158": ("8cdd9da6-580a-48e5-b0f3-491d0c077dd4", "IL: YES ACTION"),
+    "ch1150": ("c7250048-6b22-41ac-89dc-197f89a6b61f", "IL: Yes Movies Drama"),
+    "ch1149": ("642e3a68-71e6-4627-9f3c-2c723482b43f", "IL: Yes Movies Comedy"),
+    "ch1148": ("2d6818aa-ed7e-4263-9477-f84267f878b5", "IL: YES Movies Action"),
+    "ch4033": ("5ba92a12-950c-47df-b620-ddafc194f682", "IL: Yes Love"),
+    "ch4034": ("df6709c1-c88d-4625-86aa-ef3fa93f9d77", "IL: Yes Dark"),
+    "ch1122": ("224cd9a7-c139-4ce8-b882-6092bf823824", "IL: E!"),
+    "ch1146": ("b820727d-1ece-4d90-855f-77a67a5d28c9", "IL: Viva Vintage"),
+    "ch1182": ("496c88e1-acc0-4e20-b6b5-1ad9069584a4", "IL: Reality"),
+    "ch1193": ("5ca4c5a4-53b8-4f0c-b6bd-9b487629b810", "IL: Free Movies Comedy"),
+    "ch2533": ("d0a9e1ee-085f-4647-b8e9-8f5ff92182e7", "IL: Free Series Global"),
+    "ch2534": ("2e9f603c-2b1f-43a0-9dcf-490326058d78", "IL: Free Movies Drama"),
+    "ch2535": ("9114221f-cfeb-4e9c-a5e1-4bdd4b512535", "IL: Free Movies Horror"),
+    "ch2536": ("50d3a3cd-f7b8-4d96-997d-b0b209f55c9a", "IL: Free Movies Romantic"),
+    "ch2537": ("17d550cb-e082-46af-98d9-ae4ab565c84d", "IL: Free Movies Action"),
+    "ch2538": ("f734bde0-5d30-4316-b14d-89d4999ee12e", "IL: Free Israeli Movies"),
+    "ch2617": ("e9362ac0-09ae-499f-b435-ad49721f6616", "IL: Free Movies Family"),
+    "ch1142": ("4fcc729d-2667-4033-b441-8148ca9c994a", "IL: 24"),
+    "ch2499": ("cf2fe7e4-236a-4579-85ae-898dc6328a9c", "IL: Cellcom Israel"),
+    "cellcom_rus_il": ("bd651b13-10aa-4f0f-b39a-f22596507f90", "IL: Cellcom Rus"),
+    "cellcom_yeladim_il": ("57636eac-8416-4e0a-b733-e8b75d17e8cb", "IL: Cellcom Yeladim"),
+    "cellcom_sratim_il": ("867fe4d5-002d-412c-aff3-15d1f8cdc791", "IL: Cellcom Sratim"),
+    "ch2543": ("c5570291-4c6d-4ea4-850c-65aaaed03e80", "IL: Doco"),
+    "ch2544": ("5a58df9b-fba1-4ab8-8c55-2e199c474046", "IL: Erez Nehederet"),
+    "ch2545": ("66753f8b-63e4-4af1-84cc-adb03565b05e", "IL: Savri"),
+    "ch2539": ("b0a12977-30f4-4b6f-92f7-b3c55f597236", "IL: Imagin Drama"),
+    "ch2540": ("9416dfac-a7da-4083-b709-27181c0cd5dc", "IL: Imagin Comedy"),
+    "ch2541": ("79e0fd22-a348-4779-81cf-4c9036a51acf", "IL: Imagin Lifestyle"),
+    "ch2542": ("a8cf866b-b905-497a-b452-3e07394d382a", "IL: Imagin Cooking"),
+    "ch2616": ("9de1414a-8b6c-42c5-b60f-716e90047ad4", "IL: Bollywood"),
+    "lfc_il": ("cdcc1228-114c-461b-818d-a394b807479b", "IL: LFC TV"),
+    "ch2643": ("bae2b98a-2915-4064-9ce1-178ac27be08b", "IL: Zoom"),
+    "ch2644": ("7ca6b3c4-7db8-404a-9714-9bf136f4ef53", "IL: Zoom Toon"),
+    "ch2645": ("c83870bd-313a-4d5b-a92c-e33f7c2d0e30", "IL: Jim Jam"),
+    "ch2031": ("6b532e14-a159-42b6-8c80-970450b64d6d", "IL: WIZ"),
+    "ch2646": ("3008a5c4-84fb-40b7-bd79-891ff1644bfd", "IL: Yalduti"),
+    "ch1181": ("006291f8-b21a-4c19-ae0e-4be94bed8d3a", "IL: Mekan"),
+    "ch2935": ("829b5aea-4c14-4c18-ba17-5e5ca2c4e03d", "IL: Aruch Sdarot Hahodiot 2"),
+    "ch4051": ("dd3f9e14-12dd-4276-8000-cffdf7aac21c", "IL: Aruch Hagiborim"),
+    "ch4054": ("5e81ab3f-031e-4faf-b214-ffcbcbdc8d5b", "IL: Aruch Pehsa Amiti"),
+    "ch2087": ("ceec2d54-004a-4522-9d0a-0ac69078fac7", "IL: Free TV Teva"),
+    "ch2086": ("8a333c08-5e6f-4e90-bfba-bd5a143c9b2d", "IL: Free TV Karaoke"),
+    "ch1183": ("1bc39f49-d529-4b0d-8884-3065ba2d3a72", "IL: Free TV Comedy 2"),
+    "ch1915": ("2b3f907c-e1e6-42b3-99f8-a1b583cbfb9d", "IL: Yes Plus Cinema"),
+    "ch3030": ("b005e249-dfbd-4750-a496-0546e735a192", "IL: Yes Diamonds"),
+    "ch2003": ("6684aba6-1423-4dae-a3ec-32caaf6a1af6", "IL: Hop Pele"),
+    "ch3174": ("cc3c2543-a874-4958-a103-152dbd683ffa", "IL: World Action"),
+    "ch3175": ("e6eea4db-fe9b-4317-9a0f-4371c9261832", "IL: World Action 2"),
+    "ch3224": ("0d63cbd1-7f73-4b3c-96d8-7688c7f33111", "IL: Free TV Movies 10 Stars"),
+    "ch2641": ("79fe4884-9514-41b8-837c-f50551a49e59", "IL: Spanish Drama Channel 1"),
+    "ch3133": ("ae3a3c79-a7a8-4174-af3e-fee04776421c", "IL: Spanish Drama Channel 2"),
+    "ch3908": ("38d905ae-6479-4dcf-ad5e-a92f9b7999ce", "IL: Dramot Youmiyout"),
+    "ch4035": ("9f69f04a-d98d-48b1-a78e-7b16a881acf2", "IL: Beautyz"),
+    "ch4036": ("e6d93528-ea0e-4002-afd7-3cddd0c24aea", "IL: Bama Israelit"),
+    "cellcom_comedy_il": ("97c90785-78b0-4717-98be-21d099d8144d", "IL: Cellcom Comedy Movies"),
+    "ch2495": ("deab68c9-a95c-474b-a028-fe0bc5255081", "IL: Cellcom Action Movies"),
+    "cellcom_drama_il": ("4e6ebdb4-2e75-4b0e-87de-5e87963636d2", "IL: Cellcom Drama Movies"),
+    "cellcom_family_il": ("cdb89c15-575f-4abd-9ef4-74bc8ae2944f", "IL: Cellcom Family Movies"),
+    "ch2639": ("d1b26400-2ce6-457f-bdfa-fc3e555e961f", "IL: Cellcom Sdarot"),
+    "ch2640": ("0470a81d-c3c3-4213-870b-e40f9cb0d22f", "IL: Cellcom Doco"),
+    "cellcom_kids_il": ("956f5022-14c7-4a30-a6c7-a884872d954a", "IL: Cellcom Kids"),
+}
+
 PEEK = ("ch1143", "hist_hd")   # channels whose next 12 hours are listed at the end of report.txt
 RETITLE = {"ch1623", "ch1624"}
 GENERIC_TITLES = {"tennis today", "tennis today live", "second serve"}
@@ -483,7 +645,7 @@ def read_source(path, keep_channel, keep_programme_channel, lo, hi):
 
 def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT, extras=None, extra_list=EXTRA_LIST):
     extras = EXTRAS if extras is None else extras
-    ids = load_ids(ids_file) | set(EXTRA_ONLY)
+    ids = load_ids(ids_file) | set(EXTRA_ONLY) | set(PULTIK)
     _load_tcache()
     now = now or dt.datetime.now(dt.timezone.utc)
     lo = now - dt.timedelta(hours=KEEP_PAST_HOURS); hi = now + dt.timedelta(days=MAX_DAYS_AHEAD)
@@ -495,6 +657,8 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
     merged = {cid: merge_programmes(list(progs.get(cid, []))) for cid in ids}
     names = {cid: (channels[cid][0][0] if cid in channels and channels[cid][0] else NAME_FALLBACK.get(cid, "")) for cid in ids}
     for cid, (nm, _, _) in EXTRA_ONLY.items():
+        names[cid] = names[cid] or nm
+    for cid, (_, nm) in PULTIK.items():
         names[cid] = names[cid] or nm
     origin = {(cid, m[0]): "primary" for cid in ids for m in merged[cid]}   # for the PEEK section of report.txt
     lines = [f"built: {now:%Y-%m-%d %H:%M} UTC | primary programmes seen: {seen}"]
@@ -569,6 +733,26 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
             if add:
                 merged[cid] = merge_programmes(merged[cid] + add); matched += 1; extended_ids.add(cid)
         ext_note.append(f"extra source ok: {ex} | channels in it: {len(ech)} | my channels extended: {matched}")
+    # ---- Pultik: fill the channels that are still empty or short
+    need = {c for c in PULTIK if not merged[c] or merged[c][-1][1] < now + dt.timedelta(days=THIN_DAYS)}
+    if need:
+        try:
+            wanted = {PULTIK[c][0] for c in need}
+            pprog = read_source(to_file(PULTIK_URL), lambda c, n: False, lambda c: c in wanted, lo, hi)[1]
+            got = []
+            for cid in sorted(need):
+                items = sorted([(a, b, _setch(el, cid)) for a, b, el in pprog.get(PULTIK[cid][0], [])
+                                if text_of(el, "title").lower() != "no data"], key=lambda x: x[0])
+                before = len(merged[cid])
+                if items:
+                    merged[cid] = merge_programmes(fill_gaps(merged[cid], items))
+                if len(merged[cid]) > before:
+                    got.append(cid)
+                    ext_note.append(f"PULTIK {cid} {names[cid]}: {len(merged[cid]) - before} programmes added")
+            ext_note.append(f"PULTIK done: {len(got)} of {len(need)} channels filled")
+            ext_note.append("PULTIK nothing for: " + ", ".join(names[c] for c in sorted(need - set(got))))
+        except Exception as e:
+            ext_note.append(f"PULTIK FAILED: {type(e).__name__} {str(e)[:80]} (current data kept)")
     for cid, old_items in backup.items():       # Tennis Channel 1: extra source first, primary only where the extra has no programme
         if merged[cid]:
             before = len(merged[cid])
@@ -645,6 +829,8 @@ def main(src=PRIMARY, out=OUT, ids_file="channels.txt", now=None, report=REPORT,
                 f.write(ET.tostring(channels[cid][1], encoding="unicode"))
             elif cid in EXTRA_ONLY:
                 f.write(f'<channel id="{cid}"><display-name>{EXTRA_ONLY[cid][0]}</display-name></channel>\n')
+            elif cid in PULTIK:
+                f.write(f'<channel id="{cid}"><display-name>{names[cid]}</display-name></channel>\n')
         for cid in sorted(ids, key=lambda s: (len(s), s)):
             items = merged[cid]; kept += len(progs.get(cid, [])); after += len(items)
             for s, e, el in items:
