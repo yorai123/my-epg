@@ -2717,7 +2717,6 @@ BigTen957.sxm | US - SXM - Big Ten 957
 BillGaithersenLighten.sxm | US - SXM - Bill Gaither's enLighten
 Billboard20261s.sxm | US - SXM - Billboard 2026 #1s
 BillboardTop500SummerHits.sxm | US - SXM - Billboard Top 500
-BilliardTV.us | US - Billiard TV
 BingeTV.us | US - Binge TV
 BizarreFoodswithAndrewZimmern.us | US - Bizarre Foods with Andrew Zimmern
 BlackPix.us | US - BlackPix
@@ -3896,7 +3895,6 @@ D+098.uk | US - D+ 098
 D+099.uk | US - D+ 099
 D+100.uk | US - D+ 100
 DABLKPTVDT4.us | US - DABL KPTV-DT4 Portland OR
-DAYSTAR.us | US - Daystar
 DAZN01.dko | US - DKO - DAZN 01
 DAZN02.dko | US - DKO - DAZN 02
 DAZN03.dko | US - DKO - DAZN 03
@@ -26884,7 +26882,6 @@ sport5maxil.il | IL - SPORT 5 MAXil
 sport5mobile.il | IL - Sport 5 Mobile
 sport5radio.il | IL - Sport 5 Radio
 sport5stars.il | IL - Sport 5 Stars
-sport5website.il | IL - Sport 5 Website
 sport6.il | IL - Sport 6
 sportdigitaledge.us | US - Sportdigital EDGE
 sportplus.ca | CA - SportPlus
