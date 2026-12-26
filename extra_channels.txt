@@ -141,9 +141,11 @@
 14341 | DYN Sport 1 [DE]
 14342 | DYN Sport 2 [DE]
 14343 | DYN Sport 3 [DE]
+14344 | DYN Sport 4 [DE]
 14345 | DYN Sport 5 [DE]
 14346 | DYN Sport 6 [DE]
 14347 | DYN Sport 7 [DE]
+14348 | DYN Sport 8 [DE]
 14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
 14352 | DYN Sport 12 [DE]
@@ -450,7 +452,6 @@
 19208 | BTV HD [LT]
 19209 | TV3 [EE]
 19210 | TV6 [EE]
-19211 | TV3 Life [EE]
 19212 | Kanal 2 [EE]
 19213 | Duo 5 [EE]
 19214 | Duo Drama [EE]
@@ -1146,6 +1147,7 @@
 23683 | Пес и ко
 23684 | Загородный int HD
 23711 | Siauliu televizija [LT]
+23715 | Lolo TV
 23740 | Мир Вокруг HD
 23769 | Нано ТВ HD
 23780 | Томское время
@@ -1157,6 +1159,7 @@
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
 24/7Laughs.paramount+ | US - PARAMOUNT+ - 24/7 Laughs
 240 | Fast and Fun Box HD
+24000 | Вся Уфа
 241 | FightBox HD
 24160 | Blaze [UK]
 24161 | U and Yesterday [UK]
@@ -1423,6 +1426,7 @@
 4830 | Trash HD
 484 | Plan B
 4992 | Epic Drama HD
+4996 | Gagsnetwork
 4997 | Анекдот ТВ
 4UV.us | US - 4UV
 4e.ca | CA - 4E
@@ -1687,6 +1691,8 @@
 732 | Super Polsat HD
 733 | Polsat News 2
 7332 | Мегаполис HD
+7333 | ЛенТВ24
+7334 | Мир Белогорья
 7335 | ЯПервый
 7337 | Okko Спорт
 7338 | Okko Футбол
