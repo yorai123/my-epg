@@ -146,13 +146,12 @@
 14346 | DYN Sport 6 [DE]
 14347 | DYN Sport 7 [DE]
 14348 | DYN Sport 8 [DE]
-14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
+14351 | DYN Sport 11 [DE]
 14352 | DYN Sport 12 [DE]
 14353 | DYN Sport 13 [DE]
 14356 | DYN Sport 16 [DE]
 14359 | DYN Sport 19 [DE]
-14361 | DYN Sport 21 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -1159,7 +1158,6 @@
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
 24/7Laughs.paramount+ | US - PARAMOUNT+ - 24/7 Laughs
 240 | Fast and Fun Box HD
-24000 | Вся Уфа
 241 | FightBox HD
 24160 | Blaze [UK]
 24161 | U and Yesterday [UK]
@@ -1855,7 +1853,6 @@
 8064 | LIBERTY Скандинавия 4K HDR
 8065 | LIBERTY Фантастика 4K HDR
 8066 | LIBERTY Оскар 4K HDR
-8067 | LIBERTY Ужасы 4K HDR
 8068 | LIBERTY Приключения 4K HDR
 8069 | LIBERTY КиноХит 4K HDR
 807 | SAT.1 HD
@@ -2717,6 +2714,7 @@ BigTen957.sxm | US - SXM - Big Ten 957
 BillGaithersenLighten.sxm | US - SXM - Bill Gaither's enLighten
 Billboard20261s.sxm | US - SXM - Billboard 2026 #1s
 BillboardTop500SummerHits.sxm | US - SXM - Billboard Top 500
+BilliardTV.us | US - Billiard TV
 BingeTV.us | US - Binge TV
 BizarreFoodswithAndrewZimmern.us | US - Bizarre Foods with Andrew Zimmern
 BlackPix.us | US - BlackPix
@@ -3787,7 +3785,6 @@ CreightonBluejays.ncaabb | US - NCAABB - Creighton Bluejays
 CreightonBluejays.ncaasb | US - NCAASB - Creighton Bluejays
 CrimeAndInvestigationNetworkPacific.us | US - Crime + Investigation West
 CrimeAndJustice.paramount+ | US - PARAMOUNT+ - Crime & Justice
-CrimeCultsKillersByAandE.us | US - Crime Cults Killers by A&E
 CrimePlusInvestigation.ca | CA - CRIME & INVESTIGATION
 CrimeandInvestigationNetwork.us | US - CRIME + INVESTIGATION
 CrossCountry.sxm | US - SXM - Cross Country
@@ -15680,6 +15677,7 @@ cvhamiltontownshipschools.us | US - CV Hamilton Township Schools
 cvtv2publicaccess.us | US - CVTV2 Public Access
 cvtvcitycountycablech.23.us | US - CVTV City County Cable Ch. 23
 cw.us | US - CW
+cw104wgcwalbanyga.us | US - CW 104 WGCW Albany GA
 cw10kttcrochester.us | US - CW 10 KTTC Rochester
 cw11amarillo.us | US - CW 11 Amarillo
 cw122ktxesanangelo.us | US - CW 122 KTXE San Angelo
@@ -15697,6 +15695,7 @@ cw20wccthartford.us | US - CW 20 WCCT Hartford
 cw21harrisburgpa.us | US - CW 21 Harrisburg PA
 cw23katnfairbanks.us | US - CW 23 KATN Fairbanks
 cw23wktvutica.us | US - CW 23 WKTV Utica
+cw253wxxvbiloxigulfport.us | US - CW 253 WXXV Biloxi Gulfport
 cw25wcwwmichiana.us | US - CW 25 WCWW Michiana
 cw293wvircharlottesville.us | US - CW 293 WVIR Charlottesville
 cw50chicago.us | US - CW 50 Chicago
@@ -15713,6 +15712,7 @@ cwfortmyers.us | US - CW Fort Myers
 cwgreenbay.us | US - CW Green Bay
 cwislandnetwork.us | US - CW Island Network
 cwkelodt4siouxfalls.us | US - CW KELO DT4 Sioux Falls
+cwkifikifidt3idahofallspocatelloid.us | US - CW KIFI KIFIDT3 Idaho FallsPocatello ID
 cwkscwwichitakansas.us | US - CW KSCW Wichita Kansas
 cwkxmbmarcknd.us | US - CW KXMB marck ND
 cwlexington.us | US - CW Lexington
@@ -17215,6 +17215,7 @@ fox10phoenix.us | US - Fox 10 Phoenix
 fox11kttvla.us | US - FOX 11 KTTV LA
 fox11la.us | US - Fox 11 LA
 fox12kptvportlandor.us | US - Fox 12 KPTV Portland, OR
+fox132wbkobowlinggreen.us | US - Fox 132 WBKO Bowling Green
 fox13tacoma.us | US - FOX 13 Tacoma
 fox15kadnlafayettela.us | US - Fox 15 KADN Lafayette, LA
 fox16wjktjacksontn.us | US - Fox 16 WJKT Jackson, TN
@@ -25059,6 +25060,7 @@ mynetworkksbioklahomacityok.us | US - MyNetwork KSBI Oklahoma City OK
 myrentalsondemand.us | US - My Rentals On Demand
 mytv.us | US - MyTV
 mytvhonolulu.us | US - MyTv Honolulu
+mywhpmy21dt2harrisburglancasteryorkpa.us | US - MY WHP MY21 DT2 Harrisburg Lancaster York PA
 mywlosmy40dt2greenvillenc.us | US - MY WLOS MY40 DT2 Greenville NC
 myxchannel.us | US - MYX Channel
 myzen.ca | CA - MyZen
@@ -27278,7 +27280,6 @@ telemundodallas.us | US - Telemundo Dallas
 telemundoduplicate.us | US - Telemundo Duplicate
 telemundofortlauderdale.us | US - Telemundo Fort Lauderdale
 telemundofresnocalifornia.us | US - Telemundo Fresno California
-telemundonewhampshireboston.us | US - Telemundo New HampshireBoston
 telemundoorlando.us | US - Telemundo Orlando
 telemundophoenix.us | US - Telemundo Phoenix
 telemundoprovidence.us | US - Telemundo Providence
