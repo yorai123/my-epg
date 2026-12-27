@@ -15680,7 +15680,6 @@ cvhamiltontownshipschools.us | US - CV Hamilton Township Schools
 cvtv2publicaccess.us | US - CVTV2 Public Access
 cvtvcitycountycablech.23.us | US - CVTV City County Cable Ch. 23
 cw.us | US - CW
-cw104wgcwalbanyga.us | US - CW 104 WGCW Albany GA
 cw10kttcrochester.us | US - CW 10 KTTC Rochester
 cw11amarillo.us | US - CW 11 Amarillo
 cw122ktxesanangelo.us | US - CW 122 KTXE San Angelo
@@ -15698,7 +15697,6 @@ cw20wccthartford.us | US - CW 20 WCCT Hartford
 cw21harrisburgpa.us | US - CW 21 Harrisburg PA
 cw23katnfairbanks.us | US - CW 23 KATN Fairbanks
 cw23wktvutica.us | US - CW 23 WKTV Utica
-cw253wxxvbiloxigulfport.us | US - CW 253 WXXV Biloxi Gulfport
 cw25wcwwmichiana.us | US - CW 25 WCWW Michiana
 cw293wvircharlottesville.us | US - CW 293 WVIR Charlottesville
 cw50chicago.us | US - CW 50 Chicago
@@ -15715,7 +15713,6 @@ cwfortmyers.us | US - CW Fort Myers
 cwgreenbay.us | US - CW Green Bay
 cwislandnetwork.us | US - CW Island Network
 cwkelodt4siouxfalls.us | US - CW KELO DT4 Sioux Falls
-cwkifikifidt3idahofallspocatelloid.us | US - CW KIFI KIFIDT3 Idaho FallsPocatello ID
 cwkscwwichitakansas.us | US - CW KSCW Wichita Kansas
 cwkxmbmarcknd.us | US - CW KXMB marck ND
 cwlexington.us | US - CW Lexington
@@ -17218,7 +17215,6 @@ fox10phoenix.us | US - Fox 10 Phoenix
 fox11kttvla.us | US - FOX 11 KTTV LA
 fox11la.us | US - Fox 11 LA
 fox12kptvportlandor.us | US - Fox 12 KPTV Portland, OR
-fox132wbkobowlinggreen.us | US - Fox 132 WBKO Bowling Green
 fox13tacoma.us | US - FOX 13 Tacoma
 fox15kadnlafayettela.us | US - Fox 15 KADN Lafayette, LA
 fox16wjktjacksontn.us | US - Fox 16 WJKT Jackson, TN
@@ -25063,7 +25059,6 @@ mynetworkksbioklahomacityok.us | US - MyNetwork KSBI Oklahoma City OK
 myrentalsondemand.us | US - My Rentals On Demand
 mytv.us | US - MyTV
 mytvhonolulu.us | US - MyTv Honolulu
-mywhpmy21dt2harrisburglancasteryorkpa.us | US - MY WHP MY21 DT2 Harrisburg Lancaster York PA
 mywlosmy40dt2greenvillenc.us | US - MY WLOS MY40 DT2 Greenville NC
 myxchannel.us | US - MYX Channel
 myzen.ca | CA - MyZen
@@ -26882,6 +26877,7 @@ sport5maxil.il | IL - SPORT 5 MAXil
 sport5mobile.il | IL - Sport 5 Mobile
 sport5radio.il | IL - Sport 5 Radio
 sport5stars.il | IL - Sport 5 Stars
+sport5website.il | IL - Sport 5 Website
 sport6.il | IL - Sport 6
 sportdigitaledge.us | US - Sportdigital EDGE
 sportplus.ca | CA - SportPlus
