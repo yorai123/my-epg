@@ -436,6 +436,7 @@
 19203 | Go3 Sport 1 [EE]
 19204 | Go3 Sport 2 [EE]
 19205 | Go3 Sport 3 [EE]
+19206 | Nickelodeon [EE]
 19207 | Nick Jr. [EE]
 19208 | BTV HD [LT]
 19209 | TV3 [EE]
@@ -1808,7 +1809,6 @@
 8068 | LIBERTY Приключения 4K HDR
 8069 | LIBERTY КиноХит 4K HDR
 807 | SAT.1 HD
-8070 | LIBERTY Боевики 4K HDR
 808 | Prosieben HD
 809 | Kabel Eins HD
 80s90s.sxm | US - SXM - 80s/90s
