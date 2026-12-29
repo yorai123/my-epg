@@ -2662,7 +2662,6 @@ BigTen955.sxm | US - SXM - Big Ten 955
 BigTen956.sxm | US - SXM - Big Ten 956
 BigTen957.sxm | US - SXM - Big Ten 957
 BillGaithersenLighten.sxm | US - SXM - Bill Gaither's enLighten
-Billboard20261s.sxm | US - SXM - Billboard 2026 #1s
 BillboardTop500SummerHits.sxm | US - SXM - Billboard Top 500
 BilliardTV.us | US - Billiard TV
 BingeTV.us | US - Binge TV
@@ -2713,7 +2712,6 @@ BravesVision.us | US - BravesVision
 Bravo.ca | CA - Bravo
 Bravo.us | US - BRAVO
 BravoPacific.us | US - BRAVO WEST
-BravoVault.us | US - Bravo Vault
 BrazilCampeonatoBrasileiraoSerieA.paramount+ | US - PARAMOUNT+ - Brazil Campeonato Brasileirão Série A
 Brewery.sxm | US - SXM - Brewery
 BridgeportIslanders.ahl | US - AHL - Bridgeport Islanders
@@ -3693,7 +3691,6 @@ CosmicFrontiers.us | US - Cosmic Frontiers
 CottageLife.ca | CA - COTTAGE LIFE
 CountryAndPopClassics.sxm | US - SXM - Country & Pop Classics
 CountryAndPopParty.sxm | US - SXM - Country & Pop Party
-CountryChristmas.sxm | US - SXM - Country Christmas
 CountryClassicsMix.sxm | US - SXM - Country Classics Mix
 CountryCoffeeHouse.sxm | US - SXM - Country Coffee House
 CountryPride.sxm | US - SXM - Country Pride
@@ -7525,7 +7522,6 @@ HallmarkFamilyPacific.us | US - Hallmark Family West
 HallmarkMoviesandMore.us | US - Hallmark Movies & More
 HallmarkMystery.us | US - Hallmark Movies & Mysteries
 HallmarkMysteryPacific.us | US - Hallmark Mystery West
-HallmarkRadio.sxm | US - SXM - Hallmark Radio
 HamiltonBulldogs.ohl | CA - OHL - Hamilton Bulldogs
 HappyCountry.sxm | US - SXM - Happy Country
 HappyDance.sxm | US - SXM - Happy Dance
@@ -7585,7 +7581,6 @@ HogarDeHGTV.us | US - Hogar de HGTV
 HolaTV.us | US - ¡Hola! TV
 HolidayChillOut.sxm | US - SXM - Holiday Chill-Out
 HolidayInstrumentals.sxm | US - SXM - Holiday Instrumentals
-HolidayPops.sxm | US - SXM - Holiday Pops
 HolidayTraditions.sxm | US - SXM - Holiday Traditions
 Holly.sxm | US - SXM - Holly
 HollywoodSuite2000sMovies.ca | CA - Hollywood Suite 2000s Movies
@@ -7784,14 +7779,12 @@ Jeopardy.peacocktv | US - PEACOCKTV - Jeopardy!
 JewelryTelevision.us | US - Jewelry Television
 JimJam.il | IL - Jim Jam
 JimJamRUS.il | IL - Jim Jam RUS
-JimmyFallonsHolidaySeasoningRadio.sxm | US - SXM - Jimmy Fallon's Holiday Seasoning Radio
 JingleJamz.sxm | US - SXM - Jingle Jamz
 JoelOsteen.us | US - Joel Osteen
 JoelOsteenRadio.sxm | US - SXM - Joel Osteen Radio
 Jogging.sxm | US - SXM - Jogging
 JohnnyCarsonTV.us | US - Johnny Carson TV
 JohnstownMillRats.ProspectLeague | US - PROSPECTLEAGUE - Johnstown Mill Rats
-JollyChristmas.sxm | US - SXM - Jolly Christmas
 Journy.us | US - Journy
 JoyTV.ca | CA - JOYTV 10 BRITISH COLUMBIA (CHUN)
 JudgeNosey.us | US - Judge Nosey
@@ -7869,6 +7862,7 @@ LSUTigers.ncaaf | US - NCAAF - LSU Tigers
 LSUTigers.ncaasb | US - NCAASB - LSU Tigers
 LSUTigers.ncaaw | US - NCAAW - LSU Tigers
 LaKueva.sxm | US - SXM - La Kueva
+LacrosseTV.us | US - Lacrosse TV
 LafayetteAviators.ProspectLeague | US - PROSPECTLEAGUE - Lafayette Aviators
 LafayetteLeopards.ncaaf | US - NCAAF - Lafayette Leopards
 Laff.us | US - LAFF TV
@@ -8284,7 +8278,6 @@ MagnoliaNetworkPacific.us | US - Magnolia Network West
 MainStreetTelevision.us | US - MainStreet Television
 MakefulTV.ca | CA - MAKEFUL
 ManitobaMoose.ahl | US - AHL - Manitoba Moose
-MannheimSteamroller.sxm | US - SXM - Mannheim Steamroller
 MarqueeSports.us | US - Marquee Sports Network
 MarquetteGoldenEagles.ncaab | US - NCAAB - Marquette Golden Eagles
 MarquetteGoldenEagles.ncaabb | US - NCAABB - Marquette Golden Eagles
@@ -10377,7 +10370,6 @@ Nicktoons.us | US - NICKTOONS
 NightNoise.sxm | US - SXM - Night Noise
 Nitro.sxm | US - SXM - Nitro
 NoShoesRadio.sxm | US - SXM - No Shoes Radio
-NoelIncontournable.sxm | US - SXM - Noël Incontournable
 NoovoGatineau_OttawaCFGS.ca | CA - Noovo CFGS Gatineau/Ottawa
 NoovoRimouskiCFTF.ca | CA - Noovo CFTF Rimouski
 NoovoSherbrookeCFKS.ca | CA - Noovo Sherbrooke CFKS
@@ -11955,7 +11947,6 @@ RacingAmerica.us | US - Racing America
 RadfordHighlanders.ncaaw | US - NCAAW - Radford Highlanders
 RadioAndy.sxm | US - SXM - Radio Andy
 RadioClassics.sxm | US - SXM - Radio Classics
-RadioHanukkah.sxm | US - SXM - Radio Hanukkah
 RadioMargaritaville.sxm | US - SXM - Radio Margaritaville
 RadioMonaco.sxm | US - SXM - Radio Monaco
 Rage808HipHop.sxm | US - SXM - Rage 808 Hip-Hop
@@ -11977,6 +11968,7 @@ RecordNewsInternational.us | US - Record News International
 RecordStore.sxm | US - SXM - Record Store
 RedDeerRebels.whl | CA - WHL - Red Deer Rebels
 RedWhiteAndBooze.sxm | US - SXM - Red White & Booze
+RedbullTV.us | US - Redbull TV
 ReelzChannel.us | US - Reelz Channel
 ReggaeTop100.sxm | US - SXM - Reggae Top 100
 ReggaeVibes.sxm | US - SXM - Reggae Vibes
@@ -12314,7 +12306,6 @@ SmartLessRadio.sxm | US - SXM - SmartLess Radio
 SmithsonianChannel.ca | CA - SMITHSONIAN CHANNEL
 SmithsonianNetwork.us | US - Smithsonian Network
 SmithsonianNetworkPacific.us | US - Smithsonian Network West
-SmokeysHolidaySoulTown.sxm | US - SXM - Smokey's Holiday Soul Town
 SmokeysSoulTown.sxm | US - SXM - Smokey's Soul Town
 SoYummy.us | US - So Yummy!
 SoccerPlaybyPlayenEspanol.sxm | US - SXM - Soccer en Español
@@ -13127,7 +13118,6 @@ TraceUK.ca | CA - Trace UK
 TrailerParkBoysTheSwearNetShow.us | US - Trailer Park Boys: The SwearNet Show
 TrailersFromHell.us | US - Trailers From Hell
 Tranquil.sxm | US - SXM - Tranquil
-TransSiberianOrchestraRadio.sxm | US - SXM - Trans-Siberian Orchestra Radio
 Travel+Adventure.us | US - Travel + Adventure
 TravelChannel.us | US - Travel Channel
 TravelXP.ca | CA - TravelXP
