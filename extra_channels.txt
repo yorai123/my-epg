@@ -32,7 +32,6 @@
 107 | Наш Кинороман
 1071 | Nick / Comedy Central+1 [DE]
 1072 | MTV HD [DE]
-1077 | Tagesschau24 HD
 10783 | Eurosport 2 [DE]
 108 | Дом Кино Премиум HD
 109 | viju+ Serial
@@ -141,11 +140,14 @@
 14346 | DYN Sport 6 [DE]
 14347 | DYN Sport 7 [DE]
 14348 | DYN Sport 8 [DE]
+14349 | DYN Sport 9 [DE]
 14350 | DYN Sport 10 [DE]
 14351 | DYN Sport 11 [DE]
 14352 | DYN Sport 12 [DE]
 14353 | DYN Sport 13 [DE]
-14359 | DYN Sport 19 [DE]
+14354 | DYN Sport 14 [DE]
+14357 | DYN Sport 17 [DE]
+14364 | DYN Sport 24 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
 146 | Тайны Галактики
@@ -520,6 +522,7 @@
 20240 | Наука
 20241 | Еда
 20247 | ТНВ Татарстан
+20283 | Тамыр
 203 | National Geographic HD
 20302 | Хузур
 20319 | АТВ Ставрополь
@@ -656,6 +659,7 @@
 20786 | MS MAGIC HD
 20789 | MiniMax Кинофестиваль HD
 20791 | MiniMax Воронины
+20796 | Патриот
 20797 | Советская киноклассика HD
 20798 | Липецкое время
 20799 | Ultra HD Cinema
@@ -1037,6 +1041,7 @@
 2273 | КИНОМИКС HD
 2274 | КИНОСЕМЬЯ HD
 228 | .sci-fi
+22813 | Первый городской (Омск)
 2286 | КИНОСЕРИЯ HD
 229 | Матч! Страна
 22901 | Nat Geo Wild HD [RO]
@@ -1809,12 +1814,14 @@
 8068 | LIBERTY Приключения 4K HDR
 8069 | LIBERTY КиноХит 4K HDR
 807 | SAT.1 HD
+8070 | LIBERTY Боевики 4K HDR
 808 | Prosieben HD
 809 | Kabel Eins HD
 80s90s.sxm | US - SXM - 80s/90s
 80s90sAnd2Ks.sxm | US - SXM - 80s, 90s & 2Ks
 80s90sPop.sxm | US - SXM - 80s/90s Pop
 80sChillpill.sxm | US - SXM - 80s Chillpill
+80sSitcomFlashback.us | US - 80's Sitcom Flashback
 80sSitcoms.paramount+ | US - PARAMOUNT+ - 80s Sitcoms
 80son8.sxm | US - SXM - 80s on 8
 80son8Dance.sxm | US - SXM - 80s on 8 Dance
@@ -2483,6 +2490,7 @@ BBCEarth.ca | CA - BBC EARTH
 BBCEarth.us | US - BBC Earth
 BBCFirst.ca | CA - BBC First
 BBCFood.us | US - BBC Food
+BBCGameShows.us | US - BBC Game Shows
 BBCHomAndGarden.us | US - BBC Home & Garden
 BBCNewsNorthAmerica.us | US - BBC News (North America)
 BBCWorldNews.ca | CA - BBC WORLD NEWS
@@ -2712,6 +2720,7 @@ BravesVision.us | US - BravesVision
 Bravo.ca | CA - Bravo
 Bravo.us | US - BRAVO
 BravoPacific.us | US - BRAVO WEST
+BravoVault.us | US - Bravo Vault
 BrazilCampeonatoBrasileiraoSerieA.paramount+ | US - PARAMOUNT+ - Brazil Campeonato Brasileirão Série A
 Brewery.sxm | US - SXM - Brewery
 BridgeportIslanders.ahl | US - AHL - Bridgeport Islanders
@@ -7354,6 +7363,7 @@ GlobalToronto-CIII.ca | CA - GLOBAL TORONTO
 GlobalWinnipeg.ca | CA - Global Winnipeg
 GoTraveler.us | US - GoTraveler
 GoUSATV.us | US - GoUSA TV
+GoWild.us | US - Go Wild
 Goal.ca | CA - Goal
 GodTV.us | US - God TV
 GodsLearningChannel.us | US - God's Learning Channel
@@ -7384,7 +7394,6 @@ GreenDaysIdiotNation.sxm | US - SXM - Green Day's Idiot Nation
 Grit.us | US - Grit
 GritKFTHDT3.us | US - Grit KFTH-DT3 HOUSTON TX
 GritKPXBDT3.us | US - Grit KPXB-DT3 HOUSTON TX
-GritXtra.us | US - Grit Xtra
 GrownFolkJAMZ.sxm | US - SXM - Grown Folk JAMZ
 GuelphStorm.ohl | CA - OHL - Guelph Storm
 Gusto.ca | CA - Gusto
