@@ -71,6 +71,7 @@
 124 | Nat Geo Wild
 125 | Russian Travel Guide HD
 126 | iConcerts
+1263 | FlixSnip
 1266 | КИНЕКО
 127 | Hollywood HD
 128 | Первый канал HD
@@ -144,9 +145,11 @@
 14350 | DYN Sport 10 [DE]
 14351 | DYN Sport 11 [DE]
 14352 | DYN Sport 12 [DE]
-14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
 14357 | DYN Sport 17 [DE]
+14359 | DYN Sport 19 [DE]
+14361 | DYN Sport 21 [DE]
+14363 | DYN Sport 23 [DE]
 14364 | DYN Sport 24 [DE]
 144 | Охотник и рыболов HD
 145 | Первый космический
@@ -979,7 +982,6 @@
 22340 | Discovery
 22341 | TLC [RO]
 22343 | History [RO]
-22346 | Nickelodeon [RO]
 22347 | Zu TV
 22354 | Favorit TV
 22356 | Viasat History [RO]
@@ -1107,6 +1109,7 @@
 2342 | A Haber [TR]
 23423 | Матур ТВ
 23426 | Волга 24
+23430 | Наша сибирь 4K
 23433 | Polsat Sport Fight HD [PL]
 23434 | Polsat Sport Extra 3 [PL]
 23435 | Polsat Sport Extra 4 [PL]
@@ -1749,7 +1752,6 @@
 799 | TV3 Plus [LV]
 800 | Sky Sport 1 HD
 8000 | LIBERTY DC FHD
-8001 | LIBERTY КОРОТКОМЕТРАЖКИ FHD
 8002 | LIBERTY ПИКСАР FHD
 8003 | LIBERTY DISNEY FHD
 8004 | LIBERTY МЕЛОДРАМЫ FHD
@@ -7394,6 +7396,7 @@ GreenDaysIdiotNation.sxm | US - SXM - Green Day's Idiot Nation
 Grit.us | US - Grit
 GritKFTHDT3.us | US - Grit KFTH-DT3 HOUSTON TX
 GritKPXBDT3.us | US - Grit KPXB-DT3 HOUSTON TX
+GritXtra.us | US - Grit Xtra
 GrownFolkJAMZ.sxm | US - SXM - Grown Folk JAMZ
 GuelphStorm.ohl | CA - OHL - Guelph Storm
 Gusto.ca | CA - Gusto
@@ -13668,7 +13671,6 @@ WestVirginiaMountaineers.ncaabb | US - NCAABB - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaaf | US - NCAAF - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaasb | US - NCAASB - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaaw | US - NCAAW - West Virginia Mountaineers
-WesternBound.us | US - Western Bound
 WesternConference.ProspectLeague | US - PROSPECTLEAGUE - Western Conference
 WesternIllinoisLeathernecks.ncaaf | US - NCAAF - Western Illinois Leathernecks
 WesternKentuckyHilltoppers.ncaaf | US - NCAAF - Western Kentucky Hilltoppers
