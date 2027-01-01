@@ -145,6 +145,7 @@
 14350 | DYN Sport 10 [DE]
 14351 | DYN Sport 11 [DE]
 14352 | DYN Sport 12 [DE]
+14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
 14357 | DYN Sport 17 [DE]
 14359 | DYN Sport 19 [DE]
@@ -723,7 +724,6 @@
 20859 | BOX M.Serial HD
 20860 | BOX Serial HD
 20861 | MiniMax Celebrity HD
-20862 | BOX Music 4K
 20863 | BOX Relax 4K
 20864 | BOX Game HD
 20865 | BOX Spy HD
@@ -740,7 +740,6 @@
 20879 | BOX Remast 4K
 20880 | BOX Mayday HD
 20888 | BOX Remast+ 4K
-20889 | BOX RU.RAP HD
 20890 | BCU Little HD
 20891 | BCU ROMANTIC h264
 20892 | BCU Premiere 1 HDR
@@ -833,7 +832,6 @@
 21029 | VeleS Гоблин
 211 | Fashion TV
 21201 | BOX SportCast HD
-21202 | BOX Metall HD
 21203 | BOX Travel Premiere HD
 21204 | BOX Gurman HD
 21205 | BOX AutoTrend HD
@@ -850,7 +848,6 @@
 21229 | BOX Serial Premiere 4K HDR
 21230 | BOX Russian 4K
 21241 | BCU Biography HDR
-21242 | BOX Music 2 4K HDR
 213 | Пятница! HD
 2137 | Animal Planet HD [DE]
 214 | RT Doc HD
@@ -982,6 +979,7 @@
 22340 | Discovery
 22341 | TLC [RO]
 22343 | History [RO]
+22346 | Nickelodeon [RO]
 22347 | Zu TV
 22354 | Favorit TV
 22356 | Viasat History [RO]
@@ -1135,6 +1133,7 @@
 23683 | Пес и ко
 23684 | Загородный int HD
 23711 | Siauliu televizija [LT]
+23715 | Lolo TV
 23740 | Мир Вокруг HD
 23769 | Нано ТВ HD
 23780 | Томское время
@@ -1146,6 +1145,7 @@
 23NewsWVUA.us | US - 23News WVUA Tuscaloosa Birmingham AL
 24/7Laughs.paramount+ | US - PARAMOUNT+ - 24/7 Laughs
 240 | Fast and Fun Box HD
+24000 | Вся Уфа
 241 | FightBox HD
 24160 | Blaze [UK]
 24161 | U and Yesterday [UK]
@@ -1395,6 +1395,7 @@
 4830 | Trash HD
 484 | Plan B
 4992 | Epic Drama HD
+4996 | Gagsnetwork
 4997 | Анекдот ТВ
 4UV.us | US - 4UV
 5001 | ТНТ
@@ -1443,6 +1444,7 @@
 5257 | Охота и Рыбалка
 5261 | МАТЧ ПРЕМЬЕР
 5264 | Мир Сериала
+5266 | FX
 5268 | MCM Top
 5270 | Зоопарк
 5275 | Уникум
@@ -1606,6 +1608,7 @@
 7011 | МАТЧ! Боец HD
 7012 | Лавстори HD
 7013 | Индия
+7014 | ТВ-21
 7015 | VHS-ka HD
 702 | HBO 3 HD [PL]
 703 | Comedy Central  HD
@@ -1652,6 +1655,8 @@
 732 | Super Polsat HD
 733 | Polsat News 2
 7332 | Мегаполис HD
+7333 | ЛенТВ24
+7334 | Мир Белогорья
 7335 | ЯПервый
 7337 | Okko Спорт
 7338 | Okko Футбол
@@ -1752,6 +1757,7 @@
 799 | TV3 Plus [LV]
 800 | Sky Sport 1 HD
 8000 | LIBERTY DC FHD
+8001 | LIBERTY КОРОТКОМЕТРАЖКИ FHD
 8002 | LIBERTY ПИКСАР FHD
 8003 | LIBERTY DISNEY FHD
 8004 | LIBERTY МЕЛОДРАМЫ FHD
