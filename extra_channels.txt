@@ -13677,6 +13677,7 @@ WestVirginiaMountaineers.ncaabb | US - NCAABB - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaaf | US - NCAAF - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaasb | US - NCAASB - West Virginia Mountaineers
 WestVirginiaMountaineers.ncaaw | US - NCAAW - West Virginia Mountaineers
+WesternBound.us | US - Western Bound
 WesternConference.ProspectLeague | US - PROSPECTLEAGUE - Western Conference
 WesternIllinoisLeathernecks.ncaaf | US - NCAAF - Western Illinois Leathernecks
 WesternKentuckyHilltoppers.ncaaf | US - NCAAF - Western Kentucky Hilltoppers
