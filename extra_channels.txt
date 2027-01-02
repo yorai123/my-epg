@@ -113,7 +113,6 @@
 14250 | Sport1 + HD
 14267 | DAZN 1 Bar HD
 14268 | DAZN 2 Bar HD
-14269 | DAZN FAST+ [DE]
 14270 | DAZN RISE [DE]
 14271 | Unbeaten [DE]
 14272 | MLB Network [DE]
@@ -147,6 +146,7 @@
 14352 | DYN Sport 12 [DE]
 14353 | DYN Sport 13 [DE]
 14354 | DYN Sport 14 [DE]
+14356 | DYN Sport 16 [DE]
 14357 | DYN Sport 17 [DE]
 14359 | DYN Sport 19 [DE]
 14361 | DYN Sport 21 [DE]
