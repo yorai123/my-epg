@@ -2410,7 +2410,6 @@ AmazonUSEvent8.p13 | US - P13 - Amazon US Event 8
 AmazonUSEvent9.p13 | US - P13 - Amazon US Event 9
 Amazon_Prime_TNF.us | US - Amazon Prime Thursday Night Football
 America'sFunniestHomeVideos.peacocktv | US - PEACOCKTV - America's Funniest Home Videos
-AmericanCountryNetwork.us | US - American Country Network
 AmericanGladiatorsByMGM.us | US - American Gladiators by MGM
 AmericanHeroesChannel.ca | CA - AHC
 AmericanHeroesChannel.us | US - AMERICAN HERO CHANNEL
@@ -4450,7 +4449,6 @@ DealorNoDeal.us | US - Deal or No Deal
 DecadesKRIVDT2.us | US - Decades KRIV-DT2 HOUSTON TX
 DecadesWVAH.us | US - Decades WVAH CHARLESTON WV
 DecaturBeanBallers.ProspectLeague | US - PROSPECTLEAGUE - Decatur Bean Ballers
-Declassified.us | US - Declassified
 DeepTracks.sxm | US - SXM - Deep Tracks
 DeepTracksJustMusic.sxm | US - SXM - Deep Tracks Just Music
 DefyKPXODT4.us | US - Defy TV KPXO-DT4 Honolulu HI
@@ -4601,7 +4599,6 @@ DukeBlueDevils.ncaaw | US - NCAAW - Duke Blue Devils
 DuquesneDukes.ncaaf | US - NCAAF - Duquesne Dukes
 DwightYoakamandTheBakersfieldBeat.sxm | US - SXM - Bakersfield Beat
 E!.il | IL - E!
-EEntertainmentTelevision.ca | CA - E! Entertainment Television
 EEntertainmentTelevision.us | US - E! ENTERTAINMENT
 EEntertainmentTelevisionPacific.us | US - E! ENTERTAINMENT WEST
 EFL01.v | US - V - EFL01
